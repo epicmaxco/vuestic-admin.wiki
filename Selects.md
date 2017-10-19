@@ -6,9 +6,9 @@
      v-bind:options="simpleOptions">
 </vuestic-simple-select>
 ```
-> **label**: _String_ // Label of your Select  
-> **v-model**: _String_  // Model of your select  
-> **options**: _String_[]  // Array of options which shows in dropdown  
+> **label**: _String_ -- Label of your Select  
+> **v-model**: _String_  -- Model of your select  
+> **options**: _String_[]  -- Array of options which shows in dropdown  
 
 # Mutliselect
 ```

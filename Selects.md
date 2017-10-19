@@ -1,9 +1,9 @@
 # Simple select 
 ```
 <vuestic-simple-select
-    label="Simple select"
-    v-model="simpleSelectModel"
-    v-bind:options="simpleOptions">
+     label="Simple select"
+     v-model="simpleSelectModel"
+     v-bind:options="simpleOptions">
 </vuestic-simple-select>
 ```
 > **label**: _String_ // Label of your Select  

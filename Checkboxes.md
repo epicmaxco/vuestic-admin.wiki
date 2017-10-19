@@ -1,4 +1,5 @@
 # Squared checkbox 
+Сheckbox supports `disabled` and `checked` attributes
 ```
 <div class="abc-checkbox abc-checkbox-primary">
      <input id="checkbox1" type="checkbox">

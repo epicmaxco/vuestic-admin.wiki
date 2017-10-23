@@ -11,7 +11,8 @@
           <p>Add Page 2 content here!</p>    
      </div>
      <div slot="wizardCompleted" class="form-wizard-tab-content">
-          <h4>Add slot="wizardCompleted" to your wizard's last step, to show this step after wizard completed!</h4>
+          <h4>Add slot="wizardCompleted" to your wizard's last step,
+           to show this step after wizard completed!</h4>
      </div>
 </vuestic-wizard>
 

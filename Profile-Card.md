@@ -1,8 +1,9 @@
 Use nice profile card with photo, location and social links!
 ```
-<vuestic-profile-card :name="'Veronique Lee'" :location="'Malaga, Spain'" photoSource="http://i.imgur.com/NLrdqsk.png"
-                      :social="{twitter: 'twitter.com', facebook: 'facebook.com',
-                        instagram: 'instagram.com'}">
+<vuestic-profile-card :name="'Veronique Lee'" 
+                      :location="'Malaga, Spain'" 
+                      photoSource="http://i.imgur.com/NLrdqsk.png"
+                      :social="{twitter: 'twitter.com', facebook: 'facebook.com', instagram: 'instagram.com'}">
 </vuestic-profile-card>
 ```
 > **name**: _String_ -- Add name of user here `:name="'Awesome Name'"`  

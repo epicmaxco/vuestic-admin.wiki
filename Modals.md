@@ -25,9 +25,9 @@ export default {
 }
 ```
 > **transition**: _String_ -- ( default: 'modal' )  
-> **small**: _Boolean_ -- ( default: 'false ) Use `v-bind:small="true"` to set small size of modal  
-> **large**: _Boolean_ -- ( default: 'false ) Use `v-bind:large="true"` to set large size of modal  
-> **force**: _Boolean_ -- ( default: 'false ) Use `v-bind:force="true"` to dissallow backdrop click  
+> **small**: _Boolean_ -- ( default: 'false' ) Use `v-bind:small="true"` to set small size of modal  
+> **large**: _Boolean_ -- ( default: 'false' ) Use `v-bind:large="true"` to set large size of modal  
+> **force**: _Boolean_ -- ( default: 'false' ) Use `v-bind:force="true"` to dissallow backdrop click  
 > **okText**: _String_ -- ( default: 'CONFIRM' ) Use `:okText="'Some Text Here'"` to set text in confirm button  
 > **cancelText**: _String_ -- ( default: 'CANCEL' ) Use `:cancelText="'Some Text Here'"` to set text in cancel button  
 > **okClass**: _String_ -- ( default: 'btn btn-primary' ) Use `:okClass="'custom-class'"` to add prefered class to submit button  

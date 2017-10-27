@@ -9,7 +9,7 @@ this.$refs['vBasic'].$data.valueAnimationInterval = this.valueAnimationInterval
 this.$refs['vBasic'].$data.value = 100
 ```  
 > **ref**: _String_ -- Name of your progress bar in `$refs`
-> **colorName**: _String_  -- Color name. Supported coors: `primary`, `danger`, `info`, `success`, `warning`, `white`, `black`, `lighterGray`  
+> **colorName**: _String_  -- Color name. Supported colors: `primary`, `danger`, `info`, `success`, `warning`, `white`, `black`, `lighterGray`  
 > **startColorName**: _String_  -- Color on starts of progress bar. Colors same as  `colorName`  
 > **backgroundColorName**: _String_  -- Color of background. Colors same as  `colorName`  
 

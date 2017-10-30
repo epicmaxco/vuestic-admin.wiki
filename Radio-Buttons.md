@@ -1,4 +1,4 @@
-# Radio button  
+# Radio Buttons  
 Radio button supports `disabled` and `checked` attributes
 ```
 <div class="radio abc-radio abc-radio-primary">

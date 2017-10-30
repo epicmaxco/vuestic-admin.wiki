@@ -18,7 +18,7 @@
 
 data () {
    return {
-      // how your steps shoul looks like!
+      // how your steps should look like: 
       vrSteps: [
           {
             label: 'Step 1. Name',

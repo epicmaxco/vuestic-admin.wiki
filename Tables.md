@@ -22,7 +22,7 @@ Just add classes to your table:
 </table>
 ```
 # Colors, Icons, Labels
-You can use labels and icons inside your table:  
+You can use labels and icons inside of your table:  
 ```
 <table class="table table-striped table-sm color-icon-label-table">
   <thead>

@@ -2,7 +2,7 @@
   * [Inputs](inputs)
   * [Selects](Selects)
   * [Checkboxes](Checkboxes)
-  * [Radio button](Radio-button)
+  * [Radio Buttons](Radio-Buttons)
   * [Switch](Switch)
   * [Wizards](Wizards)
 * Statistics

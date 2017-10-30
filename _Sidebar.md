@@ -1,2 +1,2 @@
 * Form Elements
-  * [Inputs](inputs.md)
+  * [Inputs](inputs)

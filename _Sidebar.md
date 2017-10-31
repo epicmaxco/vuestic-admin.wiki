@@ -17,6 +17,7 @@
   * [Feed](Feed)
   * [Profile Card](Profile-Card)
   * [Chat](Chat)
+  * [Social-News](Social-News)
 * [Tables](Tables)
 * [Maps](Maps)
 * [Widget](Widget)

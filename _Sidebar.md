@@ -16,6 +16,7 @@
   * [Alerts](Alerts)
   * [Feed](Feed)
   * [Profile Card](Profile-Card)
+  * [Chat](Chat)
 * [Tables](Tables)
 * [Maps](Maps)
 * [Widget](Widget)

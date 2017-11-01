@@ -23,4 +23,4 @@ $ npm install
 #### build for production and view the bundle analyzer report.
 `$ npm run build --report`
 
-### Now you ready to add nice and handy components to your dashboard! 
+### Now you are ready to add nice and handy components to your dashboard! 

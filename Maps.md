@@ -1,4 +1,4 @@
-We have a different maps for you! Google Maps, Leaflet Maps and AmCharts all already included in project!
+We have a set of different maps for you! Google Maps, Leaflet Maps and AmCharts all already included in project!
 # Google Maps
 [Find DOCs here!](https://developers.google.com/maps/documentation/javascript/?hl=en)  
 

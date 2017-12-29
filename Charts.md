@@ -1,4 +1,4 @@
-You can add a nice charts! We are using `vue-chartjs`.
+You can add nice charts! We are using `vue-chartjs`.
 ```
 <vuestic-chart v-bind:data="chartData" :options="chartOptions" type="vertical-bar"></vuestic-chart>
 

@@ -1,4 +1,4 @@
-Simple feed in dashboard!
+Simple feed in your dashboard!
 ```
 <vuestic-feed :initialPosts="posts"></vuestic-feed>
 

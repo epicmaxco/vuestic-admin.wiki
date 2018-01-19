@@ -5,6 +5,7 @@
   * [Radio Buttons](Radio-Buttons)
   * [Switch](Switch)
   * [Wizards](Wizards)
+  * [Medium Editor](Medium-Editor)
 * Statistics
   * [Charts](Charts)
   * [Progress Bars](Progress-Bars)

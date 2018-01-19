@@ -1,6 +1,6 @@
 ```
 <template>
-  <vuestic-medium-editor @initialized="handleEditorInitialization">
+  <vuestic-medium-editor @initialized="handleEditorInitialization" :editor-options="editorOptions">
     Initial Content
   </vuestic-medium-editor>
 </template>

@@ -1,4 +1,4 @@
-```
+```html
 <button class="btn btn-success" @click="showModal()">
     Open Modal
 </button>
@@ -9,7 +9,9 @@
     Modal Content
   </div>
 </modal>
+```
 
+```javascript
 import Modal from '/vuestic-components/vuestic-modal/VuesticModal'
 export default {
   name: 'modals',
@@ -21,7 +23,7 @@ export default {
       this.$refs.modal.open() // $refs property name same as in ref="modal"
     }
   }
-  ...
+  // ...
 }
 ```
 > **transition**: _String_ -- ( default: 'modal' )  

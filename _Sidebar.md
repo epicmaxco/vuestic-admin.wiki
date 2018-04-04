@@ -12,7 +12,7 @@
 * UI Elements
   * [Buttons](Buttons)
   * [Modals](Modals)
-  * [Tree view](Tree view)
+  * [Tree view](Tree-view)
 * Extra
   * [Tabs](Tabs)
   * [Alerts](Alerts)

@@ -7,6 +7,7 @@
   * [Switch](Switch)
   * [Wizards](Wizards)
   * [Medium Editor](Medium-Editor)
+  * [Date picker](Date-Picker)
 * Statistics
   * [Charts](Charts)
   * [Progress Bars](Progress-Bars)

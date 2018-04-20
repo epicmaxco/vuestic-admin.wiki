@@ -7,7 +7,6 @@
   * [Switch](Switch)
   * [Wizards](Wizards)
   * [Medium Editor](Medium-Editor)
-  * [Date picker](Date-Picker)
 * Statistics
   * [Charts](Charts)
   * [Progress Bars](Progress-Bars)
@@ -15,6 +14,7 @@
   * [Buttons](Buttons)
   * [Modals](Modals)
   * [Tree view](Tree-view)
+  * [Date picker](Date-Picker)
 * Extra
   * [Tabs](Tabs)
   * [Alerts](Alerts)

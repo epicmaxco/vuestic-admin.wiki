@@ -1,11 +1,16 @@
-# Switch 
-```
-<vuestic-switch v-model="isMale">
-      <span slot="trueTitle">Male</span>
-      <span slot="falseTitle">Female</span>
-</vuestic-switch>
-```
-> **v-model**: _Boolean_  -- Model of your select  
-> Simply add `slot="trueTitle"` attribute to span which should return `true` in your model after click. Otherwise add `slot="falseTitle"` attribute.  
+# Vuestic date picker
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/forms/form-elements)
+Internally, `vuestic-date-picker` relies on [vue-flatpickr](https://github.com/ankurk91/vue-flatpickr-component) and its api is virtually the same.
+
+```html
+<vuestic-date-picker
+  v-model="value"
+  :config="{mode: 'time'}"
+  @on-change="triggerChange()"
+/>
+```
+
+* **v-model**: _String_  -- Date string
+* **options**: _Object_  -- Picker options (for full list check [flapickr options](https://flatpickr.js.org/options/))
+
+[Find DEMOs here!](http://vuestic.epicmax.co/#/ui/date-time-pickers)

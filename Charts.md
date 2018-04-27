@@ -35,7 +35,9 @@ let chartData = {
 ```
 > **data**: _Object_ -- Set of your data to display: [more data examples](http://vue-chartjs.org/#/home?id=examples)    
 > **options**: _Object_  -- Options of your chart: [more options](http://vue-chartjs.org/#/home?id=props)  
-> **type**: _String_  -- Type of chart. `vuestic-chart` supports different types of charts: `vertical-bar`, `horizontal-bar`, `line`, `pie`, `donut` and `bubble`.  
+> **type**: _String_  -- Type of chart. `vuestic-chart` supports different types of charts: `vertical-bar`, `horizontal-bar`, `line`, `pie`, `donut` and `bubble`. 
+
+## Reactive data 
 
 For more information and customization see [vue-chartjs docs](http://vue-chartjs.org/#/home)!  
 [Find DEMOs here!](http://vuestic.epicmax.co/#/statistics/charts)

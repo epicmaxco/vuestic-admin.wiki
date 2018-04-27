@@ -40,5 +40,6 @@ let chartData = {
 ## Reactive data 
 * **If u want data to change reactively - use Object.assign**
 
+
 For more information and customization see [vue-chartjs docs](http://vue-chartjs.org/#/home)!  
 [Find DEMOs here!](http://vuestic.epicmax.co/#/statistics/charts)

@@ -38,7 +38,7 @@ let chartData = {
 > **type**: _String_  -- Type of chart. `vuestic-chart` supports different types of charts: `vertical-bar`, `horizontal-bar`, `line`, `pie`, `donut` and `bubble`. 
 
 ## Reactive data 
-If u want data to change reactively - use Object.assign
+* **If u want data to change reactively - use Object.assign**
 
 For more information and customization see [vue-chartjs docs](http://vue-chartjs.org/#/home)!  
 [Find DEMOs here!](http://vuestic.epicmax.co/#/statistics/charts)

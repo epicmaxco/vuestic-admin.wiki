@@ -7,4 +7,10 @@ We are using `v-tooltip`.
   <MyAwesomeComponent slot="popover"/>
 </v-popover>
 ```
+**Props**
+*`open` - Boolean
+*`disabled` - Boolean
+*`placement` - String - place, where tooltip text is situated
+*`popoverClass` - String | Array
+*`autoHide` - Boolean
 Find more information see [v-tooltip docs](https://github.com/Akryum/v-tooltip)!

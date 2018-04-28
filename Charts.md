@@ -39,8 +39,8 @@ let chartData = {
 
 ## Reactive data 
 * *if you want chart data to be reactive, you have to reassign it from parent via Object.assign.
-See [Documentation!](http://vue-chartjs.org/#/home?id=reactive-data). 
-Watcher is not deep.*
+*See [Documentation!](http://vue-chartjs.org/#/home?id=reactive-data). 
+*Watcher is not deep.*
 
 
 For more information and customization see [vue-chartjs docs](http://vue-chartjs.org/#/home)!  

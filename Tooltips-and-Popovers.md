@@ -8,10 +8,10 @@ We are using `v-tooltip`.
 </v-popover>
 ```
 **Props**
-* `open` - Boolean
-* `disabled` - Boolean
-* `placement` - String - place, where tooltip text is situated.
-* `popoverClass` - String | Array
-* `autoHide` - Boolean
+* `open` - Boolean, false 
+* `disabled` - Boolean, false
+* `placement` - String, 'auto' - place, where tooltip text is situated.
+* `popoverClass` - String | Array, 'vuestic-tooltip'
+* `autoHide` - Boolean, false
 
 Find more information see [v-tooltip docs](https://github.com/Akryum/v-tooltip)!

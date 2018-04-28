@@ -8,7 +8,16 @@ We are using `v-tooltip`.
 </v-popover>
 ```
 **Props**
-* `open` - Boolean 
+* `open` - Boolean
+```html
+<v-popover>
+  <button>Click me</button>
+
+  <template slot="popover">
+    <a v-close-popover>Close</a>
+  </template>
+</v-popover>
+```
 * `disabled` - Boolean - on mobile, you can disable the tooltips with the VTooltip.enabled property
 * `placement` - String - place, where tooltip text is situated.
 * `popoverClass` - String | Array

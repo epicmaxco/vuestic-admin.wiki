@@ -38,8 +38,7 @@ let chartData = {
 > **type**: _String_  -- Type of chart. `vuestic-chart` supports different types of charts: `vertical-bar`, `horizontal-bar`, `line`, `pie`, `donut` and `bubble`. 
 
 ## Reactive data 
-* *if you want chart data to be reactive, you have to reassign it from parent via Object.assign.*
-* *See [Documentation!](http://vue-chartjs.org/#/home?id=reactive-data).* 
+* *if you want chart data to be reactive, you have to reassign it from parent via [Object.assign](http://vue-chartjs.org/#/home?id=reactive-data).* 
 * *Watcher is not deep.*
 
 

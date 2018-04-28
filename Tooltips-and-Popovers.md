@@ -1,3 +1,4 @@
+We are using `v-tooltip`.
 ```html
 <v-popover>
   <!-- This will be the popover target (for the events and position) -->

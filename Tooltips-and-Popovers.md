@@ -8,10 +8,10 @@ We are using `v-tooltip`.
 </v-popover>
 ```
 **Props**
-* `open` - Boolean, false 
-* `disabled` - Boolean, false
-* `placement` - String, 'auto' - place, where tooltip text is situated.
-* `popoverClass` - String | Array, 'vuestic-tooltip'
-* `autoHide` - Boolean, false - the tooltip is automatically hidden on hover or click. To disable this, set the autoHide option to false.
+* `open` - Boolean 
+* `disabled` - Boolean
+* `placement` - String - place, where tooltip text is situated.
+* `popoverClass` - String | Array
+* `autoHide` - Boolean - the tooltip is automatically hidden on hover or click. To disable this, set the autoHide option to false.
 
 Find more information see [v-tooltip docs](https://github.com/Akryum/v-tooltip)!

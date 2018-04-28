@@ -12,6 +12,6 @@ We are using `v-tooltip`.
 * `disabled` - Boolean, false
 * `placement` - String, 'auto' - place, where tooltip text is situated.
 * `popoverClass` - String | Array, 'vuestic-tooltip'
-* `autoHide` - Boolean, false - by default, if trigger contains 'hover', the tooltip is automatically hidden on hover or click. To disable this, set the autoHide option to false.
+* `autoHide` - Boolean, false - the tooltip is automatically hidden on hover or click. To disable this, set the autoHide option to false.
 
 Find more information see [v-tooltip docs](https://github.com/Akryum/v-tooltip)!

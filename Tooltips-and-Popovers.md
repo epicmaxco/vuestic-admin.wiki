@@ -9,7 +9,7 @@ We are using `v-tooltip`.
 ```
 **Props**
 * `open` - Boolean 
-* `disabled` - Boolean
+* `disabled` - Boolean - on mobile, you can disable the tooltips with the VTooltip.enabled property
 * `placement` - String - place, where tooltip text is situated.
 * `popoverClass` - String | Array
 * `autoHide` - Boolean - the tooltip is automatically hidden on hover or click. To disable this, set the autoHide option to false.

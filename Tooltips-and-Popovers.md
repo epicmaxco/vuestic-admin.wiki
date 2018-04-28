@@ -1,3 +1,3 @@
 ## Components
-* Tooltip
-* Popover
+* **Tooltip**
+* **Popover**

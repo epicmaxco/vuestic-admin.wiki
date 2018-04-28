@@ -7,3 +7,4 @@ We are using `v-tooltip`.
   <MyAwesomeComponent slot="popover"/>
 </v-popover>
 ```
+Find more information see [v-tooltip docs](https://github.com/Akryum/v-tooltip)!

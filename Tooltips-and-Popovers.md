@@ -31,10 +31,11 @@ data () {
 ```
 * `placement` - String - place, where tooltip text is situated.
 ```html
-topTooltipOptions: {
+        topTooltipOptions: {
           content: 'Top tooltip text',
           placement: 'top'
-        }
+        },
+}
 ```
 * `popoverClass` - String | Array
 * `autoHide` - Boolean - automatically close the tooltip on mouseover. To disable this, set the autoHide option to false.

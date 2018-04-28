@@ -19,6 +19,16 @@ We are using `v-tooltip`.
 </v-popover>
 ```
 * `disabled` - Boolean - on mobile, you can disable the tooltips with the VTooltip.enabled property
+```html
+<v-popover :disabled="isDisabled"></v-popover>
+```
+```html
+data () {
+  return {
+    isDisabled: true,
+  }
+}
+```
 * `placement` - String - place, where tooltip text is situated.
 * `popoverClass` - String | Array
 * `autoHide` - Boolean - automatically close the tooltip on mouseover. To disable this, set the autoHide option to false.

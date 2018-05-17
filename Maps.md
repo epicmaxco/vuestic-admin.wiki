@@ -1,8 +1,13 @@
-We have a set of different maps for you! Google Maps, Leaflet Maps and AmCharts all already included in project!
+We have a set of different maps for you! Google Maps, Yandex Maps, Leaflet Maps and AmCharts all already included in project!
 # Google Maps
 [Find DOCs here!](https://developers.google.com/maps/documentation/javascript/?hl=en)  
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/maps/google-maps)
+
+# Yandex Maps
+[Find DOCs here!](https://github.com/PNKBizz/vue-yandex-map)  
+
+[Find DEMOs here!](http://vuestic.epicmax.co/#/maps/yandex-maps)
 
 # Leaflet Maps
 [Find DOCs here!](http://leafletjs.com/reference-1.2.0.html)  

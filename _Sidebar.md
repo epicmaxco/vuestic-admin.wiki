@@ -15,6 +15,7 @@
   * [Modals](Modals)
   * [Tree view](Tree-view)
   * [Date picker](Date-Picker)
+  * [Color pickers](Color-Pickers)
 * Extra
   * [Tabs](Tabs)
   * [Alerts](Alerts)

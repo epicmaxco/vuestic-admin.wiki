@@ -24,7 +24,8 @@ This component provides 3 modes:
 * Palette
 * Slider
 
-vuestic-color-input component passed default through the slot with palette mode. When colors are provided - input is disabled.
+vuestic-color-input component passed default through the slot with palette mode. 
+When colors are provided - input is disabled.
 Slots are allowed to switch `color-input` for something else, for example `color-square`.
 Picker is shown in dropdown.
 

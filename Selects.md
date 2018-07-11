@@ -4,7 +4,8 @@
      label="Simple select"
      v-model="simpleSelectModel"
      option-key="description"
-     v-bind:options="simpleOptions">
+     v-bind:options="simpleOptions"
+     clearable="false">
 </vuestic-simple-select>
 ```
 
@@ -14,8 +15,7 @@
      label="Mutliselect"
      v-model="multiSelectModel"
      option-key="description"
-     v-bind:options="simpleOptions"
-     clearable="false">
+     v-bind:options="simpleOptions">
 </vuestic-multi-select>
 ```
 > **label**: _String_ -- Label of your Select  

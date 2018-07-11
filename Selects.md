@@ -22,5 +22,5 @@
 > **v-model**: _String_[] / _Object_[] -- Model of your select  
 > **option-key**: _String_ -- If model is an array of objects, use *option-key* to specify Object field to be used as an option  
 > **options**: _String_[] -- Array of options which shown in a dropdown  
-> **clearable**:_Boolean_ -- default - true. Provides cross to unselect value.
+> **clearable**: _Boolean_ -- default - true. Provides cross to unselect value.
 [Find DEMOs here!](http://vuestic.epicmax.co/#/forms/form-elements)

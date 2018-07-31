@@ -1,4 +1,9 @@
 * [Routing](Routing)
+* Layout 
+  * [Navbar](Navbar)
+  * [Sidebar](Sidebar)
+  * [Breadcrumbs](Breadcrumbs)
+  * [Routing](Routing)
 * Form Elements
   * [Inputs](inputs)
   * [Selects](Selects)

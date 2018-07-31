@@ -1,4 +1,6 @@
-Component, that activates/deactivates sidebar component and contains dropdown components with user information. Navbar is composed of 2 components:
+Component, that activates/deactivates sidebar component and contains all necessary user information (links). 
+
+Navbar is composed of 2 components:
 * **app-navbar** - contains navbar functionality.
 * **vuestic-navbar** - contains navbar view and necessary styles.
 

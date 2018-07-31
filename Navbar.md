@@ -1,4 +1,4 @@
-Component, that activates/deactivates sidebar component and contains all necessary user information (links). 
+Component, that contains all necessary app information - contacts, logo, dropdowns with user settings, etc. - and provides basic user actions (f.e, toggle sidebar component). 
 
 Navbar is composed of 2 components:
 * **app-navbar** - contains navbar functionality.

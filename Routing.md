@@ -1,13 +1,4 @@
-Vue router modules are located in [`store/modules`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/store/modules/menu)
+Vue router modules are located in [`router`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/router)
 
-In meta you can configure the looks:
+In [`components/admin/app-sidebar`] you can configure the looks by adding title and icon in slot to sidebar-link/sidebar-link-group.
 
-For category:
-* **expanded**: Boolean - defines whether category is open by default
-* **title**: String - translation key for title
-* **iconClass**: String - icon class
-
-For page:
-* **title**: String - translation key for title
-* **newWindow**: Boolean - open link in new window
-* **iconClass**: String - icon class

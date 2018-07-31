@@ -1,4 +1,3 @@
-* [Routing](Routing)
 * Layout 
   * [Navbar](Navbar)
   * [Sidebar](Sidebar)

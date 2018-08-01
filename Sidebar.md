@@ -24,4 +24,8 @@ Sidebar is composed of 2 components:
 * `hidden` - Boolean - defines if sidebar is opened or no.
 
 **Slots**
-* `menu` - set of sidebar links (link groups)
+* `menu` - set of sidebar links.
+
+There are two types of components, that can be inserted in 'menu' slot:
+* **[`sidebar-link`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/components/SidebarLink.vue)** - wrapper on router link, with slot for title and icon.
+* **[`sidebar-link-group`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/components/SidebarLinkGroup.vue)** - wrapper on sidebar links, with with slot for title and icon. Used in cases, when sidebar links can be grouped in category.

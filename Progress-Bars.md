@@ -14,4 +14,4 @@ this.$refs['vBasic'].$data.value = 100
 > **startColorName**: _String_  -- Color on starts of progress bar. Colors same as  `colorName`  
 > **backgroundColorName**: _String_  -- Color of background. Colors same as  `colorName`  
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/statistics/progress-bars)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/statistics/progress-bars)

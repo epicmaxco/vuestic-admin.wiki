@@ -2,6 +2,7 @@ You can add nice charts! We are using `vue-chartjs`.
 ```html
 <vuestic-chart v-bind:data="chartData" :options="chartOptions" type="vertical-bar"></vuestic-chart>
 
+<script>
 // default common options
 export default {
   legend: {
@@ -32,6 +33,7 @@ let chartData = {
     }
   ]
 }
+</script>
 ```
 > **data**: _Object_ -- Set of your data to display: [more data examples](http://vue-chartjs.org/#/home?id=examples)    
 > **options**: _Object_  -- Options of your chart: [more options](http://vue-chartjs.org/#/home?id=props)  

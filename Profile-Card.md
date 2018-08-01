@@ -11,4 +11,4 @@ Use nice profile card with photo, location and social links!
 > **photoSource**: _String_ -- Add profile photo url `photoSource="http://stylishpeople.com/wow.png"`   
 > **social**: _Object_ -- Add social links `:social="{twitter: 'twitter.com'}` profile card support only `twitter`, `facebook` and `instagram` links  
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/extra)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/extra)

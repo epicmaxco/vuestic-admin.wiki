@@ -24,4 +24,4 @@
 > **options**: _String_[] -- Array of options which shown in a dropdown  
 > **clearable**: _Boolean_ -- default - true. Provides cross to unselect value.
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/forms/form-elements)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-elements)

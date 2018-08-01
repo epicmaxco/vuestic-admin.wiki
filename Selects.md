@@ -1,5 +1,5 @@
 # Simple select 
-```
+```html
 <vuestic-simple-select
      label="Simple select"
      v-model="simpleSelectModel"
@@ -10,7 +10,7 @@
 ```
 
 # Mutliselect
-```
+```html
 <vuestic-multi-select
      label="Mutliselect"
      v-model="multiSelectModel"

@@ -1,5 +1,5 @@
 Use nice profile card with photo, location and social links!
-```
+```html
 <vuestic-profile-card :name="'Veronique Lee'" 
                       :location="'Malaga, Spain'" 
                       photoSource="http://i.imgur.com/NLrdqsk.png"

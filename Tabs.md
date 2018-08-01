@@ -11,6 +11,6 @@ Use nice and simle tabs in your dashboard!
 ```
 
 **Props**
-* `names` - Array (_String_[]) - array of tab names in `:names` (add same names in `slot` attributes of your tabs)
+* `names` - Array (_String_[]) - array of tab names (add same names in `slot` attributes of your tabs)
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/extra)

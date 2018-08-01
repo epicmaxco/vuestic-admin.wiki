@@ -1,5 +1,5 @@
 Alerts support `success`, `danger`, `warning` and `info` types.
-```
+```html
 <vuestic-alert type="info" :withCloseBtn="true">
   <span class="badge badge-pill badge-info">INFO</span>
   This is alert content.

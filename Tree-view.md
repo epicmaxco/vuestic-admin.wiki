@@ -44,6 +44,6 @@ They just provide utility paddings.
 --------------
 
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/ui/tree-view)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/tree-view)
 
 

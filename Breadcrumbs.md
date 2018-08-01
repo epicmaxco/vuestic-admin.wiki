@@ -1,7 +1,7 @@
 Component, that helps to navigate between application pages and shows application structure.
 
 Breadcrumbs is composed of 2 components:
-* **app-breadcrumbs** - contains breadcrumbs functionality.
+* **[`app-breadcrumbs`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-breadcrumbs/AppBreadcrumbs.vue)** - contains breadcrumbs functionality.
 * **vuestic-breadcrumbs** - contains breadcrumbs view and necessary styles.
 
 ```

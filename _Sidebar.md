@@ -31,4 +31,3 @@
 * [Maps](Maps)
 * [Widget](Widget)
 * [Tooltips and Popovers](Tooltips-and-Popovers)
-* [Breadcrumbs](Breadcrumbs)

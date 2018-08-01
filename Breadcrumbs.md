@@ -4,7 +4,7 @@ Breadcrumbs is composed of 2 components:
 * **[`app-breadcrumbs`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-breadcrumbs/AppBreadcrumbs.vue)** - contains breadcrumbs functionality.
 * **[`vuestic-breadcrumbs`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/vuestic-theme/vuestic-components/vuestic-breadcrumbs/VuesticBreadcrumbs.vue)** - contains breadcrumbs view and necessary styles.
 
-```
+```html
 <app-breadcrumbs :breadcrumbs=""/>
 ```
 
@@ -21,7 +21,7 @@ Each breadcrumbs state is an object with following properties:
 * **children**: _Array_ - states, that depend on current state 
 
 
-```
+```html
 <vuestic-breadcrumbs :breadcrumbs="" :current-path=""/>
 ```
 

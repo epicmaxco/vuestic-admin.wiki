@@ -49,8 +49,10 @@ data () {
    }
 }
 ```
-> **steps**: _Array_ -- Array of your steps  
-> **wizard-layout**: _String_ ( "vertical" |  "horizontal", default: "horizontal" ) -- Position of your wizard relatively to container  
-> **wizard-type**: _String_  ( "rich" |  "simple", default: "simple" ) -- "rich" will enhance beauty of your wizard  
+
+**Props**
+* `steps` - Array - array of your steps
+* `wizard-layout` - String ("vertical" | "horizontal", default: "horizontal") - position of your wizard relatively to container
+* `wizard-type` - String ("rich" | "simple", default: "simple") - "rich" will enhance beauty of your wizard
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-wizards)

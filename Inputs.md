@@ -1,6 +1,6 @@
 # Simple Input
 Inputs support `disabled` attribute, bottom description, validation, side button, left and right icons.
-```
+```html
 <div class="form-group">
      <div class="input-group">
          <input id="simple-input" required/>
@@ -10,7 +10,7 @@ Inputs support `disabled` attribute, bottom description, validation, side button
 ```
 
 # Input with icon, validation and description
-```
+```html
 <div class="form-group with-icon-right" :class="{'has-error': errors.has('successfulEmail'), 'valid': isSuccessfulEmailValid}">
     <div class="input-group">
          <input
@@ -34,7 +34,7 @@ Inputs support `disabled` attribute, bottom description, validation, side button
 
 
 # Textarea
-```
+```html
 <div class="form-group">
      <div class="input-group">
           <textarea type="text" id="simple-textarea" required></textarea>
@@ -43,7 +43,7 @@ Inputs support `disabled` attribute, bottom description, validation, side button
 </div>
 ```
 # Input with button
-```
+```html
 <div class="form-group form-group-w-btn">
       <div class="input-group">
           <input id="input-w-btn" required/>

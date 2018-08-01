@@ -1,7 +1,7 @@
 # Basic Table
 Just add classes to your table:  
 
-```
+```html
 <table class="table table-striped first-td-padding">
     <thead>
         <tr>
@@ -23,7 +23,7 @@ Just add classes to your table:
 ```
 # Colors, Icons, Labels
 You can use labels and icons inside of your table:  
-```
+```html
 <table class="table table-striped table-sm color-icon-label-table">
   <thead>
     <tr>
@@ -89,7 +89,7 @@ You can use labels and icons inside of your table:
 
 # Search & Pagination
 You can use pagination, sorting and filtering in your data-table!
-```
+```html
 <data-table :apiUrl="apiUrl"
             :tableFields="tableFields"
             :itemsPerPage="itemsPerPage"

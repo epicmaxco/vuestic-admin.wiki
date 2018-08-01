@@ -1,5 +1,5 @@
 We have a wonderful progress bars for you!
-```
+```html
 <vuestic-progress-bar type="vertical" ref="vBasic" colorName="warning"></vuestic-progress-bar>
 
 // set duration of animation

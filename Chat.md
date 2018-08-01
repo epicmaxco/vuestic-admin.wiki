@@ -1,5 +1,5 @@
 You able to use wonderful and simple chat!
-```
+```html
 <vuestic-chat v-model="chatMessages" :height="10rem"></vuestic-chat>
 
 chatMessages: [

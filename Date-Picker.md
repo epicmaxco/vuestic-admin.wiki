@@ -13,4 +13,4 @@ Internally, `vuestic-date-picker` relies on [vue-flatpickr](https://github.com/a
 * **v-model**: _String_  -- Date string
 * **options**: _Object_  -- Picker options (for full list check [flapickr options](https://flatpickr.js.org/options/))
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/ui/admin/date-time-pickers)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/date-time-pickers)

@@ -2,6 +2,7 @@ Simple feed in your dashboard!
 ```html
 <vuestic-feed :initialPosts="posts"></vuestic-feed>
 
+<script>
 posts: [
   {
     photoURL: "URL of user's avatar",
@@ -9,7 +10,10 @@ posts: [
     text: "Description",
   }
 ]
+</script>
 ```  
-> **initialPosts**: _Array_ -- Use `:initialPosts="yourPostsArray"` to to display posts in feed  
+
+**Props**
+* `initialPosts` - Array - set of posts, that will be displayed in feed
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/extra) 

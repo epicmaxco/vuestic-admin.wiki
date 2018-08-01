@@ -2,19 +2,19 @@ We have a set of different maps for you! Google Maps, Yandex Maps, Leaflet Maps 
 # Google Maps
 [Find DOCs here!](https://developers.google.com/maps/documentation/javascript/?hl=en)  
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/maps/google-maps)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/maps/google-maps)
 
 # Yandex Maps
 [Find DOCs here!](https://github.com/PNKBizz/vue-yandex-map)  
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/maps/yandex-maps)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/maps/yandex-maps)
 
 # Leaflet Maps
 [Find DOCs here!](http://leafletjs.com/reference-1.2.0.html)  
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/maps/leaflet-maps)  
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/maps/leaflet-maps)  
 
 # AmCharts
 [Find DOCs here!](https://docs.amcharts.com/3/javascriptmaps)  
 
-[Find DEMOs here](http://vuestic.epicmax.co/#/maps/bubble-maps) and [here!](http://vuestic.epicmax.co/#/maps/line-maps)
+[Find DEMOs here](http://vuestic.epicmax.co/#/admin/maps/bubble-maps) and [here!](http://vuestic.epicmax.co/#/admin/maps/line-maps)

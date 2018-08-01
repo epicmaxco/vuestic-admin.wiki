@@ -95,4 +95,4 @@ Dot could be selected.
 * **v-model**: _String_  -- Color string
 * **selected**:_Boolean_ -- selected/unselected dot
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/ui/color-pickers)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/color-pickers)

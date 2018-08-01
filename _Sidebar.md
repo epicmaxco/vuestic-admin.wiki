@@ -9,6 +9,7 @@
   * [Checkboxes](Checkboxes)
   * [Radio Buttons](Radio-Buttons)
   * [Switch](Switch)
+  * [Date picker](Date-Picker)
   * [Wizards](Wizards)
   * [Medium Editor](Medium-Editor)
 * Statistics
@@ -18,7 +19,6 @@
   * [Buttons](Buttons)
   * [Modals](Modals)
   * [Tree view](Tree-view)
-  * [Date picker](Date-Picker)
   * [Color pickers](Color-Pickers)
 * Extra
   * [Tabs](Tabs)

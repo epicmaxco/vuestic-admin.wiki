@@ -53,4 +53,4 @@ data () {
 > **wizard-layout**: _String_ ( "vertical" |  "horizontal", default: "horizontal" ) -- Position of your wizard relatively to container  
 > **wizard-type**: _String_  ( "rich" |  "simple", default: "simple" ) -- "rich" will enhance beauty of your wizard  
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/forms/form-wizard)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-wizard)

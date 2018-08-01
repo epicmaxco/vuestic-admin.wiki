@@ -27,5 +27,5 @@ Sidebar is composed of 2 components:
 * `menu` - set of sidebar links.
 
 There are two types of components, that can be inserted in 'menu' slot:
-* **[`sidebar-link`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/components/SidebarLink.vue)** - wrapper on router link, with slot for title and icon.
-* **[`sidebar-link-group`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/components/SidebarLinkGroup.vue)** - wrapper on sidebar links, with with slot for title and icon. Used in cases, when sidebar links can be grouped in category.
+* **[`sidebar-link`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/components/SidebarLink.vue)** - wrapper on router link, with 'title' slot for title and icon.
+* **[`sidebar-link-group`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/components/SidebarLinkGroup.vue)** - wrapper with 'title' slot for title and icon and default slot for sidebar links. Used in cases, when sidebar links can be grouped in category.

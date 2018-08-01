@@ -1,5 +1,5 @@
 You can add nice charts! We are using `vue-chartjs`.
-```
+```html
 <vuestic-chart v-bind:data="chartData" :options="chartOptions" type="vertical-bar"></vuestic-chart>
 
 // default common options

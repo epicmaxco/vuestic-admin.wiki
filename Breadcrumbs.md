@@ -1,8 +1,15 @@
 Component, that helps to navigate between application pages and shows application structure.
 
+Breadcrumbs is composed of 2 components:
+* **app-breadcrumbs** - contains breadcrumbs functionality.
+* **vuestic-breadcrumbs** - contains breadcrumbs view and necessary styles.
+
 ```
-<app-breadcrumbs :breadcrumbs="{}"/>
+<app-breadcrumbs :breadcrumbs="{ root: {}, routes: [] }"/>
 ```
+
+**Props**
+* `breadcrumbs` - Object - app configuration object.
 
 Breadcrumbs object contains two properties: root - default breadcrumbs state, routes - other possible states.
 
@@ -12,3 +19,12 @@ Each breadcrumbs state is an object with following properties:
 * **displayName**: _String_ - name, which shows in app
 * **disabled**: _Boolean_ - possibility to click on displayed name in order to redirect to other page
 * **children**: _Array_ - states, that depend on current state 
+
+
+```
+<vuestic-breadcrumbs :breadcrumbs="" :current-path=""/>
+```
+
+**Props**
+* `breadcrumbs` - Object - pre-transformed configuration object.
+* `current-path` - String - default route path.

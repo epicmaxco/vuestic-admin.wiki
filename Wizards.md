@@ -1,4 +1,4 @@
-```
+```html
 <vuestic-wizard 
      :steps="vrSteps" 
      wizard-layout="vertical" 

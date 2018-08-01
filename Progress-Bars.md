@@ -1,17 +1,22 @@
 We have a wonderful progress bars for you!
 ```html
-<vuestic-progress-bar type="vertical" ref="vBasic" colorName="warning"></vuestic-progress-bar>
-
-// set duration of animation
-this.$refs['vBasic'].$data.valueAnimationInterval = this.valueAnimationInterval
-
-// set current value of progress bar
-this.$refs['vBasic'].$data.value = 100
+<vuestic-progress-bar
+            :value="75"
+            text="circle"
+            type="circle"
+            theme="Info"
+            :animated="true"
+            background-theme="White"
+          />
 ```  
-> **ref**: _String_ -- Name of your progress bar in `$refs`  
-> **type**: _String_ -- ( default: `horizontal` ) `vertical`, `hirizontal` or `circle` bar.   
-> **colorName**: _String_  -- Color name. Supported colors: `primary`, `danger`, `info`, `success`, `warning`, `white`, `black`, `lighterGray`  
-> **startColorName**: _String_  -- Color on starts of progress bar. Colors same as  `colorName`  
-> **backgroundColorName**: _String_  -- Color of background. Colors same as  `colorName`  
+**Props**
+* `value` - Number - defines level of scale filling. This number is also displayed in progress bar label, if 'text' property is not mounted directly.
+* `text` - String - name, that displayed in progress bar label
+* `type` - String (default: `horizontal`) - `vertical`, `horizontal` or `circle` bar
+* `size` - String (default: `basic`) - `thin`, `thick` or `basic` height of horizontal progress bar and width of vertical progress bar
+* `theme` - String  (default: `Primary`)  - name of theme, that sets color of progress bar scale. All list of themes contains [there](https://github.com/epicmaxco/vuestic-admin/tree/master/src/vuestic-theme/vuestic-components/vuestic-color-picker/VuesticTheme.js)
+* `backgroundTheme` - String (default: `White`) - name of theme, that sets background color of circle progress bar.
+* `disabled` - Boolean - defines if progress bar disabled or not. 
+* `animated` - Boolean - defines if progress bar scale mounted at once or gradually.
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/statistics/progress-bars)

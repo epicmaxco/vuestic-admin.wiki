@@ -5,7 +5,7 @@ Breadcrumbs is composed of 2 components:
 * **[`vuestic-breadcrumbs`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/vuestic-theme/vuestic-components/vuestic-breadcrumbs/VuesticBreadcrumbs.vue)** - contains breadcrumbs view and necessary styles.
 
 ```
-<app-breadcrumbs :breadcrumbs="{}"/>
+<app-breadcrumbs :breadcrumbs=""/>
 ```
 
 **Props**

@@ -11,37 +11,7 @@ Breadcrumbs is composed of 2 components:
 **Props**
 * `breadcrumbs` - Object - app configuration object.
 
-Breadcrumbs object contains two properties: root - default breadcrumbs state, routes - other possible states.
-
-```
-{
-  root: {
-    path: '/',
-    displayName: 'Home'
-  },
-  routes: [
-    {
-      path: 'dashboard',
-      displayName: 'menu.dashboard'
-    },
-    {
-      path: 'statistics',
-      displayName: 'menu.statistics',
-      disabled: true,
-      children: [
-        {
-          path: 'charts',
-          displayName: 'menu.charts',
-        },
-        {
-          path: 'progress-bars',
-          displayName: 'menu.progressBars'
-        },
-      ]
-    },
-    ...
-}
-```
+Breadcrumbs [`object`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-breadcrumbs/Breadcrumbs.js) contains two properties: root - default breadcrumbs state, routes - other possible states.
 
 Each breadcrumbs state is an object with following properties:
 

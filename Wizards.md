@@ -16,6 +16,7 @@
      </div>
 </vuestic-wizard>
 
+<script>
 data () {
    return {
       // how your steps should look like: 
@@ -48,6 +49,7 @@ data () {
         ]
    }
 }
+</script>
 ```
 
 **Props**

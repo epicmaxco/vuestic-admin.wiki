@@ -18,10 +18,12 @@
      v-bind:options="simpleOptions">
 </vuestic-multi-select>
 ```
-> **label**: _String_ -- Label of your Select  
-> **v-model**: _String_[] / _Object_[] -- Model of your select  
-> **option-key**: _String_ -- If model is an array of objects, use *option-key* to specify Object field to be used as an option  
-> **options**: _String_[] -- Array of options which shown in a dropdown  
-> **clearable**: _Boolean_ -- default - true. Provides cross to unselect value.
+**Props**
+
+* `label` - String - label of your select
+* `v-model` - Array (_String_[] | _Object_[]) - model of your select.
+* `option-key` - String - if model is an array of objects, use *option-key* to specify Object field to be used as an option.
+* `options` - Array (_String_[]) - if model is an array of objects, use *option-key* to specify Object field to be used as an option.
+* `clearable` - Boolean (default - true) - provides cross to unselect value.
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-elements)

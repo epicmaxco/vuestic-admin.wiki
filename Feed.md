@@ -1,5 +1,5 @@
 Simple feed in your dashboard!
-```
+```html
 <vuestic-feed :initialPosts="posts"></vuestic-feed>
 
 posts: [
@@ -12,4 +12,4 @@ posts: [
 ```  
 > **initialPosts**: _Array_ -- Use `:initialPosts="yourPostsArray"` to to display posts in feed  
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/extra) 
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/extra) 

@@ -21,7 +21,7 @@ Buttons support `hover`, `focus` and `disabled` states! Also Buttons have 2 addi
  
 # Icons, Groups, Dropdowns 
 You can easily use icon inside button! Just add class `btn-with-icon` to your button and `btn-with-icon-content` class to container for content of your button!
-```
+```html
 <button class="btn btn-primary btn-with-icon">
   <div class="btn-with-icon-content">
     <i class="ion-android-close ion"></i>
@@ -31,7 +31,7 @@ You can easily use icon inside button! Just add class `btn-with-icon` to your bu
 
 ```  
 Also you have a nice dropdown to use! Just add it to your dashboard as in example!
-```
+```html
 <div class="dropdown d-inline-flex" v-dropdown>
   <button class="btn btn-primary dropdown-toggle theme-toggle " type="button" id="dropdownMenuButton"
           data-toggle="dropdown">
@@ -48,7 +48,7 @@ Also you have a nice dropdown to use! Just add it to your dashboard as in exampl
 </div>
 ```
 Don't forget to add a nice buttons group!  
-```
+```html
 <div class="btn-toolbar  d-inline-flex" role="toolbar" aria-label="Toolbar with button groups">
   <div class="btn-group" role="group" aria-label="First group">
     <button type="button" class="btn btn-primary">Area</button>
@@ -59,7 +59,7 @@ Don't forget to add a nice buttons group!
 </div>
 ```
 And beautiful rounded button! Simply add `rounded-icon` class to your button, and icon inside.
-```
+```html
 <button class="btn btn-primary btn-with-icon rounded-icon">
   <div class="btn-with-icon-content">
     <i class="ion-android-close ion"></i>
@@ -68,7 +68,7 @@ And beautiful rounded button! Simply add `rounded-icon` class to your button, an
 ```  
 # Colors
 We have nice colors set for buttons! `btn-danger`, `btn-info`, `btn-dark`, `btn-warning`, `btn-success` and `btn-pale`.
-```
+```html
 <button class="btn btn-danger">
   Dont touch me! I'm HOT!
 </button>

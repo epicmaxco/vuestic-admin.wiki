@@ -90,4 +90,4 @@ We have nice colors set for buttons! `btn-danger`, `btn-info`, `btn-dark`, `btn-
 
 ```
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/ui/buttons)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/buttons)

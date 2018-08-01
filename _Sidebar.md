@@ -20,6 +20,8 @@
   * [Modals](Modals)
   * [Tree view](Tree-view)
   * [Color pickers](Color-Pickers)
+  * [Cards](Cards)
+  * [Tags](Tags)
 * Extra
   * [Tabs](Tabs)
   * [Alerts](Alerts)

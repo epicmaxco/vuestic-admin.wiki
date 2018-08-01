@@ -44,4 +44,4 @@
 
 Our Medium Editor integration throws an `initialized` event with [editor](https://github.com/yabwe/medium-editor#dynamically-addremove-elements-to-your-instance) object as it's payload, so you can use all the [Medium Editor](https://github.com/yabwe/medium-editor) features inside your wrapper component. 
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/forms/medium-editor)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/medium-editor)

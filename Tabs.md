@@ -11,4 +11,4 @@ Use nice and simle tabs in your dashboard!
 ```
 > **names**: _String_[] -- Just add array of tab names in `:names` and add same names in `slot` attributes of your tabs  
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/extra)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/extra)

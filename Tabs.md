@@ -9,6 +9,8 @@ Use nice and simle tabs in your dashboard!
   </div>
 </vuestic-tabs>
 ```
-> **names**: _String_[] -- Just add array of tab names in `:names` and add same names in `slot` attributes of your tabs  
+
+**Props**
+* `names` - Array (_String_[]) - array of tab names in `:names` (add same names in `slot` attributes of your tabs)
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/extra)

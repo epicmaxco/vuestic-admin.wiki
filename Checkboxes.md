@@ -21,4 +21,4 @@
 ```
 > Simply add `abc-checkbox abc-checkbox-primary abc-checkbox-circle` classes to checkbox container and `abc-label-text` class to label.  
   
-[Find DEMOs here!](http://vuestic.epicmax.co/#/forms/form-elements)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-elements)

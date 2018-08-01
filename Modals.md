@@ -26,13 +26,15 @@ export default {
   // ...
 }
 ```
-> **transition**: _String_ -- ( default: 'modal' )  
-> **small**: _Boolean_ -- ( default: 'false' ) Use `v-bind:small="true"` to set small size of modal  
-> **large**: _Boolean_ -- ( default: 'false' ) Use `v-bind:large="true"` to set large size of modal  
-> **force**: _Boolean_ -- ( default: 'false' ) Use `v-bind:force="true"` to dissallow backdrop click  
-> **okText**: _String_ -- ( default: 'CONFIRM' ) Use `:okText="'Some Text Here'"` to set text in confirm button  
-> **cancelText**: _String_ -- ( default: 'CANCEL' ) Use `:cancelText="'Some Text Here'"` to set text in cancel button  
-> **okClass**: _String_ -- ( default: 'btn btn-primary' ) Use `:okClass="'custom-class'"` to add prefered class to submit button  
-> **cancelClass**: _String_ -- ( default: 'btn btn-secondary' ) Use `:cancelClass="'custom-class'"` to add prefered class to cancel button  
+
+**Props**
+* `transition` - String (default: 'modal')
+* `small` - Boolean (default: false') - use `v-bind:small="true"` to set small size of modal
+* `large` - Boolean (default: false') - use `v-bind:large="true"` to set large size of modal 
+* `force` - Boolean (default: false') - use `v-bind:force="true"` to disallow backdrop click
+* `okText` - String (default: 'CONFIRM') - use `:okText="'Some Text Here'"` to set text in confirm button
+* `cancelText` - String (default: 'CANCEL') - use `:cancelText="'Some Text Here'"` to set text in cancel button
+* `okClass` - String (default: 'btn btn-primary') - use `:okClass="'custom-class'"` to add prefered class to submit button
+* `cancelClass` - String (default: 'btn btn-secondary') - use `:cancelClass="'custom-class'"` to add prefered class to cancel button 
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/modals)

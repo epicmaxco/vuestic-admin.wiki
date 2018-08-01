@@ -1,6 +1,6 @@
 ### Usage Example
 
-```
+```html
 <template>
   <vuestic-medium-editor @initialized="handleEditorInitialization" :editor-options="editorOptions">
     Initial Content

@@ -43,4 +43,4 @@ let chartData = {
 
 
 For more information and customization see [vue-chartjs docs](http://vue-chartjs.org/#/home)!  
-[Find DEMOs here!](http://vuestic.epicmax.co/#/statistics/charts).
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/statistics/charts)

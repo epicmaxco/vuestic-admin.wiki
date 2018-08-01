@@ -5,13 +5,43 @@ Breadcrumbs is composed of 2 components:
 * **vuestic-breadcrumbs** - contains breadcrumbs view and necessary styles.
 
 ```
-<app-breadcrumbs :breadcrumbs="{ root: {}, routes: [] }"/>
+<app-breadcrumbs :breadcrumbs="{}"/>
 ```
 
 **Props**
 * `breadcrumbs` - Object - app configuration object.
 
 Breadcrumbs object contains two properties: root - default breadcrumbs state, routes - other possible states.
+
+```
+{
+  root: {
+    path: '/',
+    displayName: 'Home'
+  },
+  routes: [
+    {
+      path: 'dashboard',
+      displayName: 'menu.dashboard'
+    },
+    {
+      path: 'statistics',
+      displayName: 'menu.statistics',
+      disabled: true,
+      children: [
+        {
+          path: 'charts',
+          displayName: 'menu.charts',
+        },
+        {
+          path: 'progress-bars',
+          displayName: 'menu.progressBars'
+        },
+      ]
+    },
+    ...
+}
+```
 
 Each breadcrumbs state is an object with following properties:
 

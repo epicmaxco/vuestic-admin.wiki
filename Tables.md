@@ -149,4 +149,4 @@ data () {
 
 ```  
 
-[Find DEMOs here!](http://vuestic.epicmax.co/tables)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/tables)

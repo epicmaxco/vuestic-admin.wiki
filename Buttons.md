@@ -1,6 +1,6 @@
 # Primary & Secondary Buttons
 Buttons support `hover`, `focus` and `disabled` states! Also Buttons have 2 additional sizes: `btn-sm` and `btn-micro`!  
-```
+```html
 <button class="btn btn-primary">
    PRIMARY BUTTON
 </button>

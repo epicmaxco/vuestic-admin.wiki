@@ -35,4 +35,4 @@ export default {
 > **okClass**: _String_ -- ( default: 'btn btn-primary' ) Use `:okClass="'custom-class'"` to add prefered class to submit button  
 > **cancelClass**: _String_ -- ( default: 'btn btn-secondary' ) Use `:cancelClass="'custom-class'"` to add prefered class to cancel button  
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/ui/modals)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/modals)

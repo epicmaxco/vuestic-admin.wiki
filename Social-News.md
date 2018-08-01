@@ -13,4 +13,4 @@ news: [ // Array of photos
 ```
 > **url**: _String  -- Social url of profile  
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/extra)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/extra)

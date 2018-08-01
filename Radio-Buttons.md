@@ -1,6 +1,6 @@
 # Radio Buttons  
 Radio button supports `disabled` and `checked` attributes
-```
+```html
 <div class="radio abc-radio abc-radio-primary">
      <input type="radio" name="radio1" id="radio1" value="option1" checked>
      <label for="radio1">

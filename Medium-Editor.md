@@ -40,7 +40,9 @@
   }
 </script>
 ```
-> **editor-options**: _Object_ -- Medium Editor [initialization options](https://github.com/yabwe/medium-editor#mediumeditor-options)  
+
+**Props**
+* `editor-options` - Object - medium editor [initialization options](https://github.com/yabwe/medium-editor#mediumeditor-options) 
 
 Our Medium Editor integration throws an `initialized` event with [editor](https://github.com/yabwe/medium-editor#dynamically-addremove-elements-to-your-instance) object as it's payload, so you can use all the [Medium Editor](https://github.com/yabwe/medium-editor) features inside your wrapper component. 
 

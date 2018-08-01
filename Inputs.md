@@ -54,4 +54,4 @@ Inputs support `disabled` attribute, bottom description, validation, side button
 ```
 > Just add `form-group-w-btn` class to `form-group` container and put button inside of it.  
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/forms/form-elements)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-elements)

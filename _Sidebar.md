@@ -20,6 +20,7 @@
   * [Modals](Modals)
   * [Tree view](Tree-view)
   * [Color pickers](Color-Pickers)
+  * [File Upload](File-Upload)
   * [Cards](Cards)
   * [Tags](Tags)
 * Extra

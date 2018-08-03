@@ -6,7 +6,7 @@
 * Statistics
   * [Charts](Charts)
   * [Progress Bars](Progress-Bars)
-* Form Elements
+* Forms
   * [Inputs](inputs)
   * [Selects](Selects)
   * [Checkboxes](Checkboxes)

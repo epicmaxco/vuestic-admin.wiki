@@ -26,4 +26,4 @@
 * `title` - card title
 * `default` - card body 
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/modals)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/cards)

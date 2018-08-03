@@ -3,6 +3,9 @@
   * [Sidebar](Sidebar)
   * [Breadcrumbs](Breadcrumbs)
   * [Routing](Routing)
+* Statistics
+  * [Charts](Charts)
+  * [Progress Bars](Progress-Bars)
 * Form Elements
   * [Inputs](inputs)
   * [Selects](Selects)
@@ -12,9 +15,7 @@
   * [Date picker](Date-Picker)
   * [Wizards](Wizards)
   * [Medium Editor](Medium-Editor)
-* Statistics
-  * [Charts](Charts)
-  * [Progress Bars](Progress-Bars)
+* [Tables](Tables)
 * UI Elements
   * [Buttons](Buttons)
   * [Modals](Modals)
@@ -30,7 +31,7 @@
   * [Profile Card](Profile-Card)
   * [Chat](Chat)
   * [Social-News](Social-News)
-* [Tables](Tables)
 * [Maps](Maps)
-* [Widget](Widget)
-* [Tooltips and Popovers](Tooltips-and-Popovers)
+* Other
+  * [Widget](Widget)
+  * [Tooltips and Popovers](Tooltips-and-Popovers)

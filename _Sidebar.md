@@ -12,7 +12,7 @@
   * [Checkboxes](Checkboxes)
   * [Radio Buttons](Radio-Buttons)
   * [Switch](Switch)
-  * [Date Picker](Date-Picker)
+  * [Date Pickers](Date-Pickers)
   * [Form Wizards](Wizards)
   * [Medium Editor](Medium-Editor)
 * [Tables](Tables)

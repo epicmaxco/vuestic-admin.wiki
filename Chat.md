@@ -13,6 +13,7 @@ chatMessages: [
   }
 ],
 ```
-> **height**: _String_ -- ( default: '20rem' ) Set height of chat container  
+**Props**
+* `height` - String (default: '20rem') - height of chat container 
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/extra)

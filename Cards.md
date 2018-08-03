@@ -24,6 +24,6 @@
 
 **Slots**
 * `title` - card title
-* `default` - card body 
+* `''(default)` - card body 
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/modals)

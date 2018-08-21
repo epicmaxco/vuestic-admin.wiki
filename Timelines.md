@@ -15,9 +15,7 @@ Let's break them apart:
         :date="step.date"
         :type="type"
       >
-        <vuestic-card
-          class="vuestic-horizontal-timeline__card"
-        >
+        <vuestic-card >
           <template slot="title">{{step.date}}</template>
           {{step.content}}
         </vuestic-card>
@@ -48,8 +46,7 @@ This component provides 2 modes:
       >
         <vuestic-card
           :theme="theme"
-          :class="{'vuestic-card--stripe-success': theme==='base'}"
-        >
+       >
           <template slot="title">{{step.date}}</template>
           {{step.content}}
         </vuestic-card>
@@ -64,7 +61,6 @@ There are 3 modes:
 ```html
 <vuestic-vertical-timeline
           :steps="simpleVerticalitems"
-          class="vuestic-timelines__vertical-simple-indicator-dark"
           :theme="'dark'"
         />
 ```

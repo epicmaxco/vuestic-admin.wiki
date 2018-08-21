@@ -21,6 +21,7 @@
   * [Modals](Modals)
   * [Tree View](Tree-view)
   * [Color Pickers](Color-Pickers)
+  * [Timelines](Timelines)
   * [File Upload](File-Upload)
   * [Cards](Cards)
   * [Tags](Tags)

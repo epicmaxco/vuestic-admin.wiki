@@ -36,5 +36,14 @@ export default {
 * `cancelText` - String (default: 'CANCEL') - use `:cancelText="'Some Text Here'"` to set text in cancel button
 * `okClass` - String (default: 'btn btn-primary') - use `:okClass="'custom-class'"` to add prefered class to submit button
 * `cancelClass` - String (default: 'btn btn-secondary') - use `:cancelClass="'custom-class'"` to add prefered class to cancel button 
+* `closeIconShown` - Boolean (default: true') - use `v-bind:closeIconShown="false"` to hide modal close button
+* `okDisabled` - Boolean (default: false') - use `v-bind:okDisabled="true"` to forbid user to click on "OK" modal button
+* `cancelDisabled` - Boolean (default: false') - use `v-bind:cancelDisabled="true"` to forbid user to click on "Cancel" modal button
+* `noButtons` - Boolean (default: false') - use `v-bind:noButtons="true"` to hide all buttons, which placed at the bottom of the modal
+```
+
+**Events**
+* `ok` - action, that happens if user clicks on "OK" button
+* `cancel` -  action, that happens if user clicks on "Cancel" button or close icon
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/modals)

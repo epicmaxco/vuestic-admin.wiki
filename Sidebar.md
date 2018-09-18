@@ -29,3 +29,14 @@ Sidebar is composed of 2 components:
 There are two types of components, that can be inserted in 'menu' slot:
 * **[`sidebar-link`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/components/SidebarLink.vue)** - wrapper on router link, with 'title' slot for title and icon.
 * **[`sidebar-link-group`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/components/SidebarLinkGroup.vue)** - wrapper with 'title' slot for title and icon and default slot for sidebar links. Used in cases, when sidebar links can be grouped in category.
+
+If you want to add icon into submenu, just choose necessary sidebar-link and insert suitable icon into its 'title' slot. For example:
+
+```html
+<sidebar-link :to="{ name: 'dashboard' }">
+  <span slot="title">
+     <span class="sidebar-menu-item-icon vuestic-icon vuestic-icon-dashboard"></span>
+     <span>{{ $t('menu.dashboard') }}</span>
+  </span>
+</sidebar-link>
+```

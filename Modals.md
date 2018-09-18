@@ -40,7 +40,6 @@ export default {
 * `okDisabled` - Boolean (default: false') - use `v-bind:okDisabled="true"` to forbid user to click on "OK" modal button
 * `cancelDisabled` - Boolean (default: false') - use `v-bind:cancelDisabled="true"` to forbid user to click on "Cancel" modal button
 * `noButtons` - Boolean (default: false') - use `v-bind:noButtons="true"` to hide all buttons, which placed at the bottom of the modal
-```
 
 **Events**
 * `ok` - action, that happens if user clicks on "OK" button

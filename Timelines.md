@@ -17,6 +17,17 @@ Here's the general example:
 </vuestic-timeline>
 ```
 
+### vuestic-timeline
+```html
+<vuestic-timeline vertical centered>
+  <!-- vuestic-timeline-items here -->
+</vuestic-timeline>
+```
+
+*Props*:
+* **vertical** - _Boolean_. Default - false.
+* **centered** - _String_. Default - false.
+
 ### vuestic-timeline-item
 
 ```html
@@ -33,14 +44,3 @@ Here's the general example:
 
 *Props*:
 * **active** - _Boolean_. Default - false.
-
-### vuestic-vertical-timeline
-```html
-<vuestic-timeline vertical centered>
-  <!-- vuestic-timeline-items here -->
-</vuestic-timeline>
-```
-
-*Props*:
-* **vertical** - _Boolean_. Default - false.
-* **centered** - _String_. Default - false.

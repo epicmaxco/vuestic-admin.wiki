@@ -17,7 +17,7 @@ Here's the general example:
 </vuestic-timeline>
 ```
 
-### vuestic-vertical-timeline-item
+### vuestic-timeline-item
 
 ```html
 <vuestic-timeline-item active>

@@ -1,72 +1,46 @@
 ## Components
 
-Timelines are composed of 4 components:
-* **vuestic-horizontal-timeline-item**
-* **vuestic-horizontal-timeline**
-* **vuestic-vertical-timeline-item**
-* **vuestic-vertical-timeline**
+* **vuestic-timeline-item** - timeline item
+* **vuestic-timeline** - timeline wrapper
 
-Let's break them apart:
-
-### vuestic-horizontal-timeline-item
+Here's the general example:
 ```html
-<vuestic-horizontal-timeline-item
-        :step="step"
-        :date="step.date"
-        :type="type"
-      >
-        <vuestic-card >
-          <template slot="title">{{step.date}}</template>
-          {{step.content}}
-        </vuestic-card>
-      </vuestic-horizontal-timeline-item>
+<vuestic-timeline vertical centered>
+  <vuestic-timeline-item active>
+    <template slot="before">
+      [date]
+    </template>
+    <template slot="after">
+      [some text]
+    </template>
+  </vuestic-timeline-item>
+</vuestic-timeline>
 ```
-Slot provides possibility to switch `vuestic-card` for something else.
-
-### vuestic-horizontal-timeline
-```html
-<vuestic-horizontal-timeline
-          :steps="horizontalCardsItems"
-          :type="'card'"
-        />
-```
-This component provides 2 modes:
-* simple
-* card
-
-* **currentStep** - _Number_ - your current step on timeline. Default - 0.
-* **theme** - _String_ card mode provides possibility to choose card theme. Default - 'base'.
 
 ### vuestic-vertical-timeline-item
+
 ```html
-<vuestic-vertical-timeline-item
-        :step="step"
-        :date="step.date"
-        :type="type"
-      >
-        <vuestic-card
-          :theme="theme"
-       >
-          <template slot="title">{{step.date}}</template>
-          {{step.content}}
-        </vuestic-card>
-      </vuestic-vertical-timeline-item>
+<vuestic-timeline-item active>
+  <template slot="before">
+    <div class="vuestic-timeline-item__title">Styled title</div>
+    <div class="vuestic-timeline-item__description">Styled description</div>
+  </template>
+  <template slot="after">
+    <div class="vuestic-timeline-item__text">Text aligned symmetrically</div>
+  </template>
+</vuestic-timeline-item>
 ```
-There are 3 modes:
-* label
-* simple
-* centered
+
+*Props*:
+* **active** - _Boolean_. Default - false.
 
 ### vuestic-vertical-timeline
 ```html
-<vuestic-vertical-timeline
-          :steps="simpleVerticalitems"
-          :theme="'dark'"
-        />
+<vuestic-timeline vertical centered>
+  <!-- vuestic-timeline-items here -->
+</vuestic-timeline>
 ```
-This component provides 2 modes:
-* simple
-* centered
 
-* **currentStep** - _Number_ - your current step on timeline. Default - 0.
-* **theme** - _String_ simple mode provides possibility to choose card theme. Default - 'base'.
+*Props*:
+* **vertical** - _Boolean_. Default - false.
+* **centered** - _String_. Default - false.

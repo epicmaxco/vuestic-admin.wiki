@@ -22,6 +22,7 @@
   * [Tree View](Tree-view)
   * [Color Pickers](Color-Pickers)
   * [Timelines](Timelines)
+  * [Grid](Grid)
   * [Dropdowns](Dropdowns)
   * [File Upload](File-Upload)
   * [Cards](Cards)

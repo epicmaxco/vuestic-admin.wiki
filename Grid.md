@@ -3,7 +3,7 @@ Main container - ** `va-layout` **
 
 **`va-layout`** controls by **`gutter`**, which can be:
 
-* **`gutter-xs`**
-* **`gutter-sm`**
-* **`gutter-md`**
-* **`gutter-lg`**
+* **`gutter--xs`**
+* **`gutter--sm`**
+* **`gutter--md`**
+* **`gutter--lg`**

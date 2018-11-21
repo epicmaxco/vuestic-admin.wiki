@@ -10,7 +10,7 @@ Main container - **`va-layout`**
 
 API:
 
-- **`align--start`**
+1) **`align--start`**
 * **`align--end`**
 * **`align--center`**
 * **`align--baseline`**

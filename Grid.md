@@ -21,3 +21,10 @@ Main container - **`va-layout`**
 * **`align-self--end`**
 * **`align-self--center`**
 * **`align-self--baseline`**
+
+**align-content**:
+* **`align-content--start`**
+* **`align-content--end`**
+* **`align-content--center`**
+* **`align-content--space-between`**
+* **`align-content--space-around`**

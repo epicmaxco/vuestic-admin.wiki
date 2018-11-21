@@ -1,5 +1,5 @@
-Main container - ** `va-layout` **
-** `va-layout` ** can be used for a page oriented to the center, or considering that **` fluid` ** prop expands its full width. ** `va-row` ** is used for partitioning and contains v-flex.
+Main container - **`va-layout`**
+**`va-layout`** can be used for a page oriented to the center, or considering that **`fluid`** prop expands its full width. **`va-row`** is used for partitioning and contains v-flex.
 
 **`va-layout`** controls by **`gutter`**, which can be:
 

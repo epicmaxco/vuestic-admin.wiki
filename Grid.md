@@ -1,2 +1,9 @@
+Main container - ** `va-layout` **
+** `va-layout` ** can be used for a page oriented to the center, or considering that **` fluid` ** prop expands its full width. ** `va-row` ** is used for partitioning and contains v-flex.
 
-**`va-layout`** может использоваться для страницы, ориентированной на центр, или с учётом того, что **`fluid`** prop расширяет свою полную ширину. **`va-row`** используется для разделения разделов и содержитv-flex.
+** `va-layout` ** controls by **`gutter`**, which can be:
+
+* **`gutter-xs`**
+* **`gutter-sm`**
+* **`gutter-md`**
+* **`gutter-lg`**

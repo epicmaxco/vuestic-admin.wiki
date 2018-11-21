@@ -1,5 +1,3 @@
-# Grid
-
 Main container - **`va-layout`**
 ```html
 <div class="va-layout gutter--md">

@@ -28,3 +28,10 @@ Main container - **`va-layout`**
 * **`align-content--center`**
 * **`align-content--space-between`**
 * **`align-content--space-around`**
+
+**justify**:
+* **`justify--start`**
+* **`justify--end`**
+* **`justify--center`**
+* **`justify--space-around`**
+* **`justify--space-between`**

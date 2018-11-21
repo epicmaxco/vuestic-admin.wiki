@@ -26,7 +26,6 @@ Main container - **`va-layout`**
 * **`gutter--lg`**
 
 # API:
-
 **align**:
 * **`align--start`**
 * **`align--end`**

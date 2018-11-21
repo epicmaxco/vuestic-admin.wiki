@@ -35,3 +35,9 @@ Main container - **`va-layout`**
 * **`justify--center`**
 * **`justify--space-around`**
 * **`justify--space-between`**
+
+**justify-self**:
+* **`justify-self--start`**
+* **`justify-self--end`**
+* **`justify-self--center`**
+* **`justify-self--baseline`**

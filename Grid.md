@@ -1,18 +1,18 @@
 Main container - **`va-layout`**
 ```html
 <div class="va-layout gutter--md">
-      <div class="va-row">
-        <div class="flex">
-          Grid sizes
-        </div>
-      </div>
-      <div class="va-row row wrap">
-        <div class="flex xs12">
-          <div class="_blue-rectangle">
+   <div class="va-row">
+     <div class="flex">
+       Grid sizes
+     </div>
+   </div>
+   <div class="va-row row wrap">
+     <div class="flex xs12">
+       <div class="_blue-rectangle">
             12
-          </div>
-        </div>
-      </div
+       </div>
+     </div>
+   </div
 </div>
 ```
 

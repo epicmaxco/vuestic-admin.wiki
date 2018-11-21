@@ -1,4 +1,10 @@
 Main container - **`va-layout`**
+```html
+<div class="va-layout gutter--lg fluid">
+  ....
+</div>
+```
+
 **`va-layout`** can be used for a page oriented to the center, or considering that **`fluid`** prop expands its full width. **`va-row`** is used for partitioning and contains v-flex.
 
 **`va-layout`** controls by **`gutter`**, which can be:

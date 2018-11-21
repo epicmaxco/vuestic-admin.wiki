@@ -15,3 +15,9 @@ Main container - **`va-layout`**
 * **`align--end`**
 * **`align--center`**
 * **`align--baseline`**
+
+**align-self**:
+* **`align-self--start`**
+* **`align-self--end`**
+* **`align-self--center`**
+* **`align-self--baseline`**

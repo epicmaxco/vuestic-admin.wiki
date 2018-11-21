@@ -8,7 +8,7 @@ Main container - **`va-layout`**
 * **`gutter--md`**
 * **`gutter--lg`**
 
-#API:
+# API:
 
 **align**:
 * **`align--start`**

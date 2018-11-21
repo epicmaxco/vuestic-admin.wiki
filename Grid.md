@@ -9,8 +9,8 @@ Main container - **`va-layout`**
 * **`gutter--lg`**
 
 API:
-
-1) **`align--start`**
-* **`align--end`**
-* **`align--center`**
-* **`align--baseline`**
+* **`align`**:
+**`align--start`**
+**`align--end`**
+**`align--center`**
+**`align--baseline`**

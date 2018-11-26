@@ -29,11 +29,11 @@ Main container - **`va-layout`**
 
 **Gutters:**
 
-| Prefix                    | Description                
+| Class Name                    | Description                
 | -------------             |:-----------------------------:        |
 | **`gutter--xs`**          | Extra small gutter between cells      |
 | **`gutter--sm`**          | Small gutter between cells            |
-| **`gutter-md`**           | Default gutter between cells          |
+| **`gutter--md`**           | Default gutter between cells          |
 | **`gutter--lg`**          | Large gutter between cells            |
 | **`gutter--xl`**          | Extra large gutter between cells      |
 

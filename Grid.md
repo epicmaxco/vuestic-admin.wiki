@@ -39,6 +39,22 @@ You can use our **breakpoints** to set the length of you container:
 | **`lg`(number)**   | 1 - 12      |
 | **`xl`(number)**   | 1 - 12|
 
+Example:
+
+```html
+<div class="va-row">
+          <div class="flex xs2 md4">
+            <div>xs2 md4</div>
+          </div>
+          <div class="flex xs8 md4">
+            <div>xs8 md4</div>
+          </div>
+          <div class="flex xs2 md4">
+            <div>xs2 md4</div>
+          </div>
+        </div>
+```
+
 # Gutters:
 
 **`va-layout`** controls by **`gutter`**, which can be:

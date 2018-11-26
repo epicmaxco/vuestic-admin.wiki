@@ -53,12 +53,12 @@ Exmaple:
 
 # API:
 **align**:
-* **`align--start`** - `align-items: flex-start`
-* **`align--end`** - `align-items: flex-end`
-* **`align--center`** - `align-items: center`
-* **`align--baseline`** - `align-items: baseline`
+* **`align--start`** - cross-start margin edge of the items is placed on the cross-start line
+* **`align--end`** - cross-end margin edge of the items is placed on the cross-end line
+* **`align--center`** - items are centered in the cross-axis`
+* **`align--baseline`** - items are aligned such as their baselines align
 
-**align-self**:
+**align-self** property accepts the same 5 values as the align-items:
 * **`align-self--start`**
 * **`align-self--end`**
 * **`align-self--center`**

@@ -48,7 +48,7 @@ Exmaple:
           Grid sizes
         </div>
       </div>
- </div>
+</div>
 ```
 
 # API:

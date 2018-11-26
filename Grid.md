@@ -39,13 +39,15 @@ Main container - **`va-layout`**
 | **`gutter--lg`**          | Large gutter between cells            |
 | **`gutter--xl`**          | Extra large gutter between cells      |
 
-```html<div class="va-layout gutter--md">
+```html
+<div class="va-layout gutter--md">
       <div class="va-row">
         <div class="flex">
           Grid sizes
         </div>
       </div>
- </div>```
+ </div>
+```
 
 # API:
 **align**:

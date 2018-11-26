@@ -27,6 +27,16 @@ Main container - **`va-layout`**
 
 **`va-layout`** can be used for a page oriented to the center, or considering that **`fluid`** prop expands its full width. **`va-row`** is used for partitioning and contains v-flex.
 
+**Gutters:**
+
+| Prefix                    | Description                
+| -------------             |:-----------------------------:        |
+| **`gutter--xs`**          | Extra small gutter between cells      |
+| **`gutter--sm`**          | Small gutter between cells            |
+| **`gutter-md`**           | Default gutter between cells          |
+| **`gutter--lg`**          | Large gutter between cells            |
+| **`gutter--xl`**          | Extra large gutter between cells      |
+
 **`va-layout`** controls by **`gutter`**, which can be:
 
 * **`gutter--xs`**

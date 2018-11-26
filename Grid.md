@@ -29,6 +29,8 @@ Main container - **`va-layout`**
 
 # Gutters:
 
+**`va-layout`** controls by **`gutter`**, which can be:
+
 | Class Name                    | Description                
 | -------------             |:-----------------------------:        |
 | **`gutter--xs`**          | Extra small gutter between cells      |
@@ -36,13 +38,6 @@ Main container - **`va-layout`**
 | **`gutter--md`**           | Default gutter between cells          |
 | **`gutter--lg`**          | Large gutter between cells            |
 | **`gutter--xl`**          | Extra large gutter between cells      |
-
-**`va-layout`** controls by **`gutter`**, which can be:
-
-* **`gutter--xs`**
-* **`gutter--sm`**
-* **`gutter--md`**
-* **`gutter--lg`**
 
 # API:
 **align**:

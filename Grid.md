@@ -19,7 +19,7 @@ Main container - **`va-layout`**
 
 | Prefix        | Description                
 | ------------- |:-----------------------------:        |
-| *`xs`*          | Phones (<600px)                       |
+| **`xs`**          | Phones (<600px)                       |
 | `sm`          | Small devices Tablets (≥600px)        |
 | `md`          | Medium devices Desktops (≥960)        |
 | `lg`          | Large devices Desktops (≥1280px)      |

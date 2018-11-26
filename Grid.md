@@ -42,17 +42,17 @@ You can use our **breakpoints** to set the length of you container:
 Example:
 
 ```html
-        <div class="va-row">
-          <div class="flex xs2 md4">
-            <div class="_green-rectangle">xs2 md4</div>
-          </div>
-          <div class="flex xs8 md4">
-            <div class="_green-rectangle">xs8 md4</div>
-          </div>
-          <div class="flex xs2 md4">
-            <div class="_green-rectangle">xs2 md4</div>
-          </div>
-        </div>
+<div class="va-row">
+  <div class="flex xs2 md4">
+    <div class="_green-rectangle">xs2 md4</div>
+  </div>
+  <div class="flex xs8 md4">
+    <div class="_green-rectangle">xs8 md4</div>
+  </div>
+  <div class="flex xs2 md4">
+    <div class="_green-rectangle">xs2 md4</div>
+  </div>
+</div>
 ```
 
 # Gutters:

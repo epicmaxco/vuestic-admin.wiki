@@ -27,6 +27,18 @@ Main container - **`va-layout`**
 
 **`va-layout`** can be used for a page oriented to the center, or considering that **`fluid`** prop expands its full width. **`va-row`** is used for partitioning and contains v-flex.
 
+# BreakPoints: 
+
+You can use our **breakpoints** to set the length of you container:
+
+| Prefix             | Number range                
+| -------------      |:-----------------------------:        |
+| **`xs`(number)**   | 1 - 12                       |
+| **`sm`(number)**   | 1 - 12        |
+| **`md`(number)**   | 1 - 12        |
+| **`lg`(number)**   | 1 - 12      |
+| **`xl`(number)**   | 1 - 12|
+
 # Gutters:
 
 **`va-layout`** controls by **`gutter`**, which can be:

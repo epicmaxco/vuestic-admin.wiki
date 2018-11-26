@@ -39,6 +39,8 @@ Main container - **`va-layout`**
 | **`gutter--lg`**          | Large gutter between cells            |
 | **`gutter--xl`**          | Extra large gutter between cells      |
 
+Exmaple:
+
 ```html
 <div class="va-layout gutter--md">
       <div class="va-row">

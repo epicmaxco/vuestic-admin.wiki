@@ -53,10 +53,10 @@ Exmaple:
 
 # API:
 **align**:
-* **`align--start`**
-* **`align--end`**
-* **`align--center`**
-* **`align--baseline`**
+* **`align--start`** - `align-items: flex-start`
+* **`align--end`** - `align-items: flex-end`
+* **`align--center`** - `align-items: center`
+* **`align--baseline`** - `align-items: baseline`
 
 **align-self**:
 * **`align-self--start`**

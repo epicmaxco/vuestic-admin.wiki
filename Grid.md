@@ -65,21 +65,21 @@ Exmaple:
 * **`align-self--baseline`**
 
 **align-content**:
-* **`align-content--start`**
-* **`align-content--end`**
-* **`align-content--center`**
-* **`align-content--space-between`**
-* **`align-content--space-around`**
+* **`align-content--start`** - lines packed to the start of the container
+* **`align-content--end`** - lines packed to the end of the container
+* **`align-content--center`** - lines packed to the center of the container
+* **`align-content--space-between`** - lines evenly distributed; the first line is at the start of the container while the last one is at the end
+* **`align-content--space-around`** - lines evenly distributed with equal space between them
 
 **justify**:
-* **`justify--start`**
-* **`justify--end`**
-* **`justify--center`**
-* **`justify--space-around`**
-* **`justify--space-between`**
+* **`justify--start`** -  items are packed toward the start line
+* **`justify--end`** - items are packed toward to end line
+* **`justify--center`** - items are centered along the line
+* **`justify--space-around`** - items are evenly distributed in the line with equal space around them
+* **`justify--space-between`** - items are evenly distributed in the line; first item is on the start line, last item on the end line
 
 **justify-self**:
-* **`justify-self--start`**
-* **`justify-self--end`**
-* **`justify-self--center`**
+* **`justify-self--start`** - The item is packed flush to each other toward the start edge of the alignment container in the appropriate axis.
+* **`justify-self--end`** - The item is packed flush to each other toward the end edge of the alignment container in the appropriate axis.
+* **`justify-self--center`** - For items that are not children of a flex container, this value is treated like `start`.
 * **`justify-self--baseline`**

@@ -15,6 +15,7 @@ Main container - **`va-layout`**
    </div
 </div>
 ```
+* **List of displays: **
 
 | Prefix        | Description                
 | ------------- |:-----------------------------:        |

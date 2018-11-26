@@ -15,7 +15,7 @@ Main container - **`va-layout`**
    </div
 </div>
 ```
-**List of displays:**
+#List of displays:
 
 | Prefix        | Description                
 | ------------- |:-----------------------------:        |
@@ -27,7 +27,7 @@ Main container - **`va-layout`**
 
 **`va-layout`** can be used for a page oriented to the center, or considering that **`fluid`** prop expands its full width. **`va-row`** is used for partitioning and contains v-flex.
 
-**Gutters:**
+#Gutters:
 
 | Class Name                    | Description                
 | -------------             |:-----------------------------:        |

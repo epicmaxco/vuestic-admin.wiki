@@ -20,10 +20,10 @@ Main container - **`va-layout`**
 | Prefix        | Description                
 | ------------- |:-----------------------------:        |
 | **`xs`**          | Phones (<600px)                       |
-| `sm`          | Small devices Tablets (≥600px)        |
-| `md`          | Medium devices Desktops (≥960)        |
-| `lg`          | Large devices Desktops (≥1280px)      |
-| `xl`          | Extra large devices Desktops (≥1920px)|
+| **`sm`**          | Small devices Tablets (≥600px)        |
+| **`md`**          | Medium devices Desktops (≥960)        |
+| **`lg`**          | Large devices Desktops (≥1280px)      |
+| **`xl`**          | Extra large devices Desktops (≥1920px)|
 
 **`va-layout`** can be used for a page oriented to the center, or considering that **`fluid`** prop expands its full width. **`va-row`** is used for partitioning and contains v-flex.
 

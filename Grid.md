@@ -54,6 +54,40 @@ Example:
   </div>
 </div>
 ```
+# Offsets
+
+You can use our **offset** to set the space between left and current elements of you container:
+
+| Prefix             | Number range                
+| -------------      |:-----------------------------:        |
+| **`offset--`xs(number)**   | 1 - 12                       |
+| **`offset--`sm(number)**   | 1 - 12        |
+| **`offset--`md(number)**   | 1 - 12        |
+| **`offset--`lg(number)**   | 1 - 12      |
+| **`offset--`xl(number)**   | 1 - 12|
+
+Example
+
+```html
+<div class="va-row">
+  <div class="flex xs1 offset--md3 offset--lg2">
+    <div class="_blue-rectangle">
+           First
+    </div>
+  </div>
+  <div class="flex xs1 offset--md1 offset--lg3">
+    <div class="_blue-rectangle">
+          Second
+    </div>
+  </div>
+  <div class="flex xs1 offset--md2 offset--lg1">
+    <div class="_blue-rectangle">
+          Last
+    </div>
+  </div>
+</div>
+```
+
 
 # Gutters:
 

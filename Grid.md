@@ -31,14 +31,6 @@ Main container - **`va-layout`**
 
 You can use our **breakpoints** to set the length of you container:
 
-| Prefix             | Number range                
-| -------------      |:-----------------------------:        |
-| **`xs`(number)**   | 1 - 12                       |
-| **`sm`(number)**   | 1 - 12        |
-| **`md`(number)**   | 1 - 12        |
-| **`lg`(number)**   | 1 - 12      |
-| **`xl`(number)**   | 1 - 12|
-
 Example:
 
 ```html
@@ -57,14 +49,6 @@ Example:
 # Offsets
 
 You can use our **offset** to set the space between left and current elements of you container:
-
-| Prefix             | Number range                
-| -------------      |:-----------------------------:        |
-| **`offset--`xs(number)**   | 1 - 12                       |
-| **`offset--`sm(number)**   | 1 - 12        |
-| **`offset--`md(number)**   | 1 - 12        |
-| **`offset--`lg(number)**   | 1 - 12      |
-| **`offset--`xl(number)**   | 1 - 12|
 
 Example
 

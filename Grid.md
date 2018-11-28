@@ -25,7 +25,7 @@ Main container - **`va-layout`**
 | **`lg`**          | Large devices Desktops (≥1280px)      |
 | **`xl`**          | Extra large devices Desktops (≥1920px)|
 
-**`va-layout`** can be used for a page oriented to the center, or considering that **`fluid`** prop expands its full width. **`va-row`** is used for partitioning and contains v-flex.
+**`va-layout`** can be used for a center focused page, or considering that **`fluid`** prop expands its full width. **`va-row`** is used for partitioning and contains v-flex.
 
 # BreakPoints: 
 

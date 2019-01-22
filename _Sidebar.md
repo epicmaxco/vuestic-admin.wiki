@@ -17,6 +17,7 @@
   * [Medium Editor](Medium-Editor)
 * [Tables](Tables)
 * UI Elements
+  * [Icons](Icons)
   * [Buttons](Buttons)
   * [Modals](Modals)
   * [Tree View](Tree-view)

@@ -1,3 +1,5 @@
+![](https://app.zeplin.io/project/5bcd9657767a220982a4ab61/screen/5bcd968c31bd7d099aae2608)
+
 ```html
 <va-button
  outline
@@ -9,11 +11,19 @@
 
 <va-button
  flat large
- color="success"
+ color="info"
  icon="brandico brandico-facebook"
  icon-right="iconicstroke iconicstroke-info"
 >
  Button 2
+</va-button>
+
+<va-button
+ small color="warning"
+ icon-right="iconicstroke iconicstroke-info"
+ href="http://epic-spinners.epicmax.co/"
+>
+ Button 3
 </va-button>
 
 <va-button outline small icon="ion-md-close ion"/>

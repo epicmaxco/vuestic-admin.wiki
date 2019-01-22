@@ -28,10 +28,10 @@
 ```  
 
 **Props**
-* `tag` - String (default: 'button')
+* `tag` - String (default: 'button') - use this property to set the tag of element, which behaviour is more suitable for your button.
 * `outline` - Boolean - use `v-bind:outline="true"` to set outline type of button
 * `flat` - Boolean - use `v-bind:flat="true"` to set flat type of button 
-* `color` - String (default: 'success') - set the color of the button. We can choose one color from a set of theme colors (primary, secondary, info, error, warning)
+* `color` - String (default: 'success') - use this property to set the color of the button. We can choose one color from a set of theme colors (primary, secondary, info, error, warning)
 * `small` - Boolean - use `v-bind:small="true"` to set small size of modal
 * `large` - Boolean - use `v-bind:large="true"` to set large size of modal 
 * `icon` - Boolean - use `v-bind:icon="true"` to set icon from the left side of the button

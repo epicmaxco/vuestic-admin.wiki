@@ -1,5 +1,3 @@
-![](https://app.zeplin.io/project/5bcd9657767a220982a4ab61/screen/5bcd968c31bd7d099aae2608)
-
 ```html
 <va-button
  outline

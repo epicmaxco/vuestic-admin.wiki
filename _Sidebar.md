@@ -30,7 +30,7 @@
   * [Tags](Tags)
 * Extra
   * [Tabs](Tabs)
-  * [Alerts](Alerts)
+  * [Notifications](Notifications)
   * [Feed](Feed)
   * [Profile Card](Profile-Card)
   * [Chat](Chat)

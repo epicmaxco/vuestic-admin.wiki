@@ -1,7 +1,8 @@
 ```html
 <va-notification 
   v-model="isVisible" 
-  color="info" closeable
+  color="info" 
+  closeable
 >
  <span class="va-badge va-badge--success"> Paid </span>
  You successfully read this important alert message.

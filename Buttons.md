@@ -1,3 +1,5 @@
+# Buttons
+
 ```html
 <va-button
  outline

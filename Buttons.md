@@ -111,4 +111,30 @@ export default {
 
 # Pagination
 
+This component is used to separate data, what helps user to receive information easier. Integrated in tables and lists.
+
+```html
+<va-pagination 
+  :total-pages="20"
+  :length="3"  
+  v-model="activePage"
+/>
+``` 
+
+```javascript
+export default {
+  data () {
+    return {
+      activePage: 2
+    }
+  }
+}
+``` 
+
+**Props**
+* `value` - Number. Value of active button in pagination component. 
+* `length` - Number. Amount of buttons (instead of navigation buttons) that are shown in the component at one moment. Default - 5.
+* `totalPages` - Number. Amount of all pages. If it is not specified, it is equal to length value.
+* `disabled` - Boolean.
+
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/buttons)

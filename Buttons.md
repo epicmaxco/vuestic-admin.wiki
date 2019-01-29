@@ -53,7 +53,72 @@
 
 # Button groups
 
+This component is used to group set of buttons. Buttons in this case save their pre-defined behaviour.
+
+```html
+<va-button
+ outline
+ color="success"
+ icon="brandico brandico-facebook"
+>
+ Button 1
+</va-button>
+
+<va-button
+ flat large
+ color="info"
+ icon="brandico brandico-facebook"
+ icon-right="iconicstroke iconicstroke-info"
+>
+ Button 2
+</va-button>
+
+<va-button
+ small color="warning"
+ icon-right="iconicstroke iconicstroke-info"
+ href="http://epic-spinners.epicmax.co/"
+>
+ Button 3
+</va-button>
+
+<va-button outline small icon="ion-md-close ion"/>
+```  
+
 # Button toggles
+
+This component is used as an alternative for radio-button.
+
+```html
+<va-button-toggle 
+  v-model="model"
+  options="options"
+  toggle-color="warning"/>
+``` 
+
+```javascript
+export default {
+  data () {
+    return {
+      options: [
+        { label: 'One', value: 'one' },
+        { label: 'Two', value: 'two' },
+        { label: 'Three', value: 'three' }
+      ],
+      model: 'two'
+    }
+  }
+}
+``` 
+
+**Props**
+* `options` - Array. Contains objects with value and label properties. Button entities will be created according to this array.
+* `value` - String. Value of active button in button toggle component. 
+* `toggle-color` - String. Set color of active button in button toggle component. Toggle colors variety is the same as variety of colors for buttons.
+* `outline` - Boolean.
+* `flat` - Boolean.
+* `color` - String.
+* `small` - Boolean.
+* `large` - Boolean. 
 
 # Pagination
 

@@ -56,33 +56,21 @@
 This component is used to group set of buttons. Buttons in this case save their pre-defined behaviour.
 
 ```html
-<va-button
- outline
- color="success"
- icon="brandico brandico-facebook"
->
- Button 1
-</va-button>
+<va-button-group>
+ <va-button color="danger" icon="maki maki-art-gallery"> First </va-button>
+ <va-button color="danger"> Second </va-button>
+ <va-button color="danger"> Third </va-button>
+</va-button-group>
 
-<va-button
- flat large
- color="info"
- icon="brandico brandico-facebook"
- icon-right="iconicstroke iconicstroke-info"
->
- Button 2
-</va-button>
-
-<va-button
- small color="warning"
- icon-right="iconicstroke iconicstroke-info"
- href="http://epic-spinners.epicmax.co/"
->
- Button 3
-</va-button>
-
-<va-button outline small icon="ion-md-close ion"/>
+<va-button-group>
+ <va-button color="dark"> One </va-button>
+ <va-button color="dark"> Two </va-button>
+ <va-button color="dark"> Three </va-button>
+ <va-button color="dark" icon="ion-ios-arrow-down arrow-down"/>
+</va-button-group>
 ```  
+
+Used without any props. Buttons are inserted in default slot.
 
 # Button toggles
 
@@ -116,6 +104,7 @@ export default {
 * `toggle-color` - String. Set color of active button in button toggle component. Toggle colors variety is the same as variety of colors for buttons.
 * `outline` - Boolean.
 * `flat` - Boolean.
+* `disabled` - Boolean.
 * `color` - String.
 * `small` - Boolean.
 * `large` - Boolean. 

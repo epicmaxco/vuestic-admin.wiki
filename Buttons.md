@@ -51,4 +51,10 @@
 ### References
 * Router-link: https://router.vuejs.org/api/
 
+# Button groups
+
+# Button toggles
+
+# Pagination
+
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/buttons)

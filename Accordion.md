@@ -10,3 +10,6 @@
           </div>
         </va-collapse>
 ```  
+
+**Props**
+* `expand` - Boolean (default: false) - use this property to allow accordion to expand

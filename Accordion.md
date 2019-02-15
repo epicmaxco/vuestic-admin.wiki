@@ -3,7 +3,7 @@
 ### va-accordion
 
 ```html
-       <va-accordion>
+      <va-accordion>
         <va-collapse>
           <span slot="header"> Expand This Block </span>
           <div slot="body">

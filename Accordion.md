@@ -41,5 +41,5 @@
 
 **Props**
 * `value` - Boolean (default: false)
-* `isBackgroundExists - Boolean (default: false)
+* `isBackgroundExists` - Boolean (default: false)
 * `noHeader` - Boolean (default: false)

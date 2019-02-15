@@ -1,7 +1,7 @@
 # Accordion
 
 ```html
-<va-collapse isBackgroundExists>
+        <va-collapse isBackgroundExists>
           <span slot="header">Accordeon with background</span>
           <div slot="body">
             <div>

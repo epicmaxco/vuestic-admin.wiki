@@ -55,3 +55,5 @@
 * `value` - Boolean (default: false) - controls the opened/closed state of content
 * `withBackground` - Boolean (default: false) - add background color to collapse content
 * `customHeader` - Boolean (default: false) - add possibility to set your custom header (for example button)
+
+[Find DEMOs here!](https://vuestic.epicmax.co/#/admin/ui/collapse)

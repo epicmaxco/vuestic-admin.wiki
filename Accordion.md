@@ -3,7 +3,7 @@
 ### va-accordion
 
 ```html
-      <va-accordion>
+      <va-accordion expand>
         <va-collapse>
           <span slot="header"> Expand This Block </span>
           <div slot="body">
@@ -12,7 +12,7 @@
             </div>
           </div>
         </va-collapse>
-        <va-collapse isBackgroundExists>
+        <va-collapse withBackground>
           <span slot="header">Accordeon with background</span>
           <div slot="body">
             <div>
@@ -20,6 +20,18 @@
             </div>
           </div>
         </va-collapse>
+        <va-collapse customHeader>
+          <span slot="header">
+            <va-button>
+              No-header collapse
+            </va-button>
+          </span>
+          <div slot="body">
+            <div>
+              Expand three content
+            </div>
+          </div>
+        </va-collapse>    
       </va-accordion>
 ```  
 

@@ -42,7 +42,7 @@ Accordion is a component which organizes content within collapsable items. Accor
 
 ### va-collapse
 
-Provides possibility to toggle the visibility of content across your project.
+Collapse is a component which provides possibility to toggle the visibility of content across your project.
 
 ```html
         <va-collapse>

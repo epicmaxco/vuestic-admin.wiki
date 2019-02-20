@@ -2,6 +2,8 @@
 
 ### va-accordion
 
+Accordion is a component which organizes content within collapsable items. Accordions can toggle through a number of text blocks with a single click.
+
 ```html
       <va-accordion expand>
         <va-collapse>

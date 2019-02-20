@@ -41,5 +41,5 @@
 
 **Props**
 * `value` - Boolean (default: false) - controls the opened/closed state of content
-* `isBackgroundExists` - Boolean (default: false) - add background color to collapse content
-* `noHeader` - Boolean (default: false) - delete header
+* `withBackground` - Boolean (default: false) - add background color to collapse content
+* `customHeader` - Boolean (default: false) - delete header

@@ -5,7 +5,7 @@
 Accordion is a component which organizes content within collapsable items. Accordions can toggle through a number of text blocks with a single click.
 
 ```html
-      <va-accordion expand>
+      <va-accordion>
         <va-collapse>
           <span slot="header"> Expand This Block </span>
           <div slot="body">
@@ -36,9 +36,6 @@ Accordion is a component which organizes content within collapsable items. Accor
         </va-collapse>    
       </va-accordion>
 ```  
-
-**Props**
-* `expand` - Boolean (default: false) - use this property to allow accordion to expand
 
 ### va-collapse
 

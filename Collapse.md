@@ -56,7 +56,7 @@ Collapse is a component which provides possibility to toggle the visibility of c
 ```
 
 **Props**
-* `value` - Boolean (default: false) - controls the opened/closed state of content
+* `defaultValue` - Boolean (default: false) - set default value, which controls the opened/closed state of content
 * `withBackground` - Boolean (default: false) - add background color to collapse content
 * `customHeader` - Boolean (default: false) - add possibility to set your custom header (for example button)
 

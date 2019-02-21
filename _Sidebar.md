@@ -19,7 +19,7 @@
 * UI Elements
   * [Icons](Icons)
   * [Buttons](Buttons)
-  * [Accordion](Accordion)
+  * [Collapse](Collapse)
   * [Modals](Modals)
   * [Tree View](Tree-view)
   * [Color Pickers](Color-Pickers)

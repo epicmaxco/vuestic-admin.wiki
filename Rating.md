@@ -1,8 +1,8 @@
 ## Components
 
 Rating is composed of 2 components:
-* **VaRating** *
-* **VaRatingItem** *
+* **VaRating**
+* **VaRatingItem**
 
 Let's break them apart: 
 

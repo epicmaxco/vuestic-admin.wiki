@@ -29,3 +29,13 @@ Let's break them apart:
 * `max` - Number (default: 5) - use this property to set items count in rating
 * `size` - String (default: 'medium') - use this property to set items size in rating ('medium', 'large', 'small' or simple String (6rem, 30px) 
 * `color`- String (default: #4ae387) - use this property to set items color in rating
+
+### VaRatingItem
+
+```html
+<va-rating-item
+        :value="true"
+        icon="fa-bug"
+/>
+```
+

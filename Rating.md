@@ -39,3 +39,14 @@ Let's break them apart:
 />
 ```
 
+**Props**
+* `value` - Boolean (default: false)
+* `icon` - String (default: 'fa-star')
+* `isRatingHover` - Boolean (default: false)
+* `halfIcon` - String
+* `isHalf` - Boolean
+* `iconClasses` - String
+* `iconStyles` - Object (default : { fontSize: '16px', cursor: 'pointer' })
+* `color` - String
+* `emptyIcon` - String (default: 'fa-star-o')
+* `hover` - Boolean (default: false)

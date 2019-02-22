@@ -29,6 +29,7 @@
   * [File Upload](File-Upload)
   * [Cards](Cards)
   * [Tags](Tags)
+  * [Rating](Rating)
 * Extra
   * [Tabs](Tabs)
   * [Notifications](Notifications)

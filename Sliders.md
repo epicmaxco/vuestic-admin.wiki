@@ -47,9 +47,21 @@
 </div>
 ```  
 
+```javascript
+export default {
+  data () {
+    return {
+      value: 90,
+      value2: [20, 60]
+    }
+  },
+}
+``` 
+
 **Props**
 * `range` - Boolean - if set to 'true', slider becomes range.
 * `value` - Number.
+* `label-value` - String - overwrite value views. Examples: '40px', '33%', etc.
 * `value-visible` - Boolean - if set to 'true', value label will always be shown. 
 * `min` - Number (default: 0).
 * `max` - Number (default: 100).
@@ -59,5 +71,5 @@
 * `invert-label` - Boolean - if set to 'true', label goes right.
 * `disabled` - Boolean.
 * `pins` - Boolean - if set to 'true', display markers on slider track appear.
-* `icon` - Object. Insert icon from the left side of the slider. Should follow color theme.
-* `icon-right` - Object. Insert icon from the right side of the slider. Should follow color theme.
+* `icon` - String. Insert icon from the left side of the slider. Should follow color theme.
+* `icon-right` - String. Insert icon from the right side of the slider. Should follow color theme.

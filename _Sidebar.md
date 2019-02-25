@@ -30,6 +30,7 @@
   * [Cards](Cards)
   * [Tags](Tags)
   * [Rating](Rating)
+  * [Sliders](Sliders)
 * Extra
   * [Tabs](Tabs)
   * [Notifications](Notifications)

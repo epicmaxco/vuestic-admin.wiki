@@ -114,10 +114,19 @@ export default {
 This component is used to separate data, what helps user to receive information easier. Integrated in tables and lists.
 
 ```html
-<va-pagination 
-  :total-pages="20"
-  :length="3"  
-  v-model="activePage"
+<va-pagination
+ small
+ :pages="10" 
+ color="success"
+ v-model="activePage"
+/>
+
+<va-pagination
+ :pages="10" 
+ :visible-pages="3"
+ :icon="{ direction: 'fa fa-volume-off' }"
+ :boundary-links="false"
+ v-model="activePage"
 />
 ``` 
 
@@ -132,9 +141,16 @@ export default {
 ``` 
 
 **Props**
-* `value` - Number. Value of active button in pagination component. 
-* `length` - Number. Amount of buttons (instead of navigation buttons) that are shown in the component at one moment. Default - 5.
-* `totalPages` - Number. Amount of all pages. If it is not specified, it is equal to length value.
+* `value` - Number - value of active button in pagination component. 
+* `length` - Number (default: 5) - amount of buttons (instead of navigation buttons) that are shown in the component at one moment.
+* `totalPages` - Number - amount of all pages. If it is not specified, it is equal to length value.
 * `disabled` - Boolean.
+* `small` - Boolean.
+* `large` - Boolean.
+* `color` - String (default: 'info').
+* `boundaryLinks` - Boolean - shows boundary ('>>', '<<') icons.
+* `directionLinks` - Boolean - shows direction ('>', '<') icons.
+* `icon` - Object (default: { direction: 'fa fa-angle-left', boundary: 'fa fa-angle-double-left' }) - change left icons. Values of object properties are icon classes.
+* `iconRight` - Object (default: { direction: 'fa fa-angle-right', boundary: 'fa fa-angle-double-right' }) - change right icons. Values of object properties are icon classes.
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/buttons)

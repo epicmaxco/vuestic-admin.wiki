@@ -28,7 +28,7 @@
   * [Dropdowns](Dropdowns)
   * [File Upload](File-Upload)
   * [Cards](Cards)
-  * [Tags](Tags)
+  * [Chips](Chips)
   * [Rating](Rating)
   * [Sliders](Sliders)
 * Extra

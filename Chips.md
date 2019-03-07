@@ -45,6 +45,16 @@ Normal closeable outline chip with possibility to set color.
 </va-tag>
 ``` 
 
+```javascript
+export default {
+  data () {
+    return {
+      isCloseableTagVisible: true
+    }
+  }
+}
+``` 
+
 **Props**
 * `value` - Boolean - controls tag visibility.
 * `color` - String (default: 'success') - use this property to set the color of the tag. We can choose one color from a set of theme colors (primary, secondary, info, error, warning).

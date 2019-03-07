@@ -9,6 +9,7 @@
 ```  
 
 **Props**
+* `value` - Boolean - controls chip visibility.
 * `outline` - Boolean.
 * `color` - String (default: 'success') - use this property to set the color of the chip. We can choose one color from a set of theme colors (primary, secondary, info, error, warning).
 * `small` - Boolean.
@@ -29,6 +30,7 @@ Small chip with possibility to set color.
 
 **Props**
 * `color` - String (default: 'success') - use this property to set the color of the badge. We can choose one color from a set of theme colors (primary, secondary, info, error, warning).
+* `outline` - Boolean.
 
 # Tags
 
@@ -36,6 +38,7 @@ Normal closeable outline chip with possibility to set color.
 
 ```html
 <va-tag 
+ v-model="isCloseableTagVisible"
  closeable
 >
  Tag
@@ -43,6 +46,7 @@ Normal closeable outline chip with possibility to set color.
 ``` 
 
 **Props**
+* `value` - Boolean - controls tag visibility.
 * `color` - String (default: 'success') - use this property to set the color of the tag. We can choose one color from a set of theme colors (primary, secondary, info, error, warning).
 * `closeable` - Boolean.
 

@@ -3,6 +3,7 @@
 ```html
 <va-chip
  icon="brandico brandico-facebook"
+ icon-right="iconicstroke iconicstroke-info"
 >
  Plus chip
 </va-chip>
@@ -21,7 +22,8 @@
 Small chip with possibility to set color.
 
 ```html
-<va-badge 
+<va-badge
+ outline 
  color="warning"
 >
  On Hold

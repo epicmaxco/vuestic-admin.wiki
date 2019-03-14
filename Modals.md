@@ -40,8 +40,8 @@ export default {
 * `noEscDismiss` - Boolean (default: false) - use `no-esc-dismiss: true` to disallow close modal on esc button click
 * `noOutsideDismiss` - Boolean (default false) - use `no-outside-dismiss: true` to disallow close modal when outside modal was clicked
 * `hideDefaultActions` - Boolean (default: false) - use `hideDefaultActions: true` to hide Cancel and Ok buttons
-* `okText` - String (default: 'CONFIRM') - use `okText="Some Text Here"` to set text in confirm button
-* `cancelText` - String (default: 'CANCEL') - use `cancelText="Some Text Here"` to set text in cancel button
+* `okText` - String (default: 'OK') - use `okText="Some Text Here"` to set text in confirm button
+* `cancelText` - String (default: 'Cancel') - use `cancelText="Some Text Here"` to set text in cancel button
 * `fixedLayout` - Boolean (default: false) - use `fixedLayout: true` to scroll only content in modal. Title and actions will be fixed 
 * `withoutTransitions` - Boolean (default: false) - use `withoutTransitions: true` to turn off the animations on the modal
 

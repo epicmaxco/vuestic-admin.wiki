@@ -12,7 +12,6 @@
   * [Checkboxes](Checkboxes)
   * [Radio Buttons](Radio-Buttons)
   * [Switch](Switch)
-  * [Datepickers](Date-Pickers)
   * [Form Wizards](Wizards)
   * [Medium Editor](Medium-Editor)
 * [Tables](Tables)

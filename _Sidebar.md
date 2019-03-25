@@ -31,6 +31,7 @@
   * [Chips](Chips)
   * [Rating](Rating)
   * [Sliders](Sliders)
+  * [Datepickers](Datepickers)
 * Extra
   * [Tabs](Tabs)
   * [Notifications](Notifications)

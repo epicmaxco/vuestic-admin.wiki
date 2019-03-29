@@ -57,4 +57,27 @@ data () {
 * `wizard-layout` - String ("vertical" | "horizontal", default: "horizontal") - position of your wizard relatively to container
 * `wizard-type` - String ("rich" | "simple", default: "simple") - "rich" will enhance beauty of your wizard
 
+**References**
+* Validation rules: https://baianat.github.io/vee-validate/guide/rules.html
+
+**Component Examples (with validation)**
+
+```html
+<vuestic-checkbox
+ name="hsCheckbox"
+ required
+ v-validate="'required'"
+ :label="$t('forms.controls.unselected')"
+ v-model="checkbox.unselected"
+/>
+
+<vuestic-radio-button
+ name="hsRadio"
+ required
+ v-validate="'included: 1'"
+ v-model="radioSelectedOption"
+ label="1"
+/>
+```
+
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-wizards)

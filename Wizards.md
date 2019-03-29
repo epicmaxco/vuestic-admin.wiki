@@ -78,6 +78,16 @@ data () {
  v-model="radioSelectedOption"
  label="1"
 />
+
+<vuestic-switch
+ v-model="isOk"
+ name="hsSwitch"
+ required
+ v-validate="'required'"
+>
+ <span slot="trueTitle">Yes</span>
+ <span slot="falseTitle">No</span>
+</vuestic-switch>
 ```
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-wizards)

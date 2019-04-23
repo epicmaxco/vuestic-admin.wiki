@@ -1,16 +1,37 @@
-Use nice and simle tabs in your dashboard!
+### Key points
+
+### Limitations
+
+More work in the future. For now we focus on bare-bones tab and make it solid.
+
+* Only one style option.
+* There is no content, only tabs themselves.
+* Tabs are positioned only on top.
+* Scroll is native scroll. No fancy arrows or custom scroll.
+
+### Template
+
 ```html
-<vuestic-tabs class="tabs" :names="['FirstTab', 'SecondTab']">
-  <div slot="SecondTab" class="d-flex justify-content-center">
-    Second Tab content
-  </div>
-  <div slot="FirstTab" class="d-flex justify-content-center">
-    First Tab content
-  </div>
-</vuestic-tabs>
+<va-tabs v-model="tabValue">
+  <va-tab
+    v-for="title in tabTitles"
+    :key="title"
+  >
+    {{title}}
+  </va-tab>
+</va-tabs>
 ```
 
-**Props**
-* `names` - Array (_String_[]) - array of tab names (add same names in `slot` attributes of your tabs)
+### Props
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/extra)
+#### Component: va-tabs
+
+* `value`: Number - selected tab index.
+* `right`: Boolean - align right.
+* `center`: Boolean - align center.
+* `grow`: Boolean - tabs will take full width.
+* `hideSlider`: Boolean - hide slider.
+
+#### Component: va-tab
+
+Has no props.

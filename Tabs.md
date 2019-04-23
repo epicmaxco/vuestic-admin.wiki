@@ -1,8 +1,6 @@
-### Key points
-
 ### Limitations
 
-More work in the future. For now we focus on bare-bones tab and make it solid.
+For now we focus on bare-bones tab and make it solid.
 
 * Only one style option.
 * There is no content, only tabs themselves.

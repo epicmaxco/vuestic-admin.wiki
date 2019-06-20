@@ -13,7 +13,8 @@
 * `value` - Boolean - controls chip visibility.
 * `outline` - Boolean.
 * `color` - String (default: 'success') - use this property to set the color of the chip. We can choose one color from a set of theme colors (primary, secondary, info, error, warning).
-* `small` - Boolean.
+* `small` - Boolean
+* `large` - Boolean
 * `icon` - String - insert icon with defined class from the left side of the chip.
 * `iconRight` - String - insert icon with defined class from the right side of the chip
 

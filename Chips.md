@@ -37,7 +37,7 @@ Small chip with possibility to set color.
 
 # Count Badges
 
-Normal closeable outline chip with possibility to set color.
+Badge for displaying numeric countable information (f.e. in notifications, messages).
 
 ```html
 <va-count-badge

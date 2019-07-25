@@ -35,32 +35,21 @@ Small chip with possibility to set color.
 * `color` - String (default: 'success') - use this property to set the color of the badge. We can choose one color from a set of theme colors (primary, secondary, info, error, warning).
 * `outline` - Boolean.
 
-# Tags
+# Count Badges
 
 Normal closeable outline chip with possibility to set color.
 
 ```html
-<va-tag 
- v-model="isCloseableTagVisible"
- closeable
+<va-count-badge
+ :number="999"
+ color="info"
 >
- Tag
-</va-tag>
-``` 
-
-```javascript
-export default {
-  data () {
-    return {
-      isCloseableTagVisible: true
-    }
-  }
-}
+ Statuses
+</va-count-badge>
 ``` 
 
 **Props**
-* `value` - Boolean - controls tag visibility.
-* `color` - String (default: 'success') - use this property to set the color of the tag. We can choose one color from a set of theme colors (primary, secondary, info, error, warning).
-* `closeable` - Boolean.
+* `number` - Number.
+* `color` - String (default: 'success').
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/buttons)
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/chips)

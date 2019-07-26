@@ -6,11 +6,10 @@
   * [Charts](Charts)
   * [Progress Bars](Progress-Bars)
 * Forms
-  * [Inputs](inputs)
+  * [Inputs](Inputs)
   * [Selects](Selects)
   * [Checkboxes](Checkboxes)
   * [Radio Buttons](Radio-Buttons)
-  * [Switch](Switch)
   * [Medium Editor](Medium-Editor)
 * [Tables](Tables)
 * UI Elements

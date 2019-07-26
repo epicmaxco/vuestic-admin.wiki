@@ -1,7 +1,6 @@
 * Layout 
   * [Navbar](Navbar)
   * [Sidebar](Sidebar)
-  * [Breadcrumbs](Breadcrumbs)
   * [Routing](Routing)
 * Statistics
   * [Charts](Charts)

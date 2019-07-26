@@ -1,5 +1,3 @@
-# Date Pickers
-
 ```html
 <va-date-picker
   :config="{mode: 'multiple'}"

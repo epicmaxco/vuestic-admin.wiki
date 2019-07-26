@@ -1,10 +1,8 @@
-# Squared checkbox 
-
 Сheckbox supports `disabled` and `checked` attributes
 
 ```html
-<va-checkbox 
-  v-model="value" 
+<va-checkbox
+  v-model="value"
   label="Selected"
 />
 <va-checkbox
@@ -13,17 +11,25 @@
   :errorCount="3"
   label="With errors"
 />
-```  
+<va-checkbox
+  v-model="array"
+  array-value="one"
+/>
+```
 
 **Props**
 * `id` - String
-* `label` - String - label to the right of checkbox
 * `name` - String
-* `value` - Boolean - main value
-* `disabled` - Boolean - shows or hide the popover
-* `readonly` - Boolean | String | Number - shows or hide the popover
-* `errorMessages` - Boolean | String | Number - shows or hide the popover
+* `label` - String - label to the right of checkbox
+* `value` - Boolean | Array - main value
+* `arrayValue` - Any
+* `indeterminate` - Boolean - indeterminate state. Note that `value` should be `true` for indeterminate icon to be displayed.
+* `disabled` - Boolean
+* `readonly` - Boolean
+* `checkedIcon` - String | Array (default: 'ion ion-md-checkmark')
+* `indeterminateIcon` - String | Array (default: 'ion ion-md-remove')
+* `errorMessages` - Number - list of error messages for current input field
 * `errorCount` - Number (default: 1) - shows a number of errors to display, given an array of error messages is passed
-* `error` - Boolean - define whether the fihis property to set the color of the track. We can choose one color from a set of theme colors (primary, secondary, info, error, warning)
+* `error` - Boolean - define whether the field is error or not
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-elements)

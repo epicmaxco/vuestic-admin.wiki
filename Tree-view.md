@@ -1,46 +1,38 @@
+### Template
 ```html
-  <vuestic-tree-root>
-    <vuestic-tree-category label="Apparel">
-      <vuestic-tree-node>Jackets</vuestic-tree-node>
-    </vuestic-tree-category>
-  </vuestic-tree-root>
+  <va-tree-root>
+      <va-tree-category label="Electronics">
+        <va-tree-node>Cellphones</va-tree-node>
+      </va-tree-category>
+      <va-tree-category isOpen label="Products">
+        <va-tree-category label="Cables">
+          <va-tree-node>Audio</va-tree-node>
+          <va-tree-node>Video</va-tree-node>
+          <va-tree-node>Optical</va-tree-node>
+        </va-tree-category>
+        <va-tree-node>Monitors</va-tree-node>
+        <va-tree-node>Keyboards</va-tree-node>
+      </va-tree-category>
+    </va-tree-root>
 ```
 
-## Components
+### Props
+#### Component: `va-tree-root`
+* `color` - String - set a color for the hove tree
+#### Component: `va-tree-category`
+* `label` - String, Number - label of the category
+* `isOpen` - Boolean - default state of category
+* `icon` - String - set a icon before the label
+* `color` - String - set a color of category switcher
 
-Tree view is composed of 3 components:
-* **vuestic-tree-root** - Tree root.
-* **vuestic-tree-category** - Tree category. You can keep category inside root or another category.
-* **vuestic-tree-node** - Tree node. You can keep node inside root or category.
+#### Component: `va-tree-node`
+* `hightlighted` - Boolean - highlight the label of node
+* `icon` - String - name of icon at the _left_ of node
+* `iconRight` - String - name of icon at the _right_ of node
 
-Let's break them apart:
-
-### vuestic-tree-root
-Public methods:
-* `collapse` - collapse tree root
-* `expand` - expand tree root and nested categories (recursively)
-
-You can call expand and collapse via refs. Check [example](https://github.com/epicmaxco/vuestic-admin/blob/master/src/components/ui/tree-view/TreeViewAdvancedPreview.vue) if you must.
-
-### vuestic-tree-category
-Public methods:
-* `collapse` - collapse category
-* `expand` - expand category and nested categories (recursively)
-
-We also got an `icon` slot to simplify padding your icon. Here's an [example](https://github.com/epicmaxco/vuestic-admin/blob/master/src/components/ui/tree-view/TreeViewIconsPreview.vue)
-
-**Props**
-* `label` - String | Number - category label
-* `isOpen` - Boolean - defines default open|closed state. prop is bound unidirectionaly (component won't emit changes).
-
-### vuestic-tree-node
-
-**Slots**
+### Slots 
+* ***Components `va-tree-category`, `va-tree-node`***
 * `checkbox`
-* `icon`
-* `iconRight`
-They just provide utility paddings.
-
 --------------
 
 

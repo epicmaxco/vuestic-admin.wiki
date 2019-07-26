@@ -17,7 +17,7 @@
 * UI Elements
   * [Icons](Icons)
   * [Buttons](Buttons)
-  * [Collapse](Collapse)
+  * [Collapses](Collapse)
   * [Modals](Modals)
   * [Tree View](Tree-view)
   * [Color Pickers](Color-Pickers)

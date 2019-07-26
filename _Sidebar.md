@@ -35,7 +35,6 @@
   * [Popovers](Popovers)
 * Extra
   * [Tabs](Tabs)
-  * [Notifications](Notifications)
   * [Feed](Feed)
   * [Profile Card](Profile-Card)
   * [Chat](Chat)

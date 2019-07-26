@@ -1,45 +1,41 @@
-We are using `v-tooltip`.
 ```html
-<v-popover>
-  <!-- This will be the popover target (for the events and position) -->
-  <button>Click me</button>
-  <!-- This will be the content of the popover -->
-  <MyAwesomeComponent slot="popover"/>
-</v-popover>
-```
+<va-popover
+  title="Popover title"
+  message="Popover text"
+  placement="bottom"
+>
+ <span>Hover Me</span>
+</va-popover>
+
+<va-popover
+  title="Popover title"
+  message="Popover text"
+  placement="bottom"
+  icon="fa fa-gear"
+  color="danger"
+>
+ <span>Hover Me</span>
+</va-popover>
+
+<va-popover
+  title="Popover title"
+  message="Popover text"
+  placement="bottom"
+  trigger="click"
+>
+ <span>Click Me</span>
+</va-popover>
+```  
+
 **Props**
-* `open` - Boolean
-```html
-<v-popover>
-  <button>Click me</button>
-
-  <template slot="popover">
-    <a v-close-popover>Close</a>
-  </template>
-</v-popover>
-```
+* `open` - Boolean - shows or hide the popover
+* `icon` - String - use `icon="fa fa-gear"` to set the icon of the popover.
+* `message` - String - text to be displayed in the popover
+* `title` - String - text to be displayed in the popover title
 * `disabled` - Boolean - on mobile, you can disable the tooltips with the VTooltip.enabled property
-```html
-<v-popover :disabled="isDisabled"></v-popover>
-```
-```html
-data () {
-  return {
-    isDisabled: true,
-  }
-}
-```
-* `placement` - String - place, where tooltip text is situated.
-```html
-        topTooltipOptions: {
-          content: 'Top tooltip text',
-          placement: 'top'
-        }
-```
-* `popoverClass` - String | Array
-* `autoHide` - Boolean - automatically close the tooltip on mouseover. To disable this, set the autoHide option to false.
-```html
-VTooltip.options.autoHide = false
-```
+* `placement` - String (default: 'bottom') - place, where tooltip text is situated.
+* `trigger` - String (default: 'hover') - typeof event triggering the popover. (Possible triggers: 'hover', 'click', 'focus', 'manual').
+* `color` - String (default: 'success') - use this property to set the color of the popover. We can choose one color from a set of theme colors (primary, secondary, info, error, warning)
+* `autoHide` - Boolean (default: true) - automatically close the tooltip on mouseover.
 
-Find more information see [v-tooltip docs](https://github.com/Akryum/v-tooltip)!
+More information - [v-tooltip docs](https://github.com/Akryum/v-tooltip)!

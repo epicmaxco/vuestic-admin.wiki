@@ -30,7 +30,6 @@
   * [Chips](Chips)
   * [Rating](Rating)
   * [Sliders](Sliders)
-  * [Popovers](Popovers)
   * [Datepickers](Datepickers)
 * Extra
   * [Tabs](Tabs)
@@ -40,3 +39,6 @@
   * [Chat](Chat)
   * [Social-News](Social-News)
 * [Maps](Maps)
+* Other
+  * [Widget](Widget)
+  * [Tooltips and Popovers](Tooltips-and-Popovers)

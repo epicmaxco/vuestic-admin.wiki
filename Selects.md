@@ -1,5 +1,3 @@
-# Selects 
-
 ```html
 <va-select
   :options="options"

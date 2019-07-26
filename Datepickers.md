@@ -2,16 +2,22 @@
 
 ```html
 <va-date-picker
-  mode="multiple"
-  :disable="disable"
-  v-model="multipleDates"
+  :config="{mode: 'multiple'}"
+  v-model="date"
+  label="Pick dates"
 />
 ```
 
 **Props**
 * `value` - defines selected date
 * `weekDays` - Boolean - use `:weekDays="true"` to add panel with days of week
-* `mode` - String (default: 'single') - use this property to set datepicker's mode (`single`, `multiple`, `range`)
-* `enableTime` - Boolean - use `:weekDays="true"` to enable time choosing
-* `dateFormat` - String (default: 'Y-m-d') - use this property to set date format
-* `disable` - Array - use this property to set array of disabled dates.
+* `placeholder` - String - set input placeholder
+* `label` - String - set input label
+* `disabled` - Boolean - set input disabled
+* `error` - Boolean - change input color to `danger`
+* `success` - Boolean - change input color to `success`
+* `messages` - Array - use to show info messages
+* `errorMessages` - Array - use to show errors
+* `config` - Object - use config to change datepicker options
+
+More information - [flatpickr docs](https://flatpickr.js.org/options/)

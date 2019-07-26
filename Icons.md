@@ -1,28 +1,21 @@
 ```html
-<va-icon 
- large
- icon="iconicstroke iconicstroke-info" 
- color="info"
-/>
+  <va-icon :name="iconicstroke iconicstroke-info"/>
 
-<va-icon 
- icon="glyphicon glyphicon-glass" 
- fixed-width :rotation="45" 
-/>
-
-<va-icon 
- icon="glyphicon glyphicon-glass" 
- color="danger" :size="60"
-/>
+  <va-icon
+    :name="fa fa-anchor"
+    color="info"
+    rotation="45"
+    size="60"
+  />
 ```
 
-**Props**
-* `icon` - String - use this property to set the class of icon from chosen iconset (f.e. Font Awesome, Maki, Entypo, etc.)
-* `small` - Boolean - use `v-bind:small="true"` to set small size of icon
-* `large` - Boolean - use `v-bind:large="true"` to set large size of icon 
-* `size` - String | Number - use this property to set your own size of icon
-* `fixedWidth` - Boolean - use this property to set the vertical alignment to the icon
-* `rotation` - String | Number - use this property to set the rotation degree for icon 
-* `color` - String (default: 'success') - use this property to set the color of the icon. We can choose one color from a set of theme colors (primary, secondary, info, error, warning) 
+***Props***
+* name - `String, Array` - The name of icon set and icon (will be used as class). We support Vuestic, Iconic, Glyphicon, Maki, Entypo, Brandico, Font Awesome, Material design icons. 
+* small - `Boolean` - If `small` prop is `true`, icon size will be 1rem (16px by default)
+* large - `Boolean` - If `large` prop is `true`, icon size will be 2.25rem
+* size - `String, Number` - Sets the custom size of icon in pixels
+* fixedWidth - `Boolean` - If `fixedWidth` prop is `true`, width of the icon will be 1.25rem
+* rotation - `String, Number` - Sets the degree of icons rotation.
+* color - `String` - Sets the color of icon
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/icons)

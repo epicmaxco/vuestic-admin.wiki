@@ -7,6 +7,7 @@
   * [Progress Bars](Progress-Bars)
 * Forms
   * [Inputs](Inputs)
+  * [Datepickers](Datepickers)
   * [Selects](Selects)
   * [Checkboxes](Checkboxes)
   * [Radio Buttons](Radio-Buttons)
@@ -29,7 +30,6 @@
   * [Chips](Chips)
   * [Rating](Rating)
   * [Sliders](Sliders)
-  * [Datepickers](Datepickers)
   * [Popovers](Popovers)
 * Extra
   * [Tabs](Tabs)

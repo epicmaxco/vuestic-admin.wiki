@@ -19,13 +19,13 @@ Let's break them apart:
 ```
 
 **Props**
-* `icon` - String (default: 'fa-star') - use this property to set Icon
-* `halfIcon` - String - use this property to set half icon
-* `emptyIcon` - String - use this property to set not selected icon
-* `value` - Number (default: 1) - use this property to set rating
-* `readonly` - Boolean (default: false) - use this property to make component readonly
-* `disabled` - Boolean (default: false) - use this property to make component disabled
-* `numbers` - Boolean (default: false) - use this property to set numbers mode
-* `max` - Number (default: 5) - use this property to set items count in rating
-* `size` - String (default: 'medium') - use this property to set items size in rating ('medium', 'large', 'small' or simple String (6rem, 30px) 
-* `color`- String (default: #4ae387) - use this property to set items color in rating
+* `icon` - String (default: 'fa fa-star') - icon for full selected rating item.
+* `halfIcon` - String (default: 'fa fa-star-half-full') - icon for half selected rating item
+* `emptyIcon` - String - icon for not selected rating item
+* `value` - Number (default: 1) - rating value (could be like `2.5` for halves).
+* `readonly` - Boolean
+* `disabled` - Boolean
+* `numbers` - Boolean - makes `va-rating` use numbers instead of icons
+* `max` - Number (default: 5) - max number of rating items
+* `size` - String (default: 'medium') - use this property to set items size in rating. You can use preset values (`"medium"`, `"large"`, `"small"`) or define exact size: `"30px"`.
+* `color`- String (default: #4ae387) - theme or color

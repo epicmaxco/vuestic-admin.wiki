@@ -1,4 +1,5 @@
 ### Key points
+* We want to use external positioning library, like `popper.js`.
 * This dropdown is not user-friendly component and is supposed to be used in scope of another component.
 * This dropdown can be used as tooltip, popover etc. 
 * This dropdown is not used as modal or notification, as those two implement different and much simpler logic for positioning.

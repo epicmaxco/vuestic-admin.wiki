@@ -35,5 +35,5 @@
   * [Tabs](Tabs)
   * [Feed](Feed)
   * [Profile Card](Profile-Card)
-  * [Social-News](Social-News)
+  * [Social News](Social-News)
 * [Maps](Maps)

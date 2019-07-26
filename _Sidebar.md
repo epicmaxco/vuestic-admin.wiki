@@ -40,6 +40,3 @@
   * [Chat](Chat)
   * [Social-News](Social-News)
 * [Maps](Maps)
-* Other
-  * [Widget](Widget)
-  * [Tooltips and Popovers](Tooltips-and-Popovers)

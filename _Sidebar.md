@@ -11,7 +11,6 @@
   * [Checkboxes](Checkboxes)
   * [Radio Buttons](Radio-Buttons)
   * [Switch](Switch)
-  * [Form Wizards](Wizards)
   * [Medium Editor](Medium-Editor)
 * [Tables](Tables)
 * UI Elements

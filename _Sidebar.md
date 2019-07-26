@@ -31,6 +31,7 @@
   * [Rating](Rating)
   * [Sliders](Sliders)
   * [Datepickers](Datepickers)
+  * [Popovers](Popovers)
 * Extra
   * [Tabs](Tabs)
   * [Notifications](Notifications)

@@ -13,6 +13,7 @@
   * [Toggles](Toggles)
   * [Radio Buttons](Radio-Buttons)
   * [Medium Editor](Medium-Editor)
+* [Lists](Lists)
 * [Tables](Tables)
 * UI Elements
   * [Icons](Icons)

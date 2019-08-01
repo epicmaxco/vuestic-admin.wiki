@@ -20,6 +20,7 @@
   * [Buttons](Buttons)
   * [Collapses](Collapse)
   * [Modals](Modals)
+  * [Tabs](Tabs)
   * [Tree View](Tree-view)
   * [Color Pickers](Color-Pickers)
   * [Timelines](Timelines)
@@ -34,7 +35,6 @@
   * [Sliders](Sliders)
   * [Popovers](Popovers)
 * Extra
-  * [Tabs](Tabs)
   * [Feed](Feed)
   * [Profile Card](Profile-Card)
   * [Social News](Social-News)

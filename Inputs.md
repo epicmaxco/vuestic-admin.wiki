@@ -94,18 +94,18 @@ This component can be used as standalone in form component to show form-specific
 <va-message-list :limit="3" :value="stringMessages"/>
 ```
 
+```javascript
+export default {
+  data () {
+    return {
+      stringMessages: ['Message', 'Another message', 'Long long long long long long long long long long long long long long error message']
+    }
+  },
+}
+```
+
 ### Props
 * `value` - Object.
 * `limit` - Number (default: 1).
-
-# Textarea
-```html
-<div class="form-group">
-     <div class="input-group">
-          <textarea type="text" id="simple-textarea" required></textarea>
-          <label class="control-label" for="simple-textarea">Textarea</label><i class="bar"></i>
-      </div>
-</div>
-```
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-elements)

@@ -1,5 +1,13 @@
 We have a set of different maps for you! Google Maps, Yandex Maps, Leaflet Maps and AmCharts all already included in project!
 
+## Components
+
+* **google-map**
+* **yandex-map**
+* **leaflet-map**
+* **bubble-map**
+* **line-map**
+
 > Some of them however require you to provide **personal API keys**. More info on how exactly can be found [here](https://github.com/epicmaxco/vuestic-admin/blob/develop/docs/pre-production.md).
 
 # Google Maps

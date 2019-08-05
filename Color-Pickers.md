@@ -48,49 +48,49 @@ Colors are passed through array. For each color in array component creates `colo
 ### vuestic-color-input
 
 ```html
-  <vuestic-color-input v-model="value"/>
+  <va-color-input v-model="value"/>
 ```
 Consists of of input and `vuestic-color-dot`.
 Input could be disabled.
 ```html
-  <vuestic-color-input v-model="value" disabled/>
+  <va-color-input v-model="value" disabled/>
 ```
 Dot could be selected.
 ```html
-  <vuestic-color-input v-model="value" selected/>
+  <va-color-input v-model="value" selected/>
 ```
 * **v-model**: _String_  -- Color string
 * **selected**: _Boolean_  -- selected/unselected dot
 * **disabled**: _Boolean_  -- enabled/disabled input
 
-### vuestic-advanced-color-picker
+### va-advanced-color-picker
 
 ```html
-  <vuestic-advanced-color-picker v-model="value"/>
+  <va-advanced-color-picker v-model="value"/>
 ```
 * **v-model**: _String_  -- Color string
 
-### vuestic-slider-color-picker
+### va-slider-color-picker
 
 ```html
-  <vuestic-slider-color-picker v-model="value"/>
+  <va-slider-color-picker v-model="value"/>
 ```
 * **v-model**: _String_  -- Color string
 
-### vuestic-color-square
+### va-color-square
 
 ```html
-  <vuestic-color-square :value="value"/>
+  <va-color-square :value="value"/>
 ```
 * **v-model**: _String_  -- Color string
 
-### vuestic-color-dot
+### va-color-dot
 
 ```html
 <color-dot
-        color="#value"
-        :selected="selected"
-      />
+ color="#value"
+ :selected="selected"
+/>
 ```
 * **v-model**: _String_  -- Color string
 * **selected**:_Boolean_ -- selected/unselected dot

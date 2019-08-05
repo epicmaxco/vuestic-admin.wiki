@@ -1,4 +1,6 @@
-We have a wonderful progress bars for you!
+We have two types of progress bars:
+* **[`va-progress-bar`]** - horizontal progress bar.
+* **[`va-progress-circle`]**
 
 ```html
 <va-progress-bar 

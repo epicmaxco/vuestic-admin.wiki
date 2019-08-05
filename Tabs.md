@@ -7,6 +7,11 @@ For now we focus on bare-bones tab and make it solid.
 * Tabs are positioned only on top.
 * Scroll is native scroll. No fancy arrows or custom scroll.
 
+## Components
+
+* **va-tabs**
+* **va-tab**
+
 ### Template
 
 ```html

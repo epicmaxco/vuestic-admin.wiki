@@ -1,27 +1,27 @@
 ## Components
 
-* **vuestic-timeline-item** - timeline item
-* **vuestic-timeline** - timeline wrapper
+* **va-timeline-item** - timeline item
+* **va-timeline** - timeline wrapper
 
 Here's the general example:
 ```html
-<vuestic-timeline vertical centered>
-  <vuestic-timeline-item active>
+<va-timeline vertical centered>
+  <va-timeline-item active>
     <template slot="before">
       [date]
     </template>
     <template slot="after">
       [some text]
     </template>
-  </vuestic-timeline-item>
-</vuestic-timeline>
+  </va-timeline-item>
+</va-timeline>
 ```
 
-### vuestic-timeline
+### va-timeline
 ```html
-<vuestic-timeline vertical centered>
-  <!-- vuestic-timeline-items here -->
-</vuestic-timeline>
+<va-timeline vertical centered>
+  <!-- va-timeline-items here -->
+</va-timeline>
 ```
 
 *Props*:
@@ -31,7 +31,7 @@ Here's the general example:
 ### vuestic-timeline-item
 
 ```html
-<vuestic-timeline-item active>
+<va-timeline-item active>
   <template slot="before">
     <div class="vuestic-timeline-item__title">Styled title</div>
     <div class="vuestic-timeline-item__description">Styled description</div>
@@ -39,7 +39,7 @@ Here's the general example:
   <template slot="after">
     <div class="vuestic-timeline-item__text">Text aligned symmetrically</div>
   </template>
-</vuestic-timeline-item>
+</va-timeline-item>
 ```
 
 *Props*:

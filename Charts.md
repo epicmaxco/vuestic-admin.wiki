@@ -14,13 +14,13 @@ export default {
             label: yLabels[0],
             backgroundColor: hex2rgb(themes['primary'], 0.6).css,
             borderColor: 'transparent',
-            data: generateArray(size),
+            data: [40, 20],
           },
           {
             label: yLabels[1],
             backgroundColor: hex2rgb(themes['info'], 0.6).css,
             borderColor: 'transparent',
-            data: generateArray(size),
+            data: [20, 40],
           }
         ],
       }

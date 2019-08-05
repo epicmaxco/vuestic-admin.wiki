@@ -1,6 +1,11 @@
+## Components
 
+* **va-input**
+* **va-input-wrapper**
+* **va-message-list**
 
-# Input
+# va-input
+
 ```html
 <div class="form-group">
      <div class="input-group">
@@ -10,28 +15,13 @@
 </div> 
 ```
 
-# Input with icon, validation and description
-```html
-<div class="form-group with-icon-right" :class="{'has-error': errors.has('successfulEmail'), 'valid': isSuccessfulEmailValid}">
-    <div class="input-group">
-         <input
-             id="successfulEmail"
-             name="successfulEmail"
-             v-model="successfulEmail"
-             v-validate="'required|email'"
-             required/>
-         <i class="fa fa-exclamation-triangle error-icon icon-right input-icon"></i>
-         <i class="fa fa-check valid-icon icon-right input-icon"></i>
-         <label class="control-label" for="successfulEmail">Email (validated with success)</label><i class="bar"></i>
-         <small v-show="errors.has('successfulEmail')" class="help text-danger">
-              {{ errors.first('successfulEmail') }}
-         </small>
-    </div>
-</div>
-```
-> Dynamically add `has-error` or `valid` to form-group container to show current validity of input.  
-> Add `with-icon-right` class or `with-icon-left` to form-group container for positioning desired icon (also add icon inside `input-group` with `icon-left` or `icon-right` class)  
-> Add `<small class="help"></small>` element inside `input-group` to show description under input. You can add styling like `text-secondary` or `text-danger` and so on.  
+# va-input-wrapper
+
+# va-message-list 
+
+Message list is intended as internal component for displaying consistently list of messages.
+It is used in various input components to show descriptions and error messages.
+This component can be used as standalone in form component to show form-specific messages.
 
 
 # Textarea

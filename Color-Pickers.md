@@ -7,7 +7,7 @@ Color pickers are composed of 7 components:
 * **va-advanced-color-picker**
 * **va-slider-color-picker**
 * **va-color-square**
-* **va-color-dot**
+* **color-dot**
 
 Let's break them apart:
 

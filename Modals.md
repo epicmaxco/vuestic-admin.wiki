@@ -1,31 +1,17 @@
 ```html
-<va-button class="btn btn-success" @click="showModal()">
-    Open Modal
-</button>
-
 <va-modal
  v-model="showModalPositionTop"
  title="Simple Popup, Full Width"
- :message="message"
+ message="Message 1"
  position="top"
 />
 ```
 
 ```javascript
-import VaModal from '/vuestic-components/va-modal/VaModal'
 export default {
-  name: 'modals',
-  components: {
-    VaModal
-  },
   data () {
     return {
-      isOpen: false
-    }
-  },
-  methods: {
-    showModal () {
-      this.isOpen = true;
+      showModalPositionTop: false
     }
   }
   // ...

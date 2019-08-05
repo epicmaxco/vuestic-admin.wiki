@@ -36,11 +36,11 @@ export default {
 * `fixedLayout` - Boolean (default: false) - use `fixedLayout: true` to scroll only content in modal. Title and actions will be fixed 
 * `withoutTransitions` - Boolean (default: false) - use `withoutTransitions: true` to turn off the animations on the modal
 
-**Events**
+### Events
 * `onOk` - action, that happens if user clicks on "OK" button
 * `onCancel` -  action, that happens if user clicks on "Cancel" button or close icon
 
-**Slots**
+### Slots
 * `default` - the main content of the modal
 * `header` - appears after the title in the modal
 * `actions` - appears after the default actions at the bottom of the modal

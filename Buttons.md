@@ -5,7 +5,7 @@
 * **va-button-toggle**
 * **va-pagination**
 
-# Buttons
+# va-button
 
 ```html
 <va-button
@@ -59,7 +59,7 @@
 ### References
 * Router-link: https://router.vuejs.org/api/
 
-# Button groups
+# va-button-group
 
 This component is used to group set of buttons. Buttons in this case save their pre-defined behaviour.
 
@@ -72,7 +72,7 @@ This component is used to group set of buttons. Buttons in this case save their 
 **Props**
 * `color` - String (default: 'success')
 
-# Button toggles
+# va-button-toggle
 
 This component is used as an alternative for radio-button.
 
@@ -109,7 +109,7 @@ export default {
 * `small` - Boolean.
 * `large` - Boolean. 
 
-# Pagination
+# va-pagination
 
 This component is used to separate data, what helps user to receive information easier. Integrated in tables and lists.
 

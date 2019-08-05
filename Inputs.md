@@ -29,6 +29,18 @@
 />
 ```
 
+```javascript
+export default {
+  data () {
+    return {
+      empty: '',
+      text: 'Vuestic\nLine 2\nLine 3\nLine 4\nLine 5',
+      messages: ['Required field']
+    }
+  },
+}
+```
+
 ### Props
 * `value` - String | Number.
 * `label` - String.

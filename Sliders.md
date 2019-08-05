@@ -1,5 +1,3 @@
-# Sliders
-
 ```html
 <va-slider
  value-visible

@@ -29,6 +29,7 @@ When colors are provided - input is disabled.
 Slots are allowed to switch `color-input` for something else, for example `color-square`.
 Picker is shown in dropdown.
 
+### Props
 * **value** - String - Color string
 * **mode** - String - Picker mode
 * **palette** - Array
@@ -44,6 +45,7 @@ Picker is shown in dropdown.
 ```
 Colors are passed through array. For each color in array component creates `color-dot` component
 
+### Props
 * **value** - String - Color string
 * **palette** - Array - Palette of colors
 
@@ -61,6 +63,8 @@ Dot could be selected.
 ```html
   <va-color-input v-model="value" selected/>
 ```
+
+### Props
 * **value** - String - Color string
 * **selected** - Boolean - selected/unselected dot
 * **disabled** - Boolean - enabled/disabled input
@@ -70,6 +74,8 @@ Dot could be selected.
 ```html
   <va-advanced-color-picker v-model="value"/>
 ```
+
+### Props
 * **value** - String - Color string
 
 # va-slider-color-picker
@@ -77,6 +83,8 @@ Dot could be selected.
 ```html
   <va-slider-color-picker v-model="value"/>
 ```
+
+### Props
 * **value** - String - Color string
 
 # va-color-square
@@ -84,6 +92,8 @@ Dot could be selected.
 ```html
   <va-color-square :value="value"/>
 ```
+
+### Props
 * **value** - String - Color string
 
 # color-dot
@@ -94,6 +104,8 @@ Dot could be selected.
  :selected="selected"
 />
 ```
+
+### Props
 * **value** - String - Color string
 * **selected** - Boolean - selected/unselected dot
 

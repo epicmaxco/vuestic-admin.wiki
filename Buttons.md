@@ -135,8 +135,8 @@ export default {
 
 **Props**
 * `value` - Number - value of active button in pagination component. 
-* `length` - Number (default: 5) - amount of buttons (instead of navigation buttons) that are shown in the component at one moment.
-* `totalPages` - Number - amount of all pages. If it is not specified, it is equal to length value.
+* `visiblePages` - Number (default: 5) - amount of buttons (instead of navigation buttons) that are shown in the component at one moment.
+* `pages` - Number - amount of all pages. If it is not specified, it is equal to length value.
 * `disabled` - Boolean.
 * `small` - Boolean.
 * `large` - Boolean.

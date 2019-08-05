@@ -46,23 +46,23 @@ Wrapper on router link, with 'title' slot for title and icon.
 ```
 
 **Props**
-* `to` - Boolean.
+* `to` - Object | String.
 * `target` - String (default: '_self').
-* `icon` - Boolean.
+* `icon` - String | Array.
 * `title` - String.
 * `activeByDefault` - Boolean.
 * `minimized` - Boolean.
+
+If you want to add icon into submenu, just choose necessary sidebar-link and insert suitable icon into its 'title' slot.
 
 ### sidebar-link-group
 
 Wrapper with 'title' slot for title and icon and default slot for sidebar links. Used in cases, when sidebar links can be grouped in category.
 
-If you want to add icon into submenu, just choose necessary sidebar-link and insert suitable icon into its 'title' slot. For example:
-
 ```html
 <sidebar-link-group
   :minimized="true"
-  :icon="[ 'sidebar-menu-item-icon vuestic-iconset vuestic-iconset-statistics']"
+  :icon="['sidebar-menu-item-icon vuestic-iconset vuestic-iconset-statistics']"
   title="Statistics"
   :children="children"
 >
@@ -89,3 +89,11 @@ export default {
   // ...
 }
 ```
+
+**Props**
+* `icon` - String | Array.
+* `title` - String.
+* `minimized` - Boolean.
+* `activeByDefault` - Boolean.
+* `children` - Array.
+* `color` - String (default: 'secondary').

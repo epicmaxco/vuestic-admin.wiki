@@ -27,4 +27,9 @@
 />
 ```
 
+### Props
+* `value` - Number.
+* `indeterminate` - Boolean.
+* `color` - String  (default: `success`).
+
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/statistics/progress-bars)

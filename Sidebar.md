@@ -1,8 +1,11 @@
 Component, that realizes navigation between app pages. 
 
-Sidebar is composed of 2 components:
-* **[`app-sidebar`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/AppSidebar.vue)** - contains sidebar functionality.
-* **[`va-sidebar`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/vuestic-theme/vuestic-components/vuestic-sidebar/VuesticSidebar.vue)** - contains sidebar view and necessary styles.
+## Components
+
+* **app-sidebar** - contains sidebar functionality.
+* **va-sidebar** - contains sidebar view and necessary styles.
+* **sidebar-link-group**
+* **sidebar-link**
 
 # app-sidebar
 

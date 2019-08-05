@@ -11,7 +11,7 @@ Color pickers are composed of 7 components:
 
 Let's break them apart:
 
-### vuestic-color-picker-input
+### va-color-picker-input
 
 ```html
   <va-color-picker-input v-model="value" mode="palette" :palette="palette">

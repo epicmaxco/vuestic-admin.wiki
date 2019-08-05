@@ -7,6 +7,8 @@
 * **va-file-upload-single-item**
 * **va-file-upload-undo**
 
+# va-file-upload
+
 ```html
 <va-file-upload 
  type="gallery"

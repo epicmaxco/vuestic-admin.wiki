@@ -19,6 +19,14 @@
  success
  :messages="successMessages"
 />
+
+<va-input
+ v-model="text"
+ label="Name"
+ type="textarea"
+ :minRows="3"
+ :maxRows="8"
+/>
 ```
 
 ### Props
@@ -29,7 +37,8 @@
 * `disabled` - Boolean.
 * `readonly` - Boolean.
 * `removable` - Boolean.
-* `autosize` - Boolean - textarea-specific attribute
+// textarea-specific
+* `autosize` - Boolean
 * `min-rows` - Number
 * `max-rows` - Number
 

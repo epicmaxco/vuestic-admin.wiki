@@ -24,33 +24,35 @@ This component provides 3 modes:
 * Palette
 * Slider
 
-`vuestic-color-input` component passed default through the slot with palette mode. 
+`va-color-input` component passed default through the slot with palette mode. 
 When colors are provided - input is disabled.
 Slots are allowed to switch `color-input` for something else, for example `color-square`.
 Picker is shown in dropdown.
 
-* **v-model**: _String_  -- Color string
-* **mode**: _String_  -- Picker mode
+* **value** -- String -- Color string
+* **mode** -- String -- Picker mode
+* **palette** -- Array
+* **selected** -- Boolean
 
-### vuestic-simple-palette-picker
+### va-simple-palette-picker
 
 ```html
-  <vuestic-simple-palette-picker
-        v-model="value"
-        :palette="palette"
-      />
+  <va-simple-palette-picker
+    v-model="value"
+    :palette="palette"
+  />
 ```
 Colors are passed through array. For each color in array component creates `color-dot` component
 
-* **v-model**: _String_  -- Color string
+* **value**: _String_  -- Color string
 * **palette**: _Array_  -- Palette of colors
 
-### vuestic-color-input
+### va-color-input
 
 ```html
   <va-color-input v-model="value"/>
 ```
-Consists of of input and `vuestic-color-dot`.
+Consists of of input and `va-color-dot`.
 Input could be disabled.
 ```html
   <va-color-input v-model="value" disabled/>

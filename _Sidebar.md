@@ -33,7 +33,6 @@
   * [Tabs](Tabs)
   * [Timelines](Timelines)
   * [Tree View](Tree-view)
-  * [Dropdowns](Dropdowns)
 * Extra
   * [Feed](Feed)
   * [Profile Card](Profile-Card)

@@ -15,7 +15,7 @@
 />
 ```
 
-**Props**
+### Props
 
 * `value` - String|Array
 * `label` - String - label of select
@@ -34,7 +34,7 @@
 * `error` - Boolean (default: false) - Sets error state
 * `success` - Boolean (default: false) - Sets the success state
 
-***Option***
+### Option
 
 * `text` - String - displayed text of option. Field name can be changed by `text-by` prop
 * `icon` - String

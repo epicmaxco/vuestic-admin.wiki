@@ -17,7 +17,7 @@ Here's the general example:
 </va-timeline>
 ```
 
-### va-timeline
+# va-timeline
 ```html
 <va-timeline vertical centered>
   <!-- va-timeline-items here -->
@@ -29,7 +29,7 @@ Here's the general example:
 * **centered** - Boolean.
 * **alignTop** - Boolean.
 
-### va-timeline-item
+# va-timeline-item
 
 ```html
 <va-timeline-item is-first is-last>

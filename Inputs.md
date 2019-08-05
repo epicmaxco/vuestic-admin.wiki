@@ -7,12 +7,18 @@
 # va-input
 
 ```html
-<div class="form-group">
-     <div class="input-group">
-         <input id="simple-input" required/>
-         <label class="control-label" for="simple-input">Text input</label><i class="bar"></i>
-     </div>
-</div> 
+<va-input
+  v-model="empty"
+  placeholder="Name"
+/>
+
+<va-input
+ v-model="text"
+ label="Name"
+ removable
+ success
+ :messages="successMessages"
+/>
 ```
 
 # va-input-wrapper

@@ -25,10 +25,6 @@
 
 # va-file-upload-list
 
-```html
-
-```
-
 ### Props
 * `type` - String. 
 * `files` - Array.

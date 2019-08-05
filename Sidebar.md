@@ -4,6 +4,8 @@ Sidebar is composed of 2 components:
 * **[`app-sidebar`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/AppSidebar.vue)** - contains sidebar functionality.
 * **[`va-sidebar`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/vuestic-theme/vuestic-components/vuestic-sidebar/VuesticSidebar.vue)** - contains sidebar view and necessary styles.
 
+### app-sidebar
+
 ```html
 <app-sidebar :isOpen="opened" @toggle-menu="toggleSidebar"/>
 ```
@@ -13,6 +15,8 @@ Sidebar is composed of 2 components:
 
 **Events**
 * `toggle-menu` - changes state of sidebar.
+
+### va-sidebar
 
 ```html
 <va-sidebar :hidden="isOpen">

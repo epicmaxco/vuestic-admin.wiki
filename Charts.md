@@ -1,7 +1,9 @@
 You can add nice charts! We are using `vue-chartjs`.
 ```html
 <va-chart :data="chartData" type="vertical-bar"/>
+```
 
+```javascript
 <script>
 // default common options
 export default {

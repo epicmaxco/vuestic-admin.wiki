@@ -4,7 +4,7 @@
 * **va-badge**
 * **va-count-badge**
 
-# Chips
+# va-chip
 
 ```html
 <va-chip
@@ -24,7 +24,7 @@
 * `icon` - String - insert icon with defined class from the left side of the chip.
 * `iconRight` - String - insert icon with defined class from the right side of the chip
 
-# Badges
+# va-badge
 
 Small chip with possibility to set color.
 
@@ -41,7 +41,7 @@ Small chip with possibility to set color.
 * `color` - String (default: 'success') - use this property to set the color of the badge. We can choose one color from a set of theme colors (primary, secondary, info, error, warning).
 * `outline` - Boolean.
 
-# Count Badges
+# va-count-badge
 
 Badge for displaying numeric countable information (f.e. in notifications, messages).
 

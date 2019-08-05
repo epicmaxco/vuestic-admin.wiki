@@ -1,5 +1,6 @@
-# Simple Input
-Inputs support `disabled` attribute, bottom description, validation, side button, left and right icons.
+
+
+# Input
 ```html
 <div class="form-group">
      <div class="input-group">

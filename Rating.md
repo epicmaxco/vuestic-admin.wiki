@@ -18,7 +18,7 @@ Let's break them apart:
 />
 ```
 
-**Props**
+### Props
 * `icon` - String (default: 'fa fa-star') - icon for full selected rating item.
 * `halfIcon` - String (default: 'fa fa-star-half-full') - icon for half selected rating item
 * `emptyIcon` - String - icon for not selected rating item

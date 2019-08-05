@@ -21,7 +21,7 @@ Works with the static data as well as in the api mode (server-side pagination).
 </va-table>
 ```
 
-**Props**
+### Props
 * `fields` - Array - column definitions.
 ```
 [{

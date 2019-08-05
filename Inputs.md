@@ -34,7 +34,7 @@ export default {
   data () {
     return {
       empty: '',
-      text: 'Vuestic\nLine 2\nLine 3\nLine 4\nLine 5',
+      text: 'Vuestic Line',
       messages: ['Required field']
     }
   },

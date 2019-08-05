@@ -22,8 +22,7 @@ Here's the general example:
 ```
 # va-tree-root
 
-### Props
-* `color` - String - set a color for the hove tree
+No props
 
 # va-tree-category
 

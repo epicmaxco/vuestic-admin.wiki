@@ -70,6 +70,22 @@ If you want to add icon into submenu, just choose necessary sidebar-link and ins
 </sidebar-link-group>
 ```
 
-```js
-
+```javascript
+export default {
+  data () {
+    return {
+      children: [
+        {
+          name: 'charts',
+          displayName: 'Charts',
+        },
+        {
+          name: 'progress-bars',
+          displayName: 'Progress Bars',
+        },
+      ],
+    }
+  }
+  // ...
+}
 ```

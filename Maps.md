@@ -10,10 +10,16 @@ We have a set of different maps for you! Google Maps, Yandex Maps, Leaflet Maps 
 
 > Some of them however require you to provide **personal API keys**. More info on how exactly can be found [here](https://github.com/epicmaxco/vuestic-admin/blob/develop/docs/pre-production.md).
 
-# Google Maps
-[Find DOCs here!](https://developers.google.com/maps/documentation/javascript/?hl=en)  
+# google-map
 
-[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/maps/google-maps)
+```html
+<google-map/>
+```
+
+[Find DOCs here!](https://developers.google.com/maps/documentation/javascript/?hl=en)  
+[Find DOCs here!](https://developers.google.com/maps/documentation/javascript/?hl=en) 
+
+
 
 # Yandex Maps
 [Find DOCs here!](https://github.com/PNKBizz/vue-yandex-map)  

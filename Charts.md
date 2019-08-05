@@ -11,13 +11,13 @@ export default {
         labels: months.splice(0, size),
         datasets: [
           {
-            label: yLabels[0],
+            label: 'Label1',
             backgroundColor: hex2rgb(themes['primary'], 0.6).css,
             borderColor: 'transparent',
             data: [40, 20],
           },
           {
-            label: yLabels[1],
+            label: 'Label2',
             backgroundColor: hex2rgb(themes['info'], 0.6).css,
             borderColor: 'transparent',
             data: [20, 40],

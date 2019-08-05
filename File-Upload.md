@@ -18,19 +18,49 @@
 ```
 
 ### Props
-* `type` - String (default: `list`) - defines the view (`list`, `gallery` or `single`) and number of uploaded files. 
-* `fileTypes` - String - types of files, that are accepted for upload
-* `dropzone` - Boolean - shows, if it possible to use drag-n-drop in file upload
-* `value` - Array - all uploaded files.
+* `value` - Array - array of uploaded files. Required prop
+* `type` - String (default: 'list') - Switch the displaying of file upload ( Possible values:
+ 
+ 'list' - List of files under the button
+ 
+ 'gallery' - List of previews
+ 
+ 'single' - Possible to upload only one file
+ )
+ 
+ * `dropzone` - Boolean (default: false) - Turn on/off drag'n'drop area around the main button
+ * `fileTypes` - String - list of file types, that can be uploaded (for example '.png, .jpg, .jpeg, .gif')
 
 # va-file-upload-list
 
+```html
+
+```
+
+### Props
+* `type` - String. 
+* `files` - Array.
+* `color` - String (default: 'success').
+
 # va-file-upload-list-item
+
+### Props
+* `file` - Object.
+* `color` - String (default: 'success').
 
 # va-file-upload-gallery-item
 
+### Props 
+* `file` - Object.
+* `color` - String (default: 'success').
+
 # va-file-upload-single-item
 
+### Props
+* `file` - Object. 
+
 # va-file-upload-undo
+
+No props
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/file-upload)

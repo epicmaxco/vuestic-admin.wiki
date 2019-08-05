@@ -7,7 +7,23 @@ You can add nice charts! We are using `vue-chartjs`.
 export default {
   data () {
     return {
-      chartData: getLineChartData(this.$themes),
+      chartData: {
+        labels: months.splice(0, size),
+        datasets: [
+          {
+            label: yLabels[0],
+            backgroundColor: hex2rgb(themes['primary'], 0.6).css,
+            borderColor: 'transparent',
+            data: generateArray(size),
+          },
+          {
+            label: yLabels[1],
+            backgroundColor: hex2rgb(themes['info'], 0.6).css,
+            borderColor: 'transparent',
+            data: generateArray(size),
+          }
+        ],
+      }
     }
   },
 }

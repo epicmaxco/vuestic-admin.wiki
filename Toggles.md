@@ -18,7 +18,7 @@ Toggle component is conceptually similar to checkbox, but stars a different look
 />
 ```  
 
-**Props**
+### Props
 * `value` - Boolean | String | Number - shows or hide the popover
 * `label` - String - text of slot label for the toggle
 * `color` - String (default: 'success') - use this property to set the color of the track. We can choose one color from a set of theme colors (primary, secondary, info, error, warning)

@@ -27,7 +27,7 @@ Main container - **`va-layout`**
 
 **`va-layout`** can be used for a center focused page, or considering that **`fluid`** prop expands its full width. **`va-row`** is used for partitioning and contains v-flex.
 
-# BreakPoints: 
+# BreakPoints
 
 You can use our **breakpoints** to set the length of you container:
 

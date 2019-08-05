@@ -25,8 +25,9 @@ Here's the general example:
 ```
 
 *Props*:
-* **vertical** - _Boolean_. Default - false.
-* **centered** - _String_. Default - false.
+* **vertical** - Boolean.
+* **centered** - Boolean.
+* **alignTop** - Boolean.
 
 ### vuestic-timeline-item
 

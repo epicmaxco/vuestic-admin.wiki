@@ -7,6 +7,7 @@
   * [Progress Bars](Progress-Bars)
 * Forms
   * [Inputs](Inputs)
+  * [Form Elements](Form Elements)
   * [Datepickers](Datepickers)
   * [Selects](Selects)
   * [Checkboxes](Checkboxes)

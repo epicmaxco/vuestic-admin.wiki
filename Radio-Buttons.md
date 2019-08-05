@@ -6,7 +6,10 @@
 />
 ```
 
-### Props  
-
+### Props
+* `value` - Boolean.
+* `label` - String.
+* `option` - String.
+* `disabled` - Boolean.
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-elements)

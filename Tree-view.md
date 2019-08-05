@@ -7,12 +7,11 @@
       <va-tree-category isOpen label="Products">
         <va-tree-category label="Cables">
           <va-tree-node>Audio</va-tree-node>
-          <va-tree-node>Video</va-tree-node>
-          <va-tree-node>Optical</va-tree-node>
+          <!-- va-tree-node items -->
         </va-tree-category>
         <va-tree-node>Monitors</va-tree-node>
-        <va-tree-node>Keyboards</va-tree-node>
       </va-tree-category>
+      <!-- va-tree-category items -->
     </va-tree-root>
 ```
 # va-tree-root
@@ -26,7 +25,6 @@
 * `label` - String, Number - label of the category
 * `isOpen` - Boolean - default state of category
 * `icon` - String - set a icon before the label
-* `color` - String - set a color of category switcher
 
 # va-tree-node
 

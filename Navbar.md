@@ -1,9 +1,9 @@
 Component, that contains all necessary app information - contacts, logo, dropdowns with user settings, etc. - and provides basic user actions (f.e, toggle sidebar component). 
 
-Navbar is composed of 2 components:
-Breadcrumbs is composed of 2 components:
-* **[`app-navbar`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-navbar/AppNavbar.vue)** - contains navbar functionality.
-* **[`va-navbar`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/vuestic-theme/vuestic-components/vuestic-navbar/VuesticNavbar.vue)** - contains navbar view and necessary styles.
+## Components
+
+* **app-navbar**
+* **va-navbar**
 
 # app-navbar
 

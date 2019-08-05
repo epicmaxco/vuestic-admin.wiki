@@ -30,15 +30,14 @@ export default {
 
 **Props**
 * `range` - Boolean - if set to 'true', slider becomes range.
-* `value` - Number.
+* `value` - Number | Array.
 * `label-value` - String - overwrite value views. Examples: '40px', '33%', etc.
 * `value-visible` - Boolean - if set to 'true', value label will always be shown. 
 * `min` - Number (default: 0).
 * `max` - Number (default: 100).
 * `step` - Number (default: 1) - specify amount of steps between the beginning and the end of slider.
-* `color` - String (default: 'success') - set color for slider track and slider button. Now supported five possible colors for slider: 'success', 'info', 'warning', 'danger', 'gray'.
 * `label` - String - displays label on the left of slider. Should correspond the slider color.
-* `invert-label` - Boolean - if set to 'true', label goes right.
+* `inverse-label` - Boolean - if set to 'true', label goes right.
 * `disabled` - Boolean.
 * `pins` - Boolean - if set to 'true', display markers on slider track appear.
 * `icon` - String. Insert icon from the left side of the slider. Should follow color theme.

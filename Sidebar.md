@@ -13,7 +13,7 @@ Component, that realizes navigation between app pages.
 <app-sidebar :minimized="true"/>
 ```
 
-**Props**
+### Props
 * `minimized` - Boolean.
 
 # va-sidebar
@@ -24,11 +24,11 @@ Component, that realizes navigation between app pages.
 </va-sidebar>
 ```
 
-**Props**
+### Props
 * `minimized` - Boolean.
 * `color` - String (default: 'secondary').
 
-**Slots**
+### Slots
 * `menu` - set of sidebar links.
 
 There are two types of components, that can be inserted in 'menu' slot:
@@ -47,7 +47,7 @@ Sidebar is composed of 2 components:
 </sidebar-link>
 ```
 
-**Props**
+### Props
 * `to` - Object | String.
 * `target` - String (default: '_self').
 * `icon` - String | Array.
@@ -90,7 +90,7 @@ export default {
 }
 ```
 
-**Props**
+### Props
 * `icon` - String | Array.
 * `title` - String.
 * `minimized` - Boolean.

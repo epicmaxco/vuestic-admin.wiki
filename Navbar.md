@@ -5,12 +5,16 @@ Breadcrumbs is composed of 2 components:
 * **[`app-navbar`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-navbar/AppNavbar.vue)** - contains navbar functionality.
 * **[`va-navbar`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/vuestic-theme/vuestic-components/vuestic-navbar/VuesticNavbar.vue)** - contains navbar view and necessary styles.
 
+# app-navbar
+
 ```html
 <app-navbar :isOpen="opened" @toggle-menu="toggleSidebar"/>
 ```
 
 **Props**
 * `minimized` - Boolean.
+
+# va-navbar
 
 ```html
 <va-navbar>

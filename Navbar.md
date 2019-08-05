@@ -8,7 +8,7 @@ Breadcrumbs is composed of 2 components:
 # app-navbar
 
 ```html
-<app-navbar :isOpen="opened" @toggle-menu="toggleSidebar"/>
+<app-navbar :minimized="true"/>
 ```
 
 **Props**

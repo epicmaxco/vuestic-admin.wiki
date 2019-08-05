@@ -30,7 +30,7 @@ export default {
 }
 ```
 
-**Props**
+### Props
 * `data` - Object - set of your data to display: [more data examples](http://vue-chartjs.org/#/home?id=examples)
 * `options` - Object - options of your chart: [more options](http://vue-chartjs.org/#/home?id=props)
 * `type` - String - type of chart. `va-chart` supports different types of charts: `vertical-bar`, `horizontal-bar`, `line`, `pie`, `donut` and `bubble`.

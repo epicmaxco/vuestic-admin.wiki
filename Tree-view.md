@@ -4,7 +4,7 @@
 * **va-tree-category**
 * **va-tree-node**
 
-### Template
+Here's the general example:
 ```html
   <va-tree-root>
       <va-tree-category label="Electronics">

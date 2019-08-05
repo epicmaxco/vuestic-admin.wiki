@@ -258,3 +258,5 @@ Toggle component is conceptually similar to checkbox, but stars a different look
 * `true-value` - toggle gets into `true` state, when model has this value
 * `false-value` - toggle gets into `false` state, when model has this value
 * `tabindex` - Number - use this property to set custom tabindex
+
+[Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-elements)

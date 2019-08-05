@@ -8,6 +8,7 @@ Easy-to-use List component with support for icons, avatars, item selection.
 * **va-item-section**
 * **va-item-label**
 
+Here's the general example:
 
 ```html
 <va-list fit>

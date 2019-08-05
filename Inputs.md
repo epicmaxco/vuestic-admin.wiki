@@ -64,7 +64,11 @@
 * `error-messages` - Array
 * `error-count` - Number
 
-# va-message-list 
+# va-message-list
+
+```html
+<va-message-list :limit="3" :value="stringMessages"/>
+```
 
 Message list is intended as internal component for displaying consistently list of messages.
 It is used in various input components to show descriptions and error messages.
@@ -80,16 +84,5 @@ This component can be used as standalone in form component to show form-specific
       </div>
 </div>
 ```
-# Input with button
-```html
-<div class="form-group form-group-w-btn">
-      <div class="input-group">
-          <input id="input-w-btn" required/>
-          <label class="control-label" for="input-w-btn">Input with button</label><i class="bar"></i>
-      </div>
-      <div class="btn btn-micro btn-primary">UPLOAD</div>
-</div>
-```
-> Just add `form-group-w-btn` class to `form-group` container and put button inside of it.  
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/forms/form-elements)

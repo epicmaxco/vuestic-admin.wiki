@@ -5,6 +5,11 @@ You can add nice charts! We are using `vue-chartjs`.
 <script>
 // default common options
 export default {
+  data () {
+    return {
+      chartData: getLineChartData(this.$themes),
+    }
+  },
 }
 </script>
 ```

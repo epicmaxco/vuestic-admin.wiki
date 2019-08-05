@@ -58,20 +58,12 @@ This component is used to group set of buttons. Buttons in this case save their 
 
 ```html
 <va-button-group>
- <va-button color="danger" icon="maki maki-art-gallery"> First </va-button>
- <va-button color="danger"> Second </va-button>
- <va-button color="danger"> Third </va-button>
-</va-button-group>
-
-<va-button-group>
- <va-button color="dark"> One </va-button>
- <va-button color="dark"> Two </va-button>
- <va-button color="dark"> Three </va-button>
- <va-button color="dark" icon="ion-ios-arrow-down arrow-down"/>
+ <!-- va-button items -->
 </va-button-group>
 ```  
 
-Used without any props. Buttons are inserted in default slot.
+**Props**
+* `color` - String (default: 'success')
 
 # Button toggles
 

@@ -33,8 +33,4 @@
   * [Tabs](Tabs)
   * [Timelines](Timelines)
   * [Tree View](Tree-view)
-* Extra
-  * [Feed](Feed)
-  * [Profile Card](Profile-Card)
-  * [Social News](Social-News)
 * [Maps](Maps)

@@ -39,7 +39,7 @@ export default {
 }
 ``` 
 
-**Props**
+### Props
 * `value` - Array
 * `height` - String (default: '20rem') - height of chat container 
 

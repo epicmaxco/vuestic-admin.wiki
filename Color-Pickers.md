@@ -29,10 +29,10 @@ When colors are provided - input is disabled.
 Slots are allowed to switch `color-input` for something else, for example `color-square`.
 Picker is shown in dropdown.
 
-* **value** -- String -- Color string
-* **mode** -- String -- Picker mode
-* **palette** -- Array
-* **selected** -- Boolean
+* **value** - String - Color string
+* **mode** - String - Picker mode
+* **palette** - Array
+* **selected** - Boolean
 
 ### va-simple-palette-picker
 
@@ -44,8 +44,8 @@ Picker is shown in dropdown.
 ```
 Colors are passed through array. For each color in array component creates `color-dot` component
 
-* **value**: _String_  -- Color string
-* **palette**: _Array_  -- Palette of colors
+* **value** - String - Color string
+* **palette** - Array - Palette of colors
 
 ### va-color-input
 
@@ -61,30 +61,30 @@ Dot could be selected.
 ```html
   <va-color-input v-model="value" selected/>
 ```
-* **v-model**: _String_  -- Color string
-* **selected**: _Boolean_  -- selected/unselected dot
-* **disabled**: _Boolean_  -- enabled/disabled input
+* **value** - String - Color string
+* **selected** - Boolean - selected/unselected dot
+* **disabled** - Boolean - enabled/disabled input
 
 ### va-advanced-color-picker
 
 ```html
   <va-advanced-color-picker v-model="value"/>
 ```
-* **v-model**: _String_  -- Color string
+* **value** - String - Color string
 
 ### va-slider-color-picker
 
 ```html
   <va-slider-color-picker v-model="value"/>
 ```
-* **v-model**: _String_  -- Color string
+* **value** - String - Color string
 
 ### va-color-square
 
 ```html
   <va-color-square :value="value"/>
 ```
-* **v-model**: _String_  -- Color string
+* **value** - String - Color string
 
 ### va-color-dot
 
@@ -94,7 +94,7 @@ Dot could be selected.
  :selected="selected"
 />
 ```
-* **v-model**: _String_  -- Color string
-* **selected**:_Boolean_ -- selected/unselected dot
+* **value** - String - Color string
+* **selected** - Boolean - selected/unselected dot
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/color-pickers)

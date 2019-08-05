@@ -1,5 +1,8 @@
 # Components
 
+* **va-accordion** - timeline item
+* **va-collapse** - timeline wrapper
+
 # va-accordion
 
 Accordion is a component which organizes content within collapsable items. Accordions can toggle through a number of text blocks with a single click.
@@ -12,22 +15,7 @@ Accordion is a component which organizes content within collapsable items. Accor
             Expand first content
           </div>
         </va-collapse>
-        <va-collapse withBackground>
-          <span slot="header">Accordeon with background</span>
-          <div slot="body">
-            Expand three content
-          </div>
-        </va-collapse>
-        <va-collapse customHeader>
-          <span slot="header">
-            <va-button>
-              No-header collapse
-            </va-button>
-          </span>
-          <div slot="body">
-            Expand three content
-          </div>
-        </va-collapse>    
+        <!-- va-collapse items -->    
       </va-accordion>
 ```  
 

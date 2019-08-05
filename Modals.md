@@ -18,7 +18,7 @@ export default {
 }
 ```
 
-**Props**
+### Props
 * `value` - Boolean - controls visibility of modal
 * `position` - String - use `size='top'` to set the position of modal. Use one of these values `['top', 'right', 'bottom', 'left']`
 * `size` - String (default: 'medium') - use `:size="small"` to set the size of modal. Use one of these values `['small', 'medium', 'large']`

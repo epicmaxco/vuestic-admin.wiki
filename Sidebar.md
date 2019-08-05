@@ -60,10 +60,13 @@ Wrapper with 'title' slot for title and icon and default slot for sidebar links.
 If you want to add icon into submenu, just choose necessary sidebar-link and insert suitable icon into its 'title' slot. For example:
 
 ```html
-<sidebar-link :to="{ name: 'dashboard' }">
-  <span slot="title">
-     <span class="sidebar-menu-item-icon vuestic-icon vuestic-icon-dashboard"></span>
-     <span>{{ $t('menu.dashboard') }}</span>
-  </span>
-</sidebar-link>
+<sidebar-link-group
+  :key="key"
+  :minimized="minimized"
+  :icon="[ 'sidebar-menu-item-icon vuestic-iconset']"
+  :title="$t(item.displayName)"
+  :children="item.children"
+>
+          
+</sidebar-link-group>
 ```

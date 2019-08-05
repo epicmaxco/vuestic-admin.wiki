@@ -98,7 +98,7 @@ This component can be used as standalone in form component to show form-specific
 export default {
   data () {
     return {
-      stringMessages: ['Message', 'Another message', 'Long long long long long long long long long long long long long long error message']
+      stringMessages: ['Message', 'Another message', 'Long long long long long long error message']
     }
   },
 }

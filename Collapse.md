@@ -1,4 +1,4 @@
-# Components
+## Components
 
 * **va-accordion**
 * **va-collapse**

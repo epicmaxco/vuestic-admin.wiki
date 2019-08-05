@@ -1,3 +1,9 @@
+## Components
+
+* **va-chip**
+* **va-badge**
+* **va-count-badge**
+
 # Chips
 
 ```html
@@ -9,7 +15,7 @@
 </va-chip>
 ```  
 
-**Props**
+### Props
 * `value` - Boolean - controls chip visibility.
 * `outline` - Boolean.
 * `color` - String (default: 'success') - use this property to set the color of the chip. We can choose one color from a set of theme colors (primary, secondary, info, error, warning).
@@ -31,7 +37,7 @@ Small chip with possibility to set color.
 </va-badge>
 ```
 
-**Props**
+### Props
 * `color` - String (default: 'success') - use this property to set the color of the badge. We can choose one color from a set of theme colors (primary, secondary, info, error, warning).
 * `outline` - Boolean.
 
@@ -48,7 +54,7 @@ Badge for displaying numeric countable information (f.e. in notifications, messa
 </va-count-badge>
 ``` 
 
-**Props**
+### Props
 * `number` - Number.
 * `color` - String (default: 'success').
 

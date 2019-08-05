@@ -1,37 +1,10 @@
 You can add nice charts! We are using `vue-chartjs`.
 ```html
-<vuestic-chart v-bind:data="chartData" :options="chartOptions" type="vertical-bar"></vuestic-chart>
+<va-chart :data="chartData" type="vertical-bar"/>
 
 <script>
 // default common options
 export default {
-  legend: {
-    position: 'bottom',
-    labels: {
-      fontColor: palette.fontColor,
-      fontFamily: 'sans-serif',
-      fontSize: 14,
-      padding: 20,
-      usePointStyle: true
-    }
-  },
-  tooltips: {
-    bodyFontSize: 14,
-    bodyFontFamily: 'sans-serif'
-  },
-  responsive: true,
-  maintainAspectRatio: false
-}
-// example of data
-let chartData = {
-  labels: ['January', 'February'],
-  datasets: [
-    {
-      label: 'GitHub Commits',
-      backgroundColor: '#f87979',
-      data: [40, 20]
-    }
-  ]
 }
 </script>
 ```

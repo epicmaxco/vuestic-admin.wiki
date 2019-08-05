@@ -1,3 +1,12 @@
+## Components
+
+* **va-file-upload**
+* **va-file-upload-list**
+* **va-file-upload-list-item**
+* **va-file-upload-gallery-item**
+* **va-file-upload-single-item**
+* **va-file-upload-undo**
+
 ```html
 <va-file-upload 
  type="gallery"

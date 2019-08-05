@@ -34,11 +34,12 @@
 * `outline` - Boolean - use `v-bind:outline="true"` to set outline type of button
 * `flat` - Boolean - use `v-bind:flat="true"` to set flat type of button 
 * `color` - String (default: 'success') - use this property to set the color of the button. We can choose one color from a set of theme colors (primary, secondary, info, error, warning)
-* `small` - Boolean - use `v-bind:small="true"` to set small size of modal
-* `large` - Boolean - use `v-bind:large="true"` to set large size of modal 
-* `icon` - Boolean - use `v-bind:icon="true"` to set icon from the left side of the button
-* `iconRight` - Boolean - use `v-bind:iconRight="true"` to set icon from the right side of the button
+* `small` - Boolean - use `:small="true"` to set small size of modal
+* `large` - Boolean - use `:large="true"` to set large size of modal 
+* `icon` - String
+* `iconRight` - String
 * `type` - String - native attribute for button
+* `disabled` - Boolean
 * `href` - String - native attribute for a-link button
 * `target` - String - native attribute for a-link button
 * `to` - String - native attribute for router-link

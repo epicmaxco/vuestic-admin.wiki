@@ -17,7 +17,7 @@
 />
 ```
 
-**Props**
+### Props
 * `id` - String
 * `name` - String
 * `label` - String - label to the right of checkbox

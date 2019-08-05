@@ -4,7 +4,6 @@ You can add nice charts! We are using `vue-chartjs`.
 ```
 
 ```javascript
-<script>
 // default common options
 export default {
   data () {
@@ -29,7 +28,6 @@ export default {
     }
   },
 }
-</script>
 ```
 
 **Props**

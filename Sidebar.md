@@ -7,14 +7,11 @@ Sidebar is composed of 2 components:
 ### app-sidebar
 
 ```html
-<app-sidebar :isOpen="opened" @toggle-menu="toggleSidebar"/>
+<app-sidebar :minimized="true"/>
 ```
 
 **Props**
-* `isOpen` - Boolean - defines default open|closed state of sidebar. prop is bound bidirectionaly (component will emit changes by clicking selector icon).
-
-**Events**
-* `toggle-menu` - changes state of sidebar.
+* `minimized` - Boolean.
 
 ### va-sidebar
 
@@ -25,7 +22,8 @@ Sidebar is composed of 2 components:
 ```
 
 **Props**
-* `hidden` - Boolean - defines if sidebar is opened or no.
+* `minimized` - Boolean.
+* `color` - String (default: 'secondary').
 
 **Slots**
 * `menu` - set of sidebar links.

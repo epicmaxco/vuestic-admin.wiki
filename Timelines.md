@@ -29,7 +29,7 @@ Here's the general example:
 * **centered** - Boolean.
 * **alignTop** - Boolean.
 
-### vuestic-timeline-item
+### va-timeline-item
 
 ```html
 <va-timeline-item is-first is-last>

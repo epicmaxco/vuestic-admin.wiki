@@ -9,7 +9,7 @@
 </va-card>
 ```
 
-**Props**
+### Props
 * `image` - String - image url
 * `imageAlt` - String - text, that placed in image area, when image is loading or can't be loaded
 * `stripe` - String - color of line above the title image
@@ -21,7 +21,7 @@
 * `noPaddingH` - Boolean
 * `noPadding` - Boolean
 
-**Slots**
+### Slots
 * `title` - card title
 * `default` - card body 
 

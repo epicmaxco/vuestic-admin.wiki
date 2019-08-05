@@ -23,4 +23,14 @@
 * `dropzone` - Boolean - shows, if it possible to use drag-n-drop in file upload
 * `value` - Array - all uploaded files.
 
+# va-file-upload-list
+
+# va-file-upload-list-item
+
+# va-file-upload-gallery-item
+
+# va-file-upload-single-item
+
+# va-file-upload-undo
+
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/file-upload)

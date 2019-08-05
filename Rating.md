@@ -6,7 +6,7 @@ Rating is composed of 2 components:
 
 Let's break them apart: 
 
-### VaRating
+# VaRating
 ```html
  <va-rating
   :max="6"
@@ -29,3 +29,20 @@ Let's break them apart:
 * `max` - Number (default: 5) - max number of rating items
 * `size` - String (default: 'medium') - use this property to set items size in rating. You can use preset values (`"medium"`, `"large"`, `"small"`) or define exact size: `"30px"`.
 * `color`- String (default: #4ae387) - theme or color
+
+# VaRatingItem
+
+```html
+ <va-rating-item
+  halfIcon="fa fa-star-half-full"
+  :value="0.5"
+/>
+```
+
+**Props**
+* `value` - Number.
+* `icon` - String (default: 'fa fa-star').
+* `iconClasses` - String.
+* `isRatingHover` - Boolean.
+* `halfIcon` - String.
+* `emptyIcon` - String (default: 'fa fa-star-o').

@@ -1,3 +1,9 @@
+## Components
+
+* **va-tree-root**
+* **va-tree-category**
+* **va-tree-node**
+
 ### Template
 ```html
   <va-tree-root>

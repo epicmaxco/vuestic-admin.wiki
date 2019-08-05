@@ -1,4 +1,3 @@
-**Basic usage**
 ```html
 <va-button class="btn btn-success" @click="showModal()">
     Open Modal

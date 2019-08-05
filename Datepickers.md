@@ -6,7 +6,7 @@
 />
 ```
 
-**Props**
+### Props
 * `value` - defines selected date
 * `weekDays` - Boolean - use `:weekDays="true"` to add panel with days of week
 * `placeholder` - String - set input placeholder

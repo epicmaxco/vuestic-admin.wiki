@@ -27,7 +27,7 @@
 </va-popover>
 ```  
 
-**Props**
+### Props
 * `open` - Boolean - shows or hide the popover
 * `icon` - String - use `icon="fa fa-gear"` to set the icon of the popover.
 * `message` - String - text to be displayed in the popover

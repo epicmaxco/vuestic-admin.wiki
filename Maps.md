@@ -36,7 +36,7 @@ We have a set of different maps for you! Google Maps, Yandex Maps, Leaflet Maps 
 [Find DOCs here!](https://github.com/PNKBizz/vue-yandex-map)  
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/maps/yandex-maps)
 
-# Leaflet Maps
+# leaflet-map
 ```html
 <leaflet-map/>
 ```

@@ -17,7 +17,7 @@ Sidebar is composed of 2 components:
 
 ```html
 <va-sidebar :hidden="isOpen">
-    <template slot="menu"> ... </template>
+  <template slot="menu"> ... </template>
 </va-sidebar>
 ```
 

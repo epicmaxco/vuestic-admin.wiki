@@ -1,7 +1,8 @@
 ```html
-<vuestic-file-upload type="gallery"
-                     dropzone
-                     v-model="advancedGallery"
+<va-file-upload 
+ type="gallery"
+ dropzone
+ v-model="advancedGallery"
 />
 ```
 

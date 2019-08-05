@@ -11,7 +11,7 @@ Color pickers are composed of 7 components:
 
 Let's break them apart:
 
-### va-color-picker-input
+# va-color-picker-input
 
 ```html
   <va-color-picker-input v-model="value" mode="palette" :palette="palette">
@@ -34,7 +34,7 @@ Picker is shown in dropdown.
 * **palette** - Array
 * **selected** - Boolean
 
-### va-simple-palette-picker
+# va-simple-palette-picker
 
 ```html
   <va-simple-palette-picker
@@ -47,7 +47,7 @@ Colors are passed through array. For each color in array component creates `colo
 * **value** - String - Color string
 * **palette** - Array - Palette of colors
 
-### va-color-input
+# va-color-input
 
 ```html
   <va-color-input v-model="value"/>
@@ -65,28 +65,28 @@ Dot could be selected.
 * **selected** - Boolean - selected/unselected dot
 * **disabled** - Boolean - enabled/disabled input
 
-### va-advanced-color-picker
+# va-advanced-color-picker
 
 ```html
   <va-advanced-color-picker v-model="value"/>
 ```
 * **value** - String - Color string
 
-### va-slider-color-picker
+# va-slider-color-picker
 
 ```html
   <va-slider-color-picker v-model="value"/>
 ```
 * **value** - String - Color string
 
-### va-color-square
+# va-color-square
 
 ```html
   <va-color-square :value="value"/>
 ```
 * **value** - String - Color string
 
-### color-dot
+# color-dot
 
 ```html
 <color-dot

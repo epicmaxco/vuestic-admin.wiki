@@ -6,7 +6,7 @@
 * **va-input-wrapper**
 * **va-message-list**
 
-# va-input
+## va-input
 
 ```html
 <va-input
@@ -55,7 +55,7 @@ export default {
 * `min-rows` (textarea-specific) - Number
 * `max-rows` (textarea-specific) - Number
 
-# va-input-wrapper
+## va-input-wrapper
 
 ```html
 <va-input-wrapper :messages="messages">
@@ -86,7 +86,7 @@ export default {
 * `error-messages` - Array
 * `error-count` - Number
 
-# va-message-list
+## va-message-list
 
 Message list is intended as internal component for displaying consistently list of messages.
 It is used in various input components to show descriptions and error messages.

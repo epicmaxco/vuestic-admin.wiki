@@ -29,7 +29,7 @@ Main container - **`va-layout`**
 
 # BreakPoints
 
-You can use our **breakpoints** to set the length of you container:
+You can use our **`breakpoints`** to set the length of you container:
 
 Example:
 
@@ -48,7 +48,7 @@ Example:
 ```
 # Offsets
 
-You can use our **offset** to set the space between left and current elements of you container:
+You can use our **`offset`** to set the space between left and current elements of you container:
 
 Example
 

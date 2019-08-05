@@ -39,7 +39,7 @@ Let's break them apart:
 />
 ```
 
-**Props**
+### Props
 * `value` - Number.
 * `icon` - String (default: 'fa fa-star').
 * `iconClasses` - String.

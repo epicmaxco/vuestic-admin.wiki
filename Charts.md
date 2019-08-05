@@ -33,7 +33,7 @@ export default {
 **Props**
 * `data` - Object - set of your data to display: [more data examples](http://vue-chartjs.org/#/home?id=examples)
 * `options` - Object - options of your chart: [more options](http://vue-chartjs.org/#/home?id=props)
-* `type` - String - type of chart. `vuestic-chart` supports different types of charts: `vertical-bar`, `horizontal-bar`, `line`, `pie`, `donut` and `bubble`.
+* `type` - String - type of chart. `va-chart` supports different types of charts: `vertical-bar`, `horizontal-bar`, `line`, `pie`, `donut` and `bubble`.
 
 ## Reactive data 
 * *if you want chart data to be reactive, you have to reassign it from parent via [Object.assign](http://vue-chartjs.org/#/home?id=reactive-data).* 

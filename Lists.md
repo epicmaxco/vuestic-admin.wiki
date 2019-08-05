@@ -3,7 +3,10 @@ Easy-to-use List component with support for icons, avatars, item selection.
 ## Components
 
 * **va-list**
-* **va-timeline**
+* **va-item**
+* **va-list-label**
+* **va-item-section**
+* **va-item-label**
 
 
 ```html

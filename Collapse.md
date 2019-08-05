@@ -1,6 +1,6 @@
 # Components
 
-### va-accordion
+# va-accordion
 
 Accordion is a component which organizes content within collapsable items. Accordions can toggle through a number of text blocks with a single click.
 
@@ -31,7 +31,7 @@ Accordion is a component which organizes content within collapsable items. Accor
       </va-accordion>
 ```  
 
-### va-collapse
+# va-collapse
 
 Collapse is a component which provides possibility to toggle the visibility of content across your project.
 

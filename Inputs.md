@@ -37,10 +37,9 @@
 * `disabled` - Boolean.
 * `readonly` - Boolean.
 * `removable` - Boolean.
-// textarea-specific
-* `autosize` - Boolean
-* `min-rows` - Number
-* `max-rows` - Number
+* `autosize` (textarea-specific) - Boolean
+* `min-rows` (textarea-specific) - Number
+* `max-rows` (textarea-specific) - Number
 
 # va-input-wrapper
 

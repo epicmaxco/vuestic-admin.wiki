@@ -36,6 +36,23 @@ There are two types of components, that can be inserted in 'menu' slot:
 
 Wrapper on router link, with 'title' slot for title and icon.
 
+```html
+<sidebar-link :to="{ name: 'dashboard' }">
+  <span slot="title">
+     <span class="sidebar-menu-item-icon vuestic-icon vuestic-icon-dashboard"></span>
+     <span>{{ $t('menu.dashboard') }}</span>
+  </span>
+</sidebar-link>
+```
+
+**Props**
+* `to` - Boolean.
+* `target` - String (default: '_self').
+* `icon` - Boolean.
+* `title` - String.
+* `activeByDefault` - Boolean.
+* `minimized` - Boolean.
+
 ### sidebar-link-group
 
 Wrapper with 'title' slot for title and icon and default slot for sidebar links. Used in cases, when sidebar links can be grouped in category.

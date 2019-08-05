@@ -1,7 +1,7 @@
 # Components
 
-* **va-accordion** - timeline item
-* **va-collapse** - timeline wrapper
+* **va-accordion**
+* **va-collapse**
 
 # va-accordion
 

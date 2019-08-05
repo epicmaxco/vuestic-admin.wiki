@@ -1,26 +1,25 @@
 ```html
-<vuestic-card title-on-image
-              overlay
-              image="https://picsum.photos/300/200/?image=1043">
-  <template slot="title">
-    {{ $t('cards.title.overlayAndTextOnImage') }}
-  </template>
-  {{ $t('cards.contentText') }}
-  <p class="pt-3 mb-0">
-    <a class="pr-2 card-link-secondary" href="#">
-      {{ $t('cards.link.secondaryAction') }}
-    </a>
-  </p>
-</vuestic-card>
+<va-card
+ overlay
+ titleOnImage
+ image="https://picsum.photos/300/200/?image=1043"
+ title="Card with title on image"
+>
+ The unique stripes of zebras make them one of the animals most familiar to people.
+</va-card>
 ```
 
 **Props**
 * `image` - String - image url
 * `imageAlt` - String - text, that placed in image area, when image is loading or can't be loaded
 * `stripe` - String - color of line above the title image
+* `title` - String
 * `titleOnImage` - Boolean - moves text on top of image.
 * `overlay` - Boolean - shows darkish overlay on top of your image. Works only with `title-on-image`. Needed for [light images](https://i.imgur.com/V8mNM98.png) to keep text readable.
-* `theme` - String - color of card background
+* `color` - String - color of card background
+* `noPaddingV` - Boolean
+* `noPaddingH` - Boolean
+* `noPadding` - Boolean
 
 **Slots**
 * `title` - card title

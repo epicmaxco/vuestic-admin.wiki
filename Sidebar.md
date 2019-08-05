@@ -2,7 +2,7 @@ Component, that realizes navigation between app pages.
 
 Sidebar is composed of 2 components:
 * **[`app-sidebar`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/AppSidebar.vue)** - contains sidebar functionality.
-* **[`vuestic-sidebar`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/vuestic-theme/vuestic-components/vuestic-sidebar/VuesticSidebar.vue)** - contains sidebar view and necessary styles.
+* **[`va-sidebar`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/vuestic-theme/vuestic-components/vuestic-sidebar/VuesticSidebar.vue)** - contains sidebar view and necessary styles.
 
 ```html
 <app-sidebar :isOpen="opened" @toggle-menu="toggleSidebar"/>
@@ -15,9 +15,9 @@ Sidebar is composed of 2 components:
 * `toggle-menu` - changes state of sidebar.
 
 ```html
-<vuestic-sidebar :hidden="isOpen">
+<va-sidebar :hidden="isOpen">
     <template slot="menu"> ... </template>
-</vuestic-sidebar>
+</va-sidebar>
 ```
 
 **Props**

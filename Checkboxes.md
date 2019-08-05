@@ -1,5 +1,3 @@
-Сheckbox supports `disabled` and `checked` attributes
-
 ```html
 <va-checkbox
   v-model="value"

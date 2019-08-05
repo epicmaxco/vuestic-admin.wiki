@@ -29,11 +29,11 @@ Here's the general example:
 
 ### Props
 
-* `value`: Number - selected tab index.
-* `right`: Boolean - align right.
-* `center`: Boolean - align center.
-* `grow`: Boolean - tabs will take full width.
-* `hideSlider`: Boolean - hide slider.
+* `value` - Number - selected tab index.
+* `right` - Boolean - align right.
+* `center` - Boolean - align center.
+* `grow` - Boolean - tabs will take full width.
+* `hideSlider` - Boolean - hide slider.
 
 # va-tab
 

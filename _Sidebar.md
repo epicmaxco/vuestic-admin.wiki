@@ -13,7 +13,6 @@
   * [Toggles](Toggles)
   * [Radio Buttons](Radio-Buttons)
   * [Medium Editor](Medium-Editor)
-* [Lists](Lists)
 * [Tables](Tables)
 * UI Elements
   * [Icons](Icons)
@@ -25,6 +24,7 @@
   * [Color Pickers](Color-Pickers)
   * [Timelines](Timelines)
   * [Notifications](Notifications)
+  * [Lists](Lists)
   * [Grid](Grid)
   * [Dropdowns](Dropdowns)
   * [File Upload](File-Upload)

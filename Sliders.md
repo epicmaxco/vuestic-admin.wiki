@@ -18,15 +18,7 @@
 
 <div class="va-row d-flex align--center">
  <div class="flex xs1 lg1">
-  <div class="form-group">
-   <div class="input-group">
-    <input id="simple-input2" v-model="value2[0]" required/>
-    <label class="control-label" for="simple-input2">
-     Slider Label
-    </label>
-    <va-icon icon="bar"/>
-   </div>
-  </div>
+   <va-input id="simple-input2" v-model="value2[0]" required/>
  </div>
  <div class="flex xs8 lg8 offset--xs1 offset--lg1">
   <va-slider
@@ -34,15 +26,7 @@
   />
  </div>
  <div class="flex xs1 lg1 offset--xs1 offset--lg1">
-  <div class="form-group">
-   <div class="input-group">
-    <input id="simple-input3" v-model="value2[1]" required/>
-    <label class="control-label" for="simple-input3">
-     Slider Label
-    </label>
-    <va-icon icon="bar"/>
-   </div>
-  </div>
+  <va-input v-model="value2[0]" required/>
  </div>
 </div>
 ```  

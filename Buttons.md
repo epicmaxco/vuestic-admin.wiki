@@ -36,7 +36,7 @@
 <va-button outline small icon="ion-md-close ion"/>
 ```  
 
-**Props**
+### Props
 * `tag` - String (default: 'button') - use this property to set the tag of element, which behaviour is more suitable for your button.
 * `outline` - Boolean - use `:outline="true"` to set outline type of button
 * `flat` - Boolean - use `:flat="true"` to set flat type of button 
@@ -69,7 +69,7 @@ This component is used to group set of buttons. Buttons in this case save their 
 </va-button-group>
 ```  
 
-**Props**
+### Props
 * `color` - String (default: 'success')
 
 # va-button-toggle
@@ -98,7 +98,7 @@ export default {
 }
 ``` 
 
-**Props**
+### Props
 * `options` - Array. Contains objects with value and label properties. Button entities will be created according to this array.
 * `value` - String. Value of active button in button toggle component. 
 * `toggle-color` - String. Set color of active button in button toggle component. Toggle colors variety is the same as variety of colors for buttons.
@@ -140,7 +140,7 @@ export default {
 }
 ``` 
 
-**Props**
+### Props
 * `value` - Number - value of active button in pagination component. 
 * `visiblePages` - Number (default: 5) - amount of buttons (instead of navigation buttons) that are shown in the component at one moment.
 * `pages` - Number - amount of all pages. If it is not specified, it is equal to length value.

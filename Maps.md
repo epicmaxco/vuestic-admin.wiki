@@ -44,7 +44,19 @@ We have a set of different maps for you! Google Maps, Yandex Maps, Leaflet Maps 
 [Find DOCs here!](http://leafletjs.com/reference-1.2.0.html)  
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/maps/leaflet-maps)  
 
-# AmCharts
-[Find DOCs here!](https://docs.amcharts.com/3/javascriptmaps)  
+# bubble-map
+```html
+<bubble-map
+  :map-data="bubbleMapData"
+/>
+```
 
+# line-map
+```html
+<line-map
+  :map-data="lineMapData"
+/>
+```
+
+[Find DOCs here!](https://docs.amcharts.com/3/javascriptmaps)  
 [Find DEMOs here](http://vuestic.epicmax.co/#/admin/maps/bubble-maps) and [here!](http://vuestic.epicmax.co/#/admin/maps/line-maps)

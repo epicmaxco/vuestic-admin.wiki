@@ -24,7 +24,7 @@ Here's the general example:
 </va-timeline>
 ```
 
-***Props***:
+### Props
 * **vertical** - Boolean.
 * **centered** - Boolean.
 * **alignTop** - Boolean.
@@ -53,7 +53,7 @@ Here's the general example:
 </va-timeline-item>
 ```
 
-***Props***:
+### Props
 * **color** - String (default: 'success').
 * **vertical** - Boolean.
 * **active** - Boolean.

@@ -9,17 +9,13 @@ Accordion is a component which organizes content within collapsable items. Accor
         <va-collapse>
           <span slot="header"> Expand This Block </span>
           <div slot="body">
-            <div>
-              Expand first content
-            </div>
+            Expand first content
           </div>
         </va-collapse>
         <va-collapse withBackground>
           <span slot="header">Accordeon with background</span>
           <div slot="body">
-            <div>
-              Expand three content
-            </div>
+            Expand three content
           </div>
         </va-collapse>
         <va-collapse customHeader>
@@ -29,9 +25,7 @@ Accordion is a component which organizes content within collapsable items. Accor
             </va-button>
           </span>
           <div slot="body">
-            <div>
-              Expand three content
-            </div>
+            Expand three content
           </div>
         </va-collapse>    
       </va-accordion>

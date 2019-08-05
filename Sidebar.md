@@ -61,12 +61,11 @@ If you want to add icon into submenu, just choose necessary sidebar-link and ins
 
 ```html
 <sidebar-link-group
-  :key="key"
-  :minimized="minimized"
-  :icon="[ 'sidebar-menu-item-icon vuestic-iconset']"
-  :title="$t(item.displayName)"
+  :minimized="true"
+  :icon="[ 'sidebar-menu-item-icon vuestic-iconset vuestic-iconset-statistics']"
+  :title="Statistics"
   :children="item.children"
 >
-          
+  <!-- sidebar-link items here -->     
 </sidebar-link-group>
 ```

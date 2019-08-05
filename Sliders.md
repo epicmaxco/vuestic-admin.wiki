@@ -28,7 +28,7 @@ export default {
 }
 ``` 
 
-# Props
+### Props
 * `range` - Boolean - if set to 'true', slider becomes range.
 * `value` - Number | Array.
 * `label-value` - String - overwrite value views. Examples: '40px', '33%', etc.

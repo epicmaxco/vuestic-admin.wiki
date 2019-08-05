@@ -1,5 +1,11 @@
 Easy-to-use List component with support for icons, avatars, item selection.
 
+## Components
+
+* **va-list**
+* **va-timeline**
+
+
 ```html
 <va-list fit>
   <va-list-label color="primary">

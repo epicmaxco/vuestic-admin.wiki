@@ -15,20 +15,6 @@
  :step="10"
  v-model="value2"
 />
-
-<div class="va-row d-flex align--center">
- <div class="flex xs1 lg1">
-   <va-input id="simple-input2" v-model="value2[0]" required/>
- </div>
- <div class="flex xs8 lg8 offset--xs1 offset--lg1">
-  <va-slider
-   v-model="value2"
-  />
- </div>
- <div class="flex xs1 lg1 offset--xs1 offset--lg1">
-  <va-input v-model="value2[0]" required/>
- </div>
-</div>
 ```  
 
 ```javascript

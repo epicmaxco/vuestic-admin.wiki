@@ -4,7 +4,7 @@
   color="info" 
   closeable
 >
- <span class="va-badge va-badge--success"> Paid </span>
+ <va-badge color="success"> Paid </va-badge>
  You successfully read this important alert message.
 </va-notification>
 ```  

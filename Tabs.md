@@ -25,9 +25,9 @@ Here's the general example:
 </va-tabs>
 ```
 
-### Props
+# va-tabs
 
-#### Component: va-tabs
+### Props
 
 * `value`: Number - selected tab index.
 * `right`: Boolean - align right.
@@ -35,6 +35,6 @@ Here's the general example:
 * `grow`: Boolean - tabs will take full width.
 * `hideSlider`: Boolean - hide slider.
 
-#### Component: va-tab
+# va-tab
 
 Has no props.

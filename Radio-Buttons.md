@@ -1,8 +1,8 @@
 ```html
 <va-radio-button
   v-model="selectedOptionString"
-  :option="option"
-  :label="`((${option}))`"
+  option="one"
+  label="one"
 />
 ```
 

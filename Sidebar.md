@@ -34,11 +34,11 @@ There are two types of components, that can be inserted in 'menu' slot:
 
 ### sidebar-link
 
-* **[`sidebar-link`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/components/SidebarLink.vue)** - wrapper on router link, with 'title' slot for title and icon.
+Wrapper on router link, with 'title' slot for title and icon.
 
 ### sidebar-link-group
 
-* **[`sidebar-link-group`](https://github.com/epicmaxco/vuestic-admin/tree/master/src/components/admin/app-sidebar/components/SidebarLinkGroup.vue)** - wrapper with 'title' slot for title and icon and default slot for sidebar links. Used in cases, when sidebar links can be grouped in category.
+Wrapper with 'title' slot for title and icon and default slot for sidebar links. Used in cases, when sidebar links can be grouped in category.
 
 If you want to add icon into submenu, just choose necessary sidebar-link and insert suitable icon into its 'title' slot. For example:
 

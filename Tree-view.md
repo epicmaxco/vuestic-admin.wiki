@@ -15,17 +15,18 @@
       </va-tree-category>
     </va-tree-root>
 ```
+# va-tree-root
 
 ### Props
-#### Component: `va-tree-root`
 * `color` - String - set a color for the hove tree
-#### Component: `va-tree-category`
+
+# va-tree-category
 * `label` - String, Number - label of the category
 * `isOpen` - Boolean - default state of category
 * `icon` - String - set a icon before the label
 * `color` - String - set a color of category switcher
 
-#### Component: `va-tree-node`
+# va-tree-node
 * `hightlighted` - Boolean - highlight the label of node
 * `icon` - String - name of icon at the _left_ of node
 * `iconRight` - String - name of icon at the _right_ of node

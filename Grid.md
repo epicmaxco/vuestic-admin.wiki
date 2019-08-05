@@ -15,7 +15,7 @@ Main container - **`va-layout`**
    </div
 </div>
 ```
-# List of displays:
+# List of displays
 
 | Prefix        | Description                
 | ------------- |:-----------------------------:        |
@@ -73,7 +73,7 @@ Example
 ```
 
 
-# Gutters:
+# Gutters
 
 **`va-layout`** controls by **`gutter`**, which can be:
 

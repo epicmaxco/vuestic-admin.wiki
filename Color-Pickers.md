@@ -86,7 +86,7 @@ Dot could be selected.
 ```
 * **value** - String - Color string
 
-### va-color-dot
+### color-dot
 
 ```html
 <color-dot

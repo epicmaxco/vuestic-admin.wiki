@@ -76,7 +76,7 @@ Dot could be selected.
 ```
 
 ### Props
-* **value** - String - Color string
+* `value` - String - Color string
 
 # va-slider-color-picker
 
@@ -85,7 +85,7 @@ Dot could be selected.
 ```
 
 ### Props
-* **value** - String - Color string
+* `value` - String - Color string
 
 # va-color-square
 
@@ -94,7 +94,7 @@ Dot could be selected.
 ```
 
 ### Props
-* **value** - String - Color string
+* `value` - String - Color string
 
 # color-dot
 
@@ -106,7 +106,7 @@ Dot could be selected.
 ```
 
 ### Props
-* **value** - String - Color string
-* **selected** - Boolean - selected/unselected dot
+* `value` - String - Color string
+* `selected` - Boolean - selected/unselected dot
 
 [Find DEMOs here!](http://vuestic.epicmax.co/#/admin/ui/color-pickers)

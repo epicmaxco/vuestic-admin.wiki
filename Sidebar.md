@@ -40,7 +40,7 @@ Wrapper on router link, with 'title' slot for title and icon.
 <sidebar-link :to="{ name: 'dashboard' }">
   <span slot="title">
      <span class="sidebar-menu-item-icon vuestic-icon vuestic-icon-dashboard"></span>
-     <span>{{ $t('menu.dashboard') }}</span>
+     <span>Dashboard</span>
   </span>
 </sidebar-link>
 ```

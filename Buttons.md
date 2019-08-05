@@ -1,3 +1,10 @@
+## Components
+
+* **va-button**
+* **va-button-group**
+* **va-button-toggle**
+* **va-pagination**
+
 # Buttons
 
 ```html

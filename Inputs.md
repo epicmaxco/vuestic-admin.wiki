@@ -21,7 +21,48 @@
 />
 ```
 
+### Props
+* `value` - String | Number.
+* `label` - String.
+* `placeholder` - String.
+* `type` - String (default: 'text').
+* `disabled` - Boolean.
+* `readonly` - Boolean.
+* `removable` - Boolean.
+* `autosize` - Boolean - textarea-specific attribute
+* `min-rows` - Number
+* `max-rows` - Number
+
 # va-input-wrapper
+
+```html
+<va-input-wrapper :messages="messages">
+ <div slot="prepend" style="width: 30px; height: 30px; border: 1px dotted black;" class="flex-center">
+   <va-icon name="fa fa-volume-off"/>
+ </div>
+ <div style="width: 200px; height: 30px; border: 1px dotted black;">Default Slot</div>
+ <div slot="append" style="width: 30px; height: 30px; border: 1px dotted black;" class="flex-center">
+   <va-icon name="fa fa-volume-up"/>
+ </div>
+</va-input-wrapper>
+
+<va-input-wrapper :messages="messages">
+  <va-checkbox name="agree-to-terms" v-model="agreedToTerms">
+    <template slot="label">
+      I agree to
+      <a class="link" href="javascript:void(0);">Terms of use.</a>
+    </template>
+  </va-checkbox>
+</va-input-wrapper>
+```
+
+### Props
+* `disabled` - Boolean.
+* `error` - Boolean.
+* `success` - Boolean.
+* `messages` - Array
+* `error-messages` - Array
+* `error-count` - Number
 
 # va-message-list 
 

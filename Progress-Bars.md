@@ -1,7 +1,17 @@
 We have a wonderful progress bars for you!
+
 ```html
-<va-progress-bar :value="35" color="warning">{{ value + '%' }}</va-progress-bar>
+<va-progress-bar 
+ :value="35" 
+ color="warning"
+/>
+
+<va-progress-circle 
+ indeterminate 
+ color="info"
+/>
 ```  
+
 **Props**
 * `value` - Number.
 * `indeterminate` - Boolean - if 'indeterminate' is 'true', 'value' prop will be ignored.

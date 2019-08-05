@@ -24,7 +24,7 @@ export default {
 
 
 ### Props
-* `editorOptions` - Object.
+* `editorOptions` - Object (see default options above).
 
 `va-medium-editor` uses external lib with overridden styles. Check more information [here](https://yabwe.github.io/medium-editor/)
 

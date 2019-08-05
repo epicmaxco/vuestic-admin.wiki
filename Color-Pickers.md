@@ -30,10 +30,10 @@ Slots are allowed to switch `color-input` for something else, for example `color
 Picker is shown in dropdown.
 
 ### Props
-* **value** - String - Color string
-* **mode** - String - Picker mode
-* **palette** - Array
-* **selected** - Boolean
+* `value` - String - Color string
+* `mode` - String - Picker mode
+* `palette` - Array
+* `selected` - Boolean
 
 # va-simple-palette-picker
 
@@ -46,8 +46,8 @@ Picker is shown in dropdown.
 Colors are passed through array. For each color in array component creates `color-dot` component
 
 ### Props
-* **value** - String - Color string
-* **palette** - Array - Palette of colors
+* `value` - String - Color string
+* `palette` - Array - Palette of colors
 
 # va-color-input
 
@@ -65,9 +65,9 @@ Dot could be selected.
 ```
 
 ### Props
-* **value** - String - Color string
-* **selected** - Boolean - selected/unselected dot
-* **disabled** - Boolean - enabled/disabled input
+* `value` - String - Color string
+* `selected` - Boolean - selected/unselected dot
+* `disabled` - Boolean - enabled/disabled input
 
 # va-advanced-color-picker
 

@@ -25,9 +25,9 @@ Here's the general example:
 ```
 
 ### Props
-* **`vertical`** - Boolean.
-* **`centered`** - Boolean.
-* **`alignTop`** - Boolean.
+* `vertical` - Boolean.
+* `centered` - Boolean.
+* `alignTop` - Boolean.
 
 # va-timeline-item
 
@@ -54,11 +54,11 @@ Here's the general example:
 ```
 
 ### Props
-* **`color`** - String (default: 'success').
-* **`vertical`** - Boolean.
-* **`active`** - Boolean.
-* **`activePrevious`** - Boolean.
-* **`activeNext`** - Boolean.
-* **`isFirst`** - Boolean.
-* **`isLast`** - Boolean.
-* **`inverted`** - Boolean.
+* `color` - String (default: 'success').
+* `vertical` - Boolean.
+* `active` - Boolean.
+* `activePrevious` - Boolean.
+* `activeNext` - Boolean.
+* `isFirst` - Boolean.
+* `isLast` - Boolean.
+* `inverted` - Boolean.

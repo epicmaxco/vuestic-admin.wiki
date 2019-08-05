@@ -1,22 +1,22 @@
 ## Components
 
 Color pickers are composed of 7 components:
-* **vuestic-color-picker-input**
-* **vuestic-simple-palette-picker**
-* **vuestic-color-input**
-* **vuestic-advanced-color-picker**
-* **vuestic-slider-color-picker**
-* **vuestic-color-square**
-* **vuestic-color-dot**
+* **va-color-picker-input**
+* **va-simple-palette-picker**
+* **va-color-input**
+* **va-advanced-color-picker**
+* **va-slider-color-picker**
+* **va-color-square**
+* **va-color-dot**
 
 Let's break them apart:
 
 ### vuestic-color-picker-input
 
 ```html
-  <vuestic-color-picker-input v-model="value" mode="palette" :palette="palette">
+  <va-color-picker-input v-model="value" mode="palette" :palette="palette">
     <color-dot :color="value"/>
-  </vuestic-color-picker-input>
+  </va-color-picker-input>
 ```
 
 This component provides 3 modes:

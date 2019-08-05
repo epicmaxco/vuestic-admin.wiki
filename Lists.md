@@ -40,19 +40,29 @@ Here's the general example:
 </va-list>
 ```
 
-**VaList Props**
+# va-list
+
+### Props
 * `fit` - Boolean - full width
 
-**VaItem Props**
+# va-item
+
+### Props
 * `clickable` - Boolean - make list items clickable
 * `to` - String - use item as router-link
 
-**VaListLabel Props**
+# va-list-label
+
+### Props
 * `color`- String (default: info) - theme or color
 
-**VaItemSection Props**
+# va-item-section
+
+### Props
 * `avatar`- Boolean - reserve space for an avatar (48px)
 * `side`- Boolean - reserve space for an icon / action (24px)
 
-**VaItemLabel Props**
+# va-item-label
+
+### Props
 * `caption`- Boolean - smaller (caption) text

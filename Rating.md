@@ -9,13 +9,13 @@ Let's break them apart:
 ### VaRating
 ```html
  <va-rating
-        :max="6"
-        size="30px"
-        color="red"
-        emptyIcon="fa fa-star-o"
-        halfIcon="fa fa-star-half-full"
-        v-model="value"
- />
+  :max="6"
+  size="30px"
+  color="red"
+  emptyIcon="fa fa-star-o"
+  halfIcon="fa fa-star-half-full"
+  v-model="value"
+/>
 ```
 
 **Props**

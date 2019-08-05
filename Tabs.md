@@ -12,7 +12,7 @@ For now we focus on bare-bones tab and make it solid.
 * **va-tabs**
 * **va-tab**
 
-### Template
+Here's the general example:
 
 ```html
 <va-tabs v-model="tabValue">

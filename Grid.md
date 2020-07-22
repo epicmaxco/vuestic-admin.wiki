@@ -12,7 +12,7 @@ Main container - **`va-layout`**
             12
        </div>
      </div>
-   </div
+   </div>
 </div>
 ```
 # List of displays
